@@ -20,7 +20,7 @@ La mujer estaba vestida de púrpura y escarlata, y adornada con oro, piedras pre
 
 En su frente tenía un nombre escrito, un misterio:
 
-“BABILONIA LA GRANDE, LA MADRE DE LAS PROSTITUTAS Y DE LAS ABOMINACIONES DE LA TIERRA.”
+ “BABILONIA LA GRANDE, LA MADRE DE LAS PROSTITUTAS Y DE LAS ABOMINACIONES DE LA TIERRA.”
 
 ## Apocalipsis 17:6
 
@@ -48,7 +48,7 @@ La bestia que era, y no es, es también un octavo rey, y pertenece a los siete, 
 
 ## Apocalipsis 17:12
 
-Los diez cuernos que viste representan diez reyes que aún no han recibido sus reinos, pero recibirán autoridad como reyes junto con la bestia por un breve período.
+Los diez cuernos que viste son diez reyes que aún no han recibido sus reinos, pero recibirán autoridad como reyes junto con la bestia por un breve período.
 
 ## Apocalipsis 17:13
 

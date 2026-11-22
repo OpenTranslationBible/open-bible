@@ -54,7 +54,7 @@ y otro hombre tiene relaciones sexuales con ella, y esto se oculta de su esposo 
 
 ## Números 5:14
 
-y si los celos se apoderan de su esposo y sospecha de su esposa cuando ella es impura—o si él está celoso y sospecha de ella aunque no sea impura—
+y si los celos se apoderan de su esposo y sospecha de su esposa cuando ella es impura —o si él está celoso y sospecha de ella aunque no sea impura—
 
 ## Números 5:15
 
@@ -82,7 +82,7 @@ Pero si te has desviado mientras estabas casada con tu esposo y te has hecho imp
 
 ## Números 5:21
 
-entonces el sacerdote hará que la mujer jure un juramento de maldición, y le dirá: “que el Señor te haga una maldición entre tu pueblo cuando haga que tu vientre aborte y tu abdomen se hinche.
+entonces el sacerdote hará que la mujer jure un juramento de maldición, y le dirá: “Que el Señor te haga una maldición entre tu pueblo cuando haga que tu vientre aborte y tu abdomen se hinche.
 
 ## Números 5:22
 

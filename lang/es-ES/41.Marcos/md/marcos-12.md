@@ -136,7 +136,7 @@ El segundo es: ‘Ama a tu prójimo como a ti mismo.’ No hay otros mandamiento
 
 ## Marcos 12:33
 
-Tienes razón al decir que amarlo con todo tu corazón, con todo tu entendimiento y con todas tus fuerzas, y amar a tu prójimo como a ti mismo es más importante que todas las ofrendas quemadas y sacrificios.”
+Tienes razón al decir que amarlo con todo tu corazón, con todo tu entendimiento y con todas tus fuerzas, y amar a tu prójimo como a ti mismo es más importante que todos los holocaustos y sacrificios.”
 
 ## Marcos 12:34
 
@@ -152,14 +152,14 @@ Mientras enseñaba en los patios del templo, Jesús preguntó: “¿Por qué dic
 
 David, hablando por el Espíritu Santo, dijo:
 
-> ‘El Señor dijo a mi Señor:
-> “Siéntate a mi derecha
-> hasta que ponga a tus enemigos
-> debajo de tus pies.”’
+>  ‘El Señor dijo a mi Señor:
+>  “Siéntate a mi derecha hasta que ponga a tus enemigos debajo de tus pies.
+> ”
+> ’
 
 ## Marcos 12:37
 
-Si David mismo lo llama ‘Señor.’ ¿Cómo puede entonces ser su hijo?” La gran multitud lo escuchaba con deleite.
+David mismo lo llama ‘Señor.’ ¿Cómo puede entonces ser su hijo?” La gran multitud lo escuchaba con deleite.
 
 ## Marcos 12:38
 

@@ -10,7 +10,7 @@ y proclamando: “Arrepentíos, porque el reino de los cielos está cerca.”
 
 ## Mateo 3:3
 
-Este es aquel de quien habló el profeta Isaías: “Una voz de uno que clama en el desierto, ‘Preparad el camino del Señor, enderezad en el desierto una calzada para nuestro Dios.’”
+Este es aquel de quien habló el profeta Isaías: “Una voz de uno que clama en el desierto, ‘Preparad el camino del Señor, enderezad sus sendas.’”
 
 ## Mateo 3:4
 
@@ -38,7 +38,7 @@ Y no presumáis de decir entre vosotros, ‘Tenemos a Abraham por padre.’ Porq
 
 ## Mateo 3:10
 
-El hacha ya está puesta a la raíz de los árboles, y todo árbol que no dé buen fruto será cortado y echado al fuego.
+El hacha ya está lista junto a la raíz de los árboles, y todo árbol que no dé buen fruto será cortado y arrojado al fuego.
 
 ## Mateo 3:11
 

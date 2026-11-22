@@ -7,7 +7,7 @@ Enviad corderos como tributo al soberano de la tierra, desde Sela, a través del
 Como aves que revolotean expulsadas del nido, así son las hijas de Moab en los vados del Arnón.
 
 ## Isaías 16:3
-“Dad consejo, tomad una decisión. Extiende tu sombra como la noche al mediodía. Oculta a los fugitivos, no traiciones a los refugiados.
+“Da consejo, toma una decisión. Extiende tu sombra como la noche al mediodía. Oculta a los fugitivos, no traiciones a los refugiados.
 
 ## Isaías 16:4
 Que los desterrados de Moab residan contigo; proporciónales refugio contra el destructor.” El opresor cesará, y la devastación terminará; los agresores serán eliminados de la tierra.
@@ -16,7 +16,7 @@ Que los desterrados de Moab residan contigo; proporciónales refugio contra el d
 Con fidelidad, se establecerá un trono; uno se sentará en él en la tienda de David, buscando justicia y siendo rápido en la rectitud.
 
 ## Isaías 16:6
-Hemos oído del orgullo de Moab—¡cuán excesiva es su arrogancia!—de su vanidad, su orgullo y su furia; pero sus jactancias son vacías.
+Hemos oído del orgullo de Moab —¡cuán excesiva es su arrogancia!— de su vanidad, su orgullo y su furia; pero sus jactancias son vacías.
 
 ## Isaías 16:7
 Por tanto, Moab se lamentará; todo Moab se lamentará. Llorad por las tortas de pasas de Kir Hareset como aquellos profundamente heridos.

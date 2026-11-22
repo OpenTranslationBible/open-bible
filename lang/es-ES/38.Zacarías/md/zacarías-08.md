@@ -4,10 +4,10 @@
 Un mensaje del Señor de los ejércitos me fue dado:
 
 ## Zacarías 8:2
-Esto es lo que dice el Señor de los ejércitos: “Estoy extremadamente celoso por Sión; estoy ardiendo con gran celo por ella.”
+Esto es lo que dice el Señor de los ejércitos: “Estoy extremadamente celoso por Sion; estoy ardiendo con gran celo por ella.”
 
 ## Zacarías 8:3
-Esto es lo que dice el Señor: “Volveré a Sión y habitaré en medio de Jerusalén. Entonces Jerusalén será llamada la Ciudad de la Verdad, y el monte del Señor de los ejércitos será llamado el Monte Santo.”
+Esto es lo que dice el Señor: “Volveré a Sion y habitaré en medio de Jerusalén. Entonces Jerusalén será llamada la Ciudad de la Verdad, y el monte del Señor de los ejércitos será llamado el Monte Santo.”
 
 ## Zacarías 8:4
 Esto es lo que dice el Señor de los ejércitos: “Una vez más, los ancianos y ancianas se sentarán en las calles de Jerusalén, cada uno con un bastón en la mano debido a su edad.
@@ -25,7 +25,7 @@ Esto es lo que dice el Señor de los ejércitos: “Salvaré a mi pueblo de las 
 Los traeré de regreso para vivir en Jerusalén; ellos serán mi pueblo, y yo seré su Dios en verdad y justicia.”
 
 ## Zacarías 8:9
-Esto es lo que dice el Señor de los ejércitos: “Que sus manos sean fuertes, ustedes que oyen estas palabras dichas por los profetas que estaban presentes cuando se puso el fundamento de la casa del Señor de los ejércitos, para que el templo pueda ser construido.
+Esto es lo que dice el Señor de los ejércitos: “Que vuestras manos sean fuertes, vosotros que oís estas palabras dichas por los profetas que estaban presentes cuando se puso el fundamento de la casa del Señor de los ejércitos, para que el templo pueda ser construido.
 
 ## Zacarías 8:10
 Antes de esos días, no había salarios para las personas ni alquiler para los animales. Nadie podía llevar a cabo sus negocios con seguridad debido a sus enemigos, porque había puesto a todos contra su vecino.
@@ -37,25 +37,25 @@ Sin embargo, ahora trataré al remanente de este pueblo de manera diferente que 
 “Porque la semilla será próspera: la vid dará su fruto, la tierra producirá sus cosechas, y los cielos darán su rocío. Daré todas estas cosas como herencia al remanente de este pueblo.
 
 ## Zacarías 8:13
-Así como han sido una maldición entre las naciones, casa de Judá y casa de Israel, así los salvaré, y serán una bendición. No teman, sino que sus manos sean fuertes.”
+Así como habéis sido una maldición entre las naciones, casa de Judá y casa de Israel, así os salvaré, y seréis una bendición. No temáis, sino que vuestras manos sean fuertes.”
 
 ## Zacarías 8:14
-Esto es lo que dice el Señor de los ejércitos: “Así como había determinado traer desastre sobre ustedes cuando sus antepasados me provocaron a ira,” dice el Señor de los ejércitos,
+Esto es lo que dice el Señor de los ejércitos: “Así como había determinado traer desastre sobre ustedes cuando sus antepasados me provocaron a ira, y no me arrepentí,” dice el Señor de los ejércitos,
 
 ## Zacarías 8:15
-“así he determinado hacer el bien nuevamente a Jerusalén y a la casa de Judá. No teman.
+“así he determinado hacer el bien nuevamente a Jerusalén y a la casa de Judá. No temáis.
 
 ## Zacarías 8:16
-Estas son las cosas que deben hacer: hablen la verdad unos con otros, y emitan juicios verdaderos y justos en sus puertas;
+Estas son las cosas que debéis hacer: hablad la verdad unos con otros, y emitid juicios verdaderos y justos en vuestras puertas;
 
 ## Zacarías 8:17
-no tramen maldad unos contra otros, y no amen el perjurio. Odio todas estas cosas,” declara el Señor.
+no traméis maldad unos contra otros, y no améis el perjurio. Odio todas estas cosas,” declara el Señor.
 
 ## Zacarías 8:18
 Un mensaje del Señor de los ejércitos me fue dado:
 
 ## Zacarías 8:19
-Esto es lo que dice el Señor de los ejércitos: “Los ayunos del cuarto, quinto, séptimo y décimo mes se convertirán en ocasiones alegres y festivas y en festivales felices para la casa de Judá. Por lo tanto, amen la verdad y la paz.”
+Esto es lo que dice el Señor de los ejércitos: “Los ayunos del cuarto, quinto, séptimo y décimo mes se convertirán en ocasiones alegres y festivas y en festivales felices para la casa de Judá. Por lo tanto, amad la verdad y la paz.”
 
 ## Zacarías 8:20
 Esto es lo que dice el Señor de los ejércitos: “Muchos pueblos y los habitantes de muchas ciudades vendrán aún,

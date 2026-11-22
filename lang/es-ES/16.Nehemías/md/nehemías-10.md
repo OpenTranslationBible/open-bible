@@ -4,7 +4,7 @@
 
 En el documento sellado estaban los nombres de:
 
-Nehemías el gobernador, hijo de Hacalías, y Sedequías,
+ Nehemías el gobernador, hijo de Hacalías, y Sedequías,
 
 ## Nehemías 10:2
 
@@ -36,11 +36,11 @@ Nehemías el gobernador, hijo de Hacalías, y Sedequías,
 
 ## Nehemías 10:9
 
-> Y los levitas: Jesúa hijo de Azanías, Binuy de los hijos de Henadad, y Cadmiel;
+> Y los levitas: Jesúa hijo de Azanías, Binui de los hijos de Henadad, y Cadmiel;
 
 ## Nehemías 10:10
 
-> junto con sus hermanos: Sebanías, Hodías, Kelita, Pelaías y Hanán,
+> junto con sus hermanos: Sebanías, Hodías, Quelita, Pelaías y Hanán,
 
 ## Nehemías 10:11
 
@@ -60,7 +60,7 @@ Nehemías el gobernador, hijo de Hacalías, y Sedequías,
 
 Los jefes del pueblo:
 
-> Paros, Pahat-moab, Elam, Zatu y Bani,
+>  Paros, Pahat-moab, Elam, Zatu y Bani,
 
 ## Nehemías 10:15
 
@@ -100,11 +100,11 @@ Los jefes del pueblo:
 
 ## Nehemías 10:24
 
-> Haloes, Pilha y Sobec,
+> Halohes, Pilha y Sobec,
 
 ## Nehemías 10:25
 
-> Rehum, Hasabná y Maaseías,
+> Rehum, Hasabná y Maasías,
 
 ## Nehemías 10:26
 
@@ -118,7 +118,7 @@ Los jefes del pueblo:
 
 ## Nehemías 10:28
 
-El resto del pueblo—los sacerdotes, los levitas, los porteros, los cantores, los sirvientes del templo, y todos los que se habían separado de los pueblos de las tierras para seguir la Ley de Dios, junto con sus mujeres, sus hijos y sus hijas, todos los que tenían conocimiento y entendimiento—
+El resto del pueblo —los sacerdotes, los levitas, los porteros, los cantores, los sirvientes del templo, y todos los que se habían separado de los pueblos de las tierras para seguir la Ley de Dios, junto con sus mujeres, sus hijos y sus hijas, todos los que tenían conocimiento y entendimiento—
 
 ## Nehemías 10:29
 
@@ -138,7 +138,7 @@ También nos impusimos la obligación de contribuir anualmente con un tercio de 
 
 ## Nehemías 10:33
 
-para el pan de la proposición, para las ofrendas regulares de grano y holocaustos, para los sábados, las lunas nuevas, las festividades señaladas, para las ofrendas sagradas, para las ofrendas por el pecado para hacer expiación por Israel, y para todos los deberes de la casa de nuestro Dios.
+para el pan de la proposición, para las ofrendas regulares de cereal y holocaustos, para los sábados, las lunas nuevas, las festividades señaladas, para las ofrendas sagradas, para las ofrendas por el pecado para hacer expiación por Israel, y para todos los deberes de la casa de nuestro Dios.
 
 ## Nehemías 10:34
 
@@ -164,4 +164,4 @@ Y el sacerdote, descendiente de Aarón, estará con los levitas cuando los levit
 
 Porque el pueblo de Israel y los hijos de Leví llevarán la contribución de grano, vino nuevo y aceite a los almacenes, donde se guardan los utensilios para el santuario, los sacerdotes que ministran, los porteros y los cantores.
 
-Así, no descuidaremos la casa de nuestro Dios.
+ Así, no descuidaremos la casa de nuestro Dios.

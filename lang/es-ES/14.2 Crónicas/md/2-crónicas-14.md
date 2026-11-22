@@ -8,13 +8,13 @@ Abías falleció y fue sepultado en la ciudad de David; su hijo Asa lo sucedió 
 
 ## 2 Crónicas 14:2
 
-Asa actuó de manera que fue agradable y justa ante el Señor Dios,
+Asa hizo lo bueno y lo recto ante los ojos del Señor su Dios,
 
 ---
 
 ## 2 Crónicas 14:3
 
-pues eliminó los altares extranjeros y los lugares altos, desmanteló las piedras conmemorativas y derribó los Aserás,
+pues eliminó los altares extranjeros y los lugares altos, desmanteló las piedras conmemorativas y derribó las Aseras,
 
 ---
 
@@ -44,7 +44,7 @@ Porque dijo a Judá: “Construyamos estas ciudades y rodeémoslas con muros y t
 
 ## 2 Crónicas 14:8
 
-Ahora Asa tenía un ejército de 300,000 de Judá, portando grandes escudos y lanzas, y 280,000 de Benjamín, portando escudos y tensando arcos; todos ellos eran guerreros valientes.
+Ahora Asa tenía un ejército de 300 000 de Judá, portando grandes escudos y lanzas, y 280 000 de Benjamín, portando escudos y tensando arcos; todos ellos eran guerreros valientes.
 
 ---
 
@@ -86,4 +86,4 @@ Destruyeron todas las ciudades alrededor de Gerar, porque el terror del Señor h
 
 ## 2 Crónicas 14:15
 
-También atacaron fatalmente a los que poseían ganado, y se llevaron grandes cantidades de ovejas y camellos. Luego regresaron a Jerusalén.
+También atacaron las tiendas de los que poseían ganado, y se llevaron grandes cantidades de ovejas y camellos. Luego regresaron a Jerusalén.

@@ -10,7 +10,7 @@ Caiga mi enseñanza como la lluvia, destilen mis palabras como el rocío, como l
 
 ## Deuteronomio 32:3
 
-Porque proclamaré el nombre del Señor; ¡atribuyendo grandeza a nuestro Dios!
+Porque proclamaré el nombre del Señor; ¡atribuid grandeza a nuestro Dios!
 
 ## Deuteronomio 32:4
 
@@ -66,7 +66,7 @@ Lo provocaron a celos con dioses extraños; con actos detestables lo irritaron.
 
 ## Deuteronomio 32:17
 
-Ofrecieron sacrificios a espíritus que no eran dioses, a dioses que no habían conocido, a dioses nuevos que habían aparecido recientemente, a quienes tus antepasados no temieron.
+Ofrecieron sacrificios a demonios que no eran dioses, a dioses que no habían conocido, a dioses nuevos que habían aparecido recientemente, a quienes tus antepasados no temieron.
 
 ## Deuteronomio 32:18
 
@@ -78,7 +78,7 @@ El Señor lo vio y los rechazó, por la provocación de sus hijos e hijas.
 
 ## Deuteronomio 32:20
 
-Y dijo: ‘y así esconderé mi rostro de ellos, veré cuál será su fin; porque son una generación perversa, hijos en quienes no hay fidelidad.
+Y dijo: ‘Esconderé mi rostro de ellos, veré cuál será su fin; porque son una generación perversa, hijos en quienes no hay fidelidad.
 
 ## Deuteronomio 32:21
 
@@ -118,7 +118,7 @@ Si poseyeran sabiduría, comprenderían esto; discernirían su destino final.
 
 ## Deuteronomio 32:30
 
-¿Cómo podría uno haber perseguido a mil, y dos haber puesto en fuga a diez mil, si su Roca no los hubiera entregado, y el Señor no los hubiera entregado?
+¿Cómo podría uno haber perseguido a mil, y dos haber puesto en fuga a diez mil, si su Roca no los hubiera abandonado, y el Señor no los hubiera entregado?
 
 ## Deuteronomio 32:31
 
@@ -150,7 +150,7 @@ Entonces dirá de ellos: ‘¿Dónde están sus dioses, su roca en la que buscar
 
 ## Deuteronomio 32:38
 
-que entonces, consumieron la grosura de los sacrificios y bebieron el vino de la ofrenda de libación? Que se levanten y os ayuden, que sean vuestra protección!
+que consumieron la grosura de los sacrificios y bebieron el vino de la ofrenda de libación? ¡Que se levanten y os ayuden, que sean vuestra protección!
 
 ## Deuteronomio 32:39
 
@@ -166,7 +166,7 @@ si afilo mi espada reluciente y mi mano toma el juicio, tomaré venganza de mis 
 
 ## Deuteronomio 32:42
 
-Haré que mis flechas se empapen de sangre, y mi espada consuma carne— con la sangre de los muertos y los cautivos, de las cabezas de cabellera larga del enemigo.’
+Haré que mis flechas se empapen de sangre, y mi espada consuma carne —con la sangre de los muertos y los cautivos, de las cabezas de cabellera larga del enemigo—.’
 
 ## Deuteronomio 32:43
 
@@ -182,11 +182,11 @@ Y así, cuando Moisés terminó de decir estas palabras a todo Israel:
 
 ## Deuteronomio 32:46
 
-les dijo: “Tomen a pecho todas las palabras con las que os advierto hoy, para que las instruyáis a vuestros hijos, para que tengan cuidado de seguir todas las palabras de esta ley.
+les dijo: “Tomad a pecho todas las palabras con las que os advierto hoy, para que las enseñéis a vuestros hijos, para que tengan cuidado de seguir todas las palabras de esta ley.
 
 ## Deuteronomio 32:47
 
-Porque no es una palabra vacía para vosotros, sino vuestra propia vida, y por esta palabra viviréis mucho tiempo en la tierra que estáis cruzando el Jordán para poseer.”
+Porque no es una palabra vacía para vosotros, sino vuestra propia vida, y por esta palabra viviréis mucho tiempo en la tierra que vais a poseer al otro lado del Jordán.”
 
 ## Deuteronomio 32:48
 
@@ -202,7 +202,7 @@ Y morirás en el monte al que asciendes y serás reunido a tu pueblo, tal como A
 
 ## Deuteronomio 32:51
 
-porque rompiste la fe conmigo en medio del pueblo de Israel en las aguas de Meribá-Cades, en el desierto de Zin, porque no me santificaste en medio del pueblo de Israel.
+porque me fuiste infiel en medio del pueblo de Israel en las aguas de Meribá-Cades, en el desierto de Zin, porque no me santificaste en medio del pueblo de Israel.
 
 ## Deuteronomio 32:52
 

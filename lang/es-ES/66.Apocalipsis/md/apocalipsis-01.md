@@ -2,84 +2,84 @@
 
 ## Apocalipsis 1:1
 
-La revelación de Jesucristo, que Dios le concedió para mostrar a sus siervos las cosas que deben suceder pronto. Él la dio a conocer enviando a su ángel a su siervo Juan,
+Esta es la revelación de Jesucristo, que Dios le concedió para mostrar a sus siervos lo que tiene que suceder pronto. Jesucristo la dio a conocer enviando a su ángel a su siervo Juan,
 
 ## Apocalipsis 1:2
 
-quien dio testimonio de la palabra de Dios y del testimonio de Jesucristo, de todo lo que vio.
+que ha dado testimonio de todo lo que vio: de la palabra de Dios y del testimonio de Jesucristo.
 
 ## Apocalipsis 1:3
 
-Bienaventurado el que lee en voz alta las palabras de esta profecía, y bienaventurados los que oyen y guardan lo que está escrito en ella, porque el tiempo está cerca.
+Dichoso el que lee en voz alta las palabras de esta profecía, y dichosos los que la escuchan y hacen caso de lo que está escrito en ella, porque el tiempo está cerca.
 
 ## Apocalipsis 1:4
 
-Juan, a las siete iglesias que están en la provincia de Asia: Gracia y paz a vosotros de parte de aquel que es, que era, y que ha de venir, y de los siete espíritus que están delante de su trono,
+De Juan, a las siete iglesias de la provincia de Asia: Que tengáis gracia y paz de parte de aquel que es, que era y que viene, y de parte de los siete espíritus que están delante de su trono,
 
 ## Apocalipsis 1:5
 
-y de Jesucristo, el testigo fiel, el primogénito de los muertos y el soberano de los reyes de la tierra. A aquel que nos ama y nos ha liberado de nuestros pecados con su sangre—
+y de parte de Jesucristo, el testigo fiel, el primero en resucitar de entre los muertos y el que gobierna a los reyes de la tierra. Al que nos ama y nos ha librado de nuestros pecados con su sangre,
 
 ## Apocalipsis 1:6
 
-y nos ha hecho un reino, sacerdotes para su Dios y Padre—a él sea la gloria y el dominio por los siglos de los siglos. Amén.
+y ha hecho de nosotros un reino y sacerdotes al servicio de su Dios y Padre, ¡a él sea la gloria y el poder por siempre jamás! Amén.
 
 ## Apocalipsis 1:7
 
-> He aquí que viene con las nubes,
-> y todo ojo le verá,
-> aun los que le traspasaron;
-> y todas las tribus de la tierra harán lamentación por él.
-> ¡Así será! Amén.
+> ¡Mirad, viene en las nubes!
+>  Todos lo verán con sus propios ojos,
+>  incluso los que lo atravesaron;
+>  y todos los pueblos de la tierra llorarán por él.
+>  ¡Así será! Amén.
 
 ## Apocalipsis 1:8
 
-“Yo soy el Alfa y la Omega,” dice el Señor Dios, “el que es, que era, y que ha de venir, el Todopoderoso.”
+“Yo soy el Alfa y la Omega,” dice el Señor Dios, “el que es, el que era y el que viene, el Todopoderoso.”
 
 ## Apocalipsis 1:9
 
-Yo, Juan, vuestro hermano y compañero en la tribulación, en el reino y en la perseverancia en Jesús, estaba en la isla llamada Patmos a causa de la palabra de Dios y del testimonio de Jesús.
+Yo, Juan, vuestro hermano, que comparto con vosotros en Jesús el sufrimiento, el reino y la constancia, estaba en la isla de Patmos por haber anunciado la palabra de Dios y el testimonio de Jesús.
 
 ## Apocalipsis 1:10
 
-Estaba en el Espíritu en el día del Señor, y oí detrás de mí una gran voz, resonante como una trompeta,
+El día del Señor quedé bajo el poder del Espíritu, y oí detrás de mí una voz fuerte, que sonaba como una trompeta
 
 ## Apocalipsis 1:11
 
-que me decía que escribiera lo que veía en un rollo y lo enviara a las siete iglesias: a Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea.
+y me ordenaba escribir en un rollo lo que viera y enviarlo a las siete iglesias: a Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea.
 
 ## Apocalipsis 1:12
 
-Entonces me volví para ver la voz que hablaba conmigo. Y al volverme, vi siete candelabros de oro,
+Me di la vuelta para ver de quién era la voz que me hablaba, y al volverme vi siete candelabros de oro,
 
 ## Apocalipsis 1:13
 
-y en medio de los candelabros, uno semejante a un hijo de hombre, vestido con una túnica que le llegaba a los pies, y ceñido con un cinto de oro alrededor del pecho.
+y en medio de ellos había alguien que parecía un hijo de hombre, vestido con una túnica larga hasta los pies y con una banda de oro a la altura del pecho.
 
 ## Apocalipsis 1:14
 
-Su cabeza y sus cabellos eran blancos como lana, tan blancos como la nieve, y sus ojos eran como llama de fuego.
+Tenía la cabeza y el cabello blancos como la lana, tan blancos como la nieve, y sus ojos parecían llamas de fuego.
 
 ## Apocalipsis 1:15
 
-Sus pies eran semejantes al bronce bruñido, refulgente como en un horno, y su voz era como el sonido de muchas aguas.
+Sus pies brillaban como el bronce al rojo vivo en un horno, y su voz sonaba como el ruido de un gran caudal de agua.
 
 ## Apocalipsis 1:16
 
-En su mano derecha tenía siete estrellas, y de su boca salía una espada aguda de dos filos. Su rostro era como el sol brillando en todo su esplendor.
+En la mano derecha tenía siete estrellas, y de su boca salía una espada afilada de dos filos. Su cara brillaba como el sol de mediodía.
 
 ## Apocalipsis 1:17
 
-Al verle, caí a sus pies como muerto. Entonces él puso su mano derecha sobre mí y dijo: “No temas. Yo soy el Primero y el Último,
+Cuando lo vi, caí a sus pies como muerto. Entonces él puso su mano derecha sobre mí y me dijo: “No tengas miedo. Yo soy el Primero y el Último,
 
 ## Apocalipsis 1:18
 
-y el Viviente; estuve muerto, y he aquí que vivo por los siglos de los siglos, y tengo las llaves de la muerte y del Hades.
+el que vive; estuve muerto, pero ahora vivo para siempre, y tengo las llaves de la Muerte y del Hades.
 
 ## Apocalipsis 1:19
 
-Escribe, pues, lo que has visto, lo que es ahora y lo que ha de suceder después de estas cosas.
+Así que escribe lo que has visto: lo que está pasando ahora y lo que pasará después.
 
 ## Apocalipsis 1:20
 
-En cuanto a las siete estrellas que viste en mi mano derecha y los siete candelabros de oro: Las siete estrellas son los ángeles de las siete iglesias, y los siete candelabros son las siete iglesias.
+Este es el significado de las siete estrellas que has visto en mi mano derecha y de los siete candelabros de oro: las siete estrellas son los ángeles de las siete iglesias, y los siete candelabros son las siete iglesias.

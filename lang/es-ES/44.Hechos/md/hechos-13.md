@@ -6,7 +6,7 @@ En la iglesia de Antioquía había profetas y maestros: Bernabé, Simeón llamad
 
 ## Hechos 13:2
 
-Mientras adoraban y ayunaban, sirviendo al Señor, el Espíritu Santo habló: “Apartadme a Bernabé y a Saulo para la obra a la que los he llamado.”
+Mientras adoraban y ayunaban, sirviendo al Señor, el Espíritu Santo dijo: “Separad para mí a Bernabé y a Saulo, para que hagan el trabajo al que los he llamado.”
 
 ## Hechos 13:3
 
@@ -138,20 +138,20 @@ y durante muchos días se apareció a los que lo habían acompañado desde Galil
 
 lo ha cumplido para nosotros, sus hijos, resucitando a Jesús. Como está escrito en el segundo Salmo:
 
-> ‘Tú eres mi Hijo;
-> hoy te he engendrado.’
+>  ‘Tú eres mi Hijo;
+>  hoy te he engendrado.’
 
 ## Hechos 13:34
 
 Dios lo resucitó de entre los muertos, asegurando que nunca estaría sujeto a corrupción. Como Dios ha dicho,
 
-> ‘Os concederé las santas y seguras bendiciones prometidas a David.’
+>  ‘Os concederé las santas y seguras bendiciones prometidas a David.’
 
 ## Hechos 13:35
 
 Así también se dice en otro lugar:
 
-> ‘No permitirás que tu Santo vea corrupción.’
+>  ‘No permitirás que tu Santo vea corrupción.’
 
 ## Hechos 13:36
 
@@ -176,10 +176,10 @@ Tened cuidado de que no os suceda lo que dijeron los profetas:
 ## Hechos 13:41
 
 > ‘Mirad, burladores,
-> mirad con asombro y desapareced,
-> porque voy a hacer algo en vuestros días
-> que nunca creeríais,
-> aunque alguien os lo contara.’”
+>  mirad con asombro y desapareced,
+>  porque voy a hacer algo en vuestros días que nunca creeríais,
+>  aunque alguien os lo contara.
+> ’”
 
 ---
 
@@ -199,7 +199,7 @@ El siguiente día de reposo, casi toda la ciudad se reunió para escuchar la pal
 
 ## Hechos 13:45
 
-Cuando los líderes judíos vieron a las multitudes, se llenaron de celos. Comenzaron a contradecir lo que Pablo decía y hablaron abusivamente contra él.
+Cuando los líderes judíos vieron a las multitudes, se llenaron de celos. Comenzaron a contradecir lo que Pablo decía y lo insultaban.
 
 ## Hechos 13:46
 
@@ -207,10 +207,10 @@ Entonces Pablo y Bernabé hablaron con valentía: “Era necesario hablaros prim
 
 ## Hechos 13:47
 
-Porque el Señor nos ha instruido:
+Porque el Señor nos ha mandado:
 
-> ‘Te he puesto como luz para los gentiles,
-> para que lleves la salvación hasta los confines de la tierra.’”
+>  ‘Te he puesto como luz para los gentiles,
+>  para que lleves la salvación hasta los confines de la tierra.’”
 
 ## Hechos 13:48
 

@@ -72,7 +72,7 @@ No te regocijes cuando caiga tu enemigo, y no dejes que tu corazón se alegre cu
 
 ## Proverbios 24:18
 
-no sea que el Señor lo note y aparte su atención de ellos.
+no sea que el Señor lo note y lo desapruebe, y aparte su ira de ellos.
 
 ## Proverbios 24:19
 
@@ -108,7 +108,7 @@ Una respuesta honesta y sincera es tan agradable como un beso suave.
 
 ## Proverbios 24:27
 
-Prepara tu trabajo afuera, y hazlo listo en el campo; después, edifica tu casa.
+Prepara tu trabajo afuera, y ten listo tu campo; después, edifica tu casa.
 
 ## Proverbios 24:28
 

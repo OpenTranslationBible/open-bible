@@ -2,7 +2,7 @@
 
 ## Génesis 30:1
 
-Cuando Raquel observó que no estaba teniendo hijos para Jacob, se puso envidiosa de su hermana y le dijo a Jacob: “¡Dame hijos, o si no moriré!”
+Cuando Raquel vio que no le daba hijos a Jacob, tuvo envidia de su hermana y le dijo a Jacob: “¡Dame hijos, o si no moriré!”
 
 ## Génesis 30:2
 
@@ -86,7 +86,7 @@ Después tuvo una hija y la llamó Dina.
 
 ## Génesis 30:22
 
-Dios se acordó de Raquel, y Dios la escuchó y le permitió concebir.
+Dios se acordó de Raquel, y Dios la escuchó y hizo que concibiera.
 
 ## Génesis 30:23
 

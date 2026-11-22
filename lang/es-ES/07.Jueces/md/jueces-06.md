@@ -90,7 +90,7 @@ Entonces el ángel del Señor tocó la carne y los panes sin levadura con la pun
 
 ## Jueces 6:22
 
-Cuando Gedeón comprendió que era el ángel del Señor, exclamó: “¡Ay, Señor Soberano! ¡He visto al ángel del Señor cara a cara!”
+Cuando Gedeón comprendió que era el ángel del Señor, exclamó: “¡Ay, Señor Dios! ¡He visto al ángel del Señor cara a cara!”
 
 ## Jueces 6:23
 
@@ -154,7 +154,7 @@ mira, pondré un vellón de lana en la era. Si hay rocío solo en el vellón y t
 
 ## Jueces 6:38
 
-Y así fue. Gedeón se levantó temprano al día siguiente; exprimió el vellón y sacó el rocío—un tazón lleno de agua.
+Y así fue. Gedeón se levantó temprano al día siguiente; exprimió el vellón y sacó el rocío —un tazón lleno de agua—.
 
 ## Jueces 6:39
 

@@ -61,7 +61,7 @@ El vengador de la sangre es quien debe ejecutar al asesino; cuando el vengador e
 Si alguien empuja a otro por odio, o le lanza algo con intención maliciosa, resultando en muerte,
 
 ## Números 35:21
-o si alguien golpea a otro con hostilidad, causando la muerte, el perpetrador es un asesino y debe ser condenado a muerte. El vengador de la sangre ejecutará al asesino cuando se encuentren.
+o si alguien golpea a otro con la mano con hostilidad, causando la muerte, el perpetrador es un asesino y debe ser condenado a muerte. El vengador de la sangre ejecutará al asesino cuando se encuentren.
 
 ## Números 35:22
 “‘Sin embargo, si alguien empuja a otro repentinamente sin hostilidad, o lanza cualquier objeto sin intención maliciosa,
@@ -91,7 +91,7 @@ El acusado debe permanecer en la ciudad de refugio hasta la muerte del sumo sace
 “‘Cualquiera que mate a otro será condenado a muerte como asesino solo con el testimonio de testigos. Nadie debe ser condenado a muerte con el testimonio de un solo testigo.
 
 ## Números 35:31
-“‘No aceptéis un rescate por la vida de un asesino que merece morir. Deben ser condenados a muerte.
+“‘No aceptéis un rescate por la vida de un asesino que merece morir. Debe ser condenado a muerte.
 
 ## Números 35:32
 “‘No aceptéis un rescate por nadie que haya huido a una ciudad de refugio, permitiéndole regresar y vivir en su propia tierra antes de la muerte del sumo sacerdote.

@@ -4,7 +4,7 @@
 Cuando el rey Ezequías recibió el informe, rasgó sus vestiduras, se vistió de cilicio y entró en la casa del Señor.
 
 ## Isaías 37:2
-Envió a Eliaquim, que estaba a cargo del palacio, a Sebna el escriba y a los ancianos de los sacerdotes, todos vestidos de cilicio, al profeta Isaías, hijo de Amoz.
+Envió a Eliacim, que estaba a cargo del palacio, a Sebna el escriba y a los ancianos de los sacerdotes, todos vestidos de cilicio, al profeta Isaías, hijo de Amoz.
 
 ## Isaías 37:3
 Le dijeron: “Esto es lo que dice Ezequías: ‘Este día es de angustia, reprensión y humillación, como cuando los hijos llegan al punto de nacer, pero no hay fuerza para darlos a luz.
@@ -19,25 +19,25 @@ Los mensajeros del rey Ezequías fueron a Isaías.
 Isaías les dijo: “Esto es lo que diréis a vuestro señor: ‘Esto es lo que dice el Señor: No temáis las palabras que habéis oído, con las cuales los siervos del rey de Asiria me han blasfemado.
 
 ## Isaías 37:7
-He aquí, pondré un espíritu en él, de modo que cuando oiga cierto informe, regresará a su propia tierra, y allí haré que caiga a espada.’”
+Mirad, voy a poner en él un espíritu que hará que, al oír cierta noticia, se vuelva a su país, y allí haré que muera a espada.’”
 
 ## Isaías 37:8
 Cuando el comandante de campo regresó, encontró al rey de Asiria combatiendo contra Libna, porque había oído que el rey había dejado Laquis.
 
 ## Isaías 37:9
-Ahora Senaquerib oyó acerca de Tirhakah, rey de Cus, “Ha salido para luchar contra ti.” Al oír esto, envió mensajeros a Ezequías, diciendo,
+Senaquerib oyó decir acerca de Tirhakah, rey de Cus: “Ha salido para luchar contra ti.” Al oír esto, envió mensajeros a Ezequías, diciendo,
 
 ## Isaías 37:10
 “Esto es lo que diréis a Ezequías rey de Judá: ‘No dejes que tu Dios, en quien confías, te engañe diciendo, “Jerusalén no será entregada en manos del rey de Asiria.”
 
 ## Isaías 37:11
-Seguramente habéis oído lo que los reyes de Asiria han hecho a todas las tierras, destruyéndolas completamente. ¿Serás tú librado?
+Sin duda has oído lo que los reyes de Asiria han hecho a todas las tierras, destruyéndolas completamente. ¿Serás tú librado?
 
 ## Isaías 37:12
-¿Acaso los dioses de las naciones que mis antepasados destruyeron los libraron—Gozán, Harán, Rezef, y la gente de Edén que estaba en Telasar?
+¿Acaso los dioses de las naciones que mis antepasados destruyeron los libraron —Gozán, Harán, Rezef, y la gente de Edén que estaba en Telasar—?
 
 ## Isaías 37:13
-¿Dónde está el rey de Hamat, el rey de Arpad, o los reyes de la ciudad de Sefarvaim, Hena e Ivvah?’”
+¿Dónde está el rey de Hamat, el rey de Arpad, o los reyes de la ciudad de Sefarvaim, Hena e Iva?’”
 
 ## Isaías 37:14
 Ezequías tomó la carta de los mensajeros y la leyó. Luego subió a la casa del Señor y la extendió ante el Señor.
@@ -46,10 +46,10 @@ Ezequías tomó la carta de los mensajeros y la leyó. Luego subió a la casa de
 Y Ezequías ofreció su oración al Señor:
 
 ## Isaías 37:16
-“Oh Señor de los ejércitos, Dios de Israel, que estás entronizado sobre los querubines, tú solo eres Dios sobre todos los reinos de la tierra. Tú has hecho el cielo y la tierra.
+“Señor de los ejércitos, Dios de Israel, que tienes tu trono sobre los querubines: solo Tú eres Dios de todos los reinos de la tierra. Tú hiciste el cielo y la tierra.
 
 ## Isaías 37:17
-Inclina tu oído, oh Señor, y oye; abre tus ojos, oh Señor, y ve; y escucha todas las palabras que Senaquerib ha enviado para mofarse del Dios viviente.
+Escucha, Señor, presta oído; abre los ojos, Señor, y mira; oye todo lo que ha mandado decir Senaquerib para burlarse del Dios vivo.
 
 ## Isaías 37:18
 En verdad, oh Señor, los reyes de Asiria han devastado todas las naciones y sus tierras,
@@ -70,7 +70,7 @@ esta es la palabra que el Señor ha hablado contra él: “La virgen hija de Sio
 ¿A quién has desafiado y blasfemado? ¿Y contra quién has alzado tu voz y levantado tus ojos con orgullo? ¡Contra el Santo de Israel!
 
 ## Isaías 37:24
-Por tus siervos has mofado al Señor, y has dicho, ‘Con mis muchos carros he ascendido a las alturas de las montañas, a los más remotos rincones del Líbano. He cortado sus cedros más altos, sus mejores enebros. He alcanzado sus alturas más remotas, su bosque más denso.
+Por tus siervos te has mofado del Señor, y has dicho, ‘Con mis muchos carros he ascendido a las alturas de las montañas, a los más remotos rincones del Líbano. He cortado sus cedros más altos, sus mejores enebros. He alcanzado sus alturas más remotas, su bosque más denso.
 
 ## Isaías 37:25
 He cavado pozos y bebido aguas, y con la planta de mis pies he secado todos los arroyos de Egipto.’
@@ -106,7 +106,7 @@ Regresará por el mismo camino por el que vino; no entrará en esta ciudad,’ d
 ‘Protegeré esta ciudad y la salvaré, por mi causa y por la causa de mi siervo David.’”
 
 ## Isaías 37:36
-Entonces el ángel del Señor salió y mató a 185,000 en el campamento de los asirios. Cuando la gente se levantó temprano en la mañana, he aquí, todos eran cadáveres.
+Entonces el ángel del Señor salió y mató a 185 000 hombres en el campamento de los asirios. Cuando la gente se levantó de madrugada, se encontró con que todos ellos eran cadáveres.
 
 ## Isaías 37:37
 Así que Senaquerib rey de Asiria partió y regresó a casa, y se quedó en Nínive.

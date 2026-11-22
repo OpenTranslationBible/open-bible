@@ -31,7 +31,7 @@ En el noveno mes del quinto año de Joacim hijo de Josías, rey de Judá, se pro
 Entonces Baruc leyó del rollo las palabras de Jeremías a todo el pueblo en la casa del Señor, en la cámara de Gemarías hijo de Safán el escriba, en el patio superior, a la entrada de la Puerta Nueva de la casa del Señor.
 
 ## Jeremías 36:11
-Cuando Micaías hijo de Gemarías, hijo de Safán, oyó todas las palabras del rollo,
+Cuando Micaías hijo de Gemarías, hijo de Safán, oyó todas las palabras del Señor que estaban en el rollo,
 
 ## Jeremías 36:12
 bajó a la cámara del escriba en el palacio real, donde estaban sentados todos los oficiales: Elisama el escriba, Delaías hijo de Semaías, Elnatán hijo de Acbor, Gemarías hijo de Safán, Sedequías hijo de Hananías, y todos los demás oficiales.
@@ -55,7 +55,7 @@ Luego preguntaron a Baruc: “Dinos, ¿cómo llegaste a escribir todo esto? ¿Fu
 “Sí,” respondió Baruc, “él me dictó todas estas palabras, y yo las escribí con tinta en el rollo.”
 
 ## Jeremías 36:19
-Entonces los oficiales aconsejaron a Baruc: “Tú y Jeremías debéis encontrar un lugar seguro. No dejen que nadie sepa dónde están.”
+Entonces los oficiales aconsejaron a Baruc: “Tú y Jeremías debéis encontrar un lugar seguro. No dejéis que nadie sepa dónde estáis.”
 
 ## Jeremías 36:20
 Colocaron el rollo en la cámara de Elisama el escriba y fueron al rey en el patio, informándole de todo.

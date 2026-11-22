@@ -24,7 +24,7 @@ Cuando los discípulos cruzaron al otro lado del mar, se dieron cuenta de que ha
 
 ## Mateo 16:6
 
-Jesús les advirtió: “Tened cuidado y estad alerta contra la influencia de los fariseos y saduceos.”
+Jesús les advirtió: “Tened cuidado y estad alerta contra la levadura de los fariseos y saduceos.”
 
 ## Mateo 16:7
 
@@ -44,7 +44,7 @@ Consciente de su discusión, Jesús dijo: “Hombres de poca fe, ¿por qué est�
 
 ## Mateo 16:11
 
-¿Cómo es que no entendéis que no os hablaba del pan? Sino que os guardéis de la levadura de los fariseos y saduceos.”
+¿Cómo es que no entendéis que no os hablaba del pan? Guardaos, más bien, de la levadura de los fariseos y saduceos.”
 
 ## Mateo 16:12
 
@@ -74,11 +74,11 @@ Jesús respondió: “Bendito eres, Simón hijo de Jonás, porque esto no te lo 
 
 ## Mateo 16:18
 
-Y yo te digo que tú eres Pedro, y sobre esta roca edificaré Mi iglesia, y las puertas del Hades no prevalecerán contra ella.
+Y yo te digo que tú eres Pedro, y sobre esta roca construiré Mi iglesia, y las puertas del Hades no podrán vencerla.
 
 ## Mateo 16:19
 
-Te confiaré la autoridad del reino de los cielos; lo que ates en la tierra será atado en el cielo, y lo que desates en la tierra será desatado en el cielo.”
+Te confiaré las llaves del reino de los cielos; lo que ates en la tierra será atado en el cielo, y lo que desates en la tierra será desatado en el cielo.”
 
 ## Mateo 16:20
 

@@ -26,7 +26,7 @@ Al abrirla, vio al bebé llorando y sintió compasión por él, diciendo: “Est
 
 ## Éxodo 2:7
 
-Entonces su hermana dijo a la hija del faraón: “¿Quieres que vaya y llame a una mujer hebrea que esté amamantando, para que críe al niño para ti?”
+Entonces su hermana dijo a la hija del faraón: “¿Quieres que vaya y llame a una mujer hebrea que esté amamantando, para que te amamante al niño?”
 
 ## Éxodo 2:8
 
@@ -34,7 +34,7 @@ Entonces su hermana dijo a la hija del faraón: “¿Quieres que vaya y llame a 
 
 ## Éxodo 2:9
 
-La hija del faraón le dijo: “Lleva a este niño y críamelo, y yo te pagaré.” Así que la mujer tomó al niño y lo crió.
+La hija del faraón le dijo: “Llévate a este niño y amamántalo por mí, y yo te pagaré.” Así que la mujer tomó al niño y lo amamantó.
 
 ## Éxodo 2:10
 
@@ -78,7 +78,7 @@ Ellas respondieron: “Un egipcio nos rescató de los pastores; incluso sacó ag
 
 ## Éxodo 2:20
 
-“¿Dónde está él?” preguntó Reuel a sus hijas. “¿Por qué lo habéis dejado? Invitadlo a unirse a nosotros para una comida.”
+“¿Dónde está?” preguntó Reuel a sus hijas. “¿Por qué lo habéis dejado? Invitadlo a comer con nosotros.”
 
 ## Éxodo 2:21
 
@@ -98,4 +98,4 @@ Dios escuchó sus gemidos y se acordó de su pacto con Abraham, Isaac y Jacob.
 
 ## Éxodo 2:25
 
-Dios miró a los israelitas y se dio cuenta de ellos.
+Dios miró a los israelitas y se ocupó de ellos.

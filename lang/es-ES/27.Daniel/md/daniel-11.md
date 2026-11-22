@@ -78,7 +78,7 @@ Después de esto, volverá hacia las fortalezas de su propia tierra, pero tropez
 
 ## Daniel 11:20
 
-Su sucesor enviará a un oficial para recaudar impuestos para mantener el esplendor real. Sin embargo, en pocos años será destruido, pero no en ira ni en batalla.
+Su sucesor enviará a un oficial para recaudar impuestos para mantener el esplendor real. Sin embargo, en pocos días será destruido, pero no en ira ni en batalla.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ En el tiempo señalado invadirá nuevamente el Sur, pero esta vez el resultado s
 
 ## Daniel 11:30
 
-Naves de las regiones occidentales se opondrán a él, y perderá el ánimo. Entonces se volverá y descargará su furia contra el pacto sagrado. Regresará y mostrará favor a los que abandonen el pacto sagrado.
+Naves de Quitim se opondrán a él, y perderá el ánimo. Entonces se volverá y descargará su furia contra el pacto sagrado. Regresará y mostrará favor a los que abandonen el pacto sagrado.
 
 ## Daniel 11:31
 
@@ -146,15 +146,15 @@ El rey actuará según sus propios deseos. Se exaltará y magnificará sobre tod
 
 ## Daniel 11:37
 
-No mostrará respeto por las deidades de sus antepasados ni por la que es querida por las mujeres, ni respetará a ningún dios, sino que se exaltará sobre todos ellos.
+No mostrará respeto por las deidades de sus antepasados ni por el que es amado por las mujeres, ni respetará a ningún dios, sino que se exaltará sobre todos ellos.
 
 ## Daniel 11:38
 
-En lugar de ellos, honrará a un dios de fortalezas; un dios desconocido para sus antepasados lo honrará con oro y plata, con piedras preciosas y costosos regalos.
+En lugar de ellos, honrará a un dios de fortalezas; a un dios desconocido para sus antepasados lo honrará con oro y plata, con piedras preciosas y costosos regalos.
 
 ## Daniel 11:39
 
-Atacará las fortalezas más poderosas con la ayuda de un dios extranjero y honrará grandemente a aquellos que lo reconozcan. Los hará gobernantes sobre muchas personas y distribuirá la tierra a un costo.
+Atacará las fortalezas más poderosas con la ayuda de un dios extranjero y honrará grandemente a aquellos que lo reconozcan. Los hará gobernantes sobre muchas personas y distribuirá la tierra por precio.
 
 ## Daniel 11:40
 
@@ -174,7 +174,7 @@ Se apoderará de los tesoros de oro y plata y de todas las riquezas de Egipto, c
 
 ## Daniel 11:44
 
-Pero los informes del este y del norte lo alarmarán, en su lugar saldrá furioso: para destruir y aniquilar a muchos.
+Pero los informes del este y del norte lo alarmarán, y saldrá furioso para destruir y aniquilar a muchos.
 
 ## Daniel 11:45
 

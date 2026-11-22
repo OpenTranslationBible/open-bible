@@ -56,25 +56,25 @@ Además, Uzías construyó torres en Jerusalén en la Puerta de la Esquina, la P
 
 ## 2 Crónicas 26:10
 
-Construyó torres en el desierto y cavó muchos pozos, porque tenía mucho ganado, tanto en la llanura como en el llano. También tenía agricultores y viñadores en la región montañosa y campos fértiles, porque amaba la tierra.
+Construyó torres en el desierto y cavó muchos pozos, porque tenía mucho ganado, tanto en la Sefelá como en la llanura. También tenía agricultores y viñadores en la región montañosa y campos fértiles, porque amaba la tierra.
 
 ---
 
 ## 2 Crónicas 26:11
 
-Además, Uzías tenía un ejército listo para la batalla, que entraba en combate por divisiones según el número de su registro, tal como estaba registrado por el escriba Jeiel y el oficial Maaseías, bajo la dirección de Hananías, uno de los oficiales del rey.
+Además, Uzías tenía un ejército listo para la batalla, que entraba en combate por divisiones según el número de su registro, tal como estaba registrado por el escriba Jeiel y el oficial Maasías, bajo la dirección de Hananías, uno de los oficiales del rey.
 
 ---
 
 ## 2 Crónicas 26:12
 
-El número total de los líderes de las familias, valientes guerreros, era de 2,600.
+El número total de los líderes de las familias, valientes guerreros, era de 2 600.
 
 ---
 
 ## 2 Crónicas 26:13
 
-Bajo su mando había un formidable ejército de 307,500, que podían entrar en batalla con gran fuerza para ayudar al rey contra los adversarios.
+Bajo su mando había un formidable ejército de 307 500, que podían entrar en batalla con gran fuerza para ayudar al rey contra los adversarios.
 
 ---
 
@@ -87,7 +87,7 @@ Además, Uzías equipó a todo el ejército con escudos, lanzas, cascos, armadur
 ## 2 Crónicas 26:15
 
 Hizo dispositivos hábilmente diseñados en Jerusalén para estar en las torres y en las esquinas, con el propósito de disparar flechas y grandes piedras.  
-Y su fama se extendió lejos, porque fue maravillosamente ayudado hasta que se hizo fuerte.
+ Y su fama se extendió lejos, porque fue maravillosamente ayudado hasta que se hizo fuerte.
 
 ---
 
@@ -124,7 +124,7 @@ Azarías el sumo sacerdote y todos los sacerdotes lo miraron, y he aquí, estaba
 ## 2 Crónicas 26:21
 
 El rey Uzías fue leproso hasta el día de su muerte; y vivió en una casa separada, siendo leproso, porque fue apartado de la casa del Señor.  
-Y su hijo Jotam estaba a cargo de la casa del rey, juzgando al pueblo de la tierra.
+ Y su hijo Jotam estaba a cargo de la casa del rey, juzgando al pueblo de la tierra.
 
 ---
 
@@ -137,4 +137,4 @@ Ahora el resto de los actos de Uzías, desde el principio hasta el fin, fueron r
 ## 2 Crónicas 26:23
 
 Así que Uzías fue sepultado con sus antepasados, y lo enterraron con sus padres en el campo de la tumba que pertenecía a los reyes, porque dijeron: “Es un leproso.”  
-Y su hijo Jotam se convirtió en rey en su lugar.
+ Y su hijo Jotam se convirtió en rey en su lugar.

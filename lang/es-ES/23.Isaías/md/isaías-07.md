@@ -14,7 +14,7 @@ Entonces el Señor dijo a Isaías: “Sal ahora al encuentro de Acaz, tú y tu h
 
 ## Isaías 7:4
 
-Dile, ‘Ten cuidado, mantén la calma, no temas, y no pierdas el ánimo a causa de estos dos tizones humeantes—por la furia de Rezín y Aram y del hijo de Remalías.
+Dile, ‘Ten cuidado, mantén la calma, no temas, y no pierdas el ánimo a causa de estos dos tizones humeantes —por la furia de Rezín y Aram y del hijo de Remalías—.
 
 ## Isaías 7:5
 
@@ -26,7 +26,7 @@ Aram, Efraín, y el hijo de Remalías han tramado el mal contra ti, diciendo,
 
 ## Isaías 7:7
 
-Así dice el Señor Soberano: “‘No se mantendrá, ni sucederá.
+Así dice el Señor Dios: “‘No se mantendrá, ni sucederá.
 
 ## Isaías 7:8
 
@@ -54,11 +54,11 @@ Entonces Isaías dijo, “¡Escucha ahora, oh casa de David! ¿No es suficiente 
 
 ## Isaías 7:14
 
-Por tanto, el mismo Señor os dará una señal: He aquí, la joven virgen concebirá y dará a luz un hijo, y llamará su nombre Emanuel.
+Por tanto, el mismo Señor os dará una señal: He aquí, la virgen concebirá y dará a luz un hijo, y llamará su nombre Emanuel.
 
 ## Isaías 7:15
 
-Comerá cuajada y miel para cuando sepa rechazar el mal y escoger el bien,
+Comerá cuajada y miel cuando ya sepa rechazar lo malo y elegir lo bueno,
 
 ## Isaías 7:16
 
@@ -68,7 +68,7 @@ porque antes de que el niño sepa rechazar el mal y escoger el bien, la tierra d
 
 ## Isaías 7:17
 
-El Señor traerá sobre ti, tu pueblo, y la casa de tu padre días como no ha habido desde que Efraín se separó de Judá—traerá al rey de Asiria.”
+El Señor traerá sobre ti, tu pueblo, y la casa de tu padre días como no ha habido desde que Efraín se separó de Judá —traerá al rey de Asiria—.”
 
 ## Isaías 7:18
 
@@ -80,7 +80,7 @@ Vendrán y se posarán en los barrancos escarpados, en las hendiduras de las roc
 
 ## Isaías 7:20
 
-En ese día, el Señor usará una navaja alquilada de más allá del Éufrates—el rey de Asiria—para afeitar tu cabeza y el vello de tus piernas, y también quitar tu barba.
+En ese día, el Señor usará una navaja alquilada de más allá del Éufrates —el rey de Asiria— para afeitar tu cabeza y el vello de tus piernas, y también quitar tu barba.
 
 ## Isaías 7:21
 

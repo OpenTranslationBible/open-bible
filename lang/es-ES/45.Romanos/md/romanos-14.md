@@ -44,9 +44,9 @@ Para este propósito, Cristo murió y volvió a la vida, para que él sea el Se�
 
 Como está escrito:
 
-> “‘Tan cierto como que vivo,’ dice el Señor,
-> ‘ante mí se doblará toda rodilla;
-> toda lengua reconocerá a Dios.’”
+>  “‘Tan cierto como que vivo,’ dice el Señor,
+>  ‘ante mí se doblará toda rodilla;
+>  toda lengua reconocerá a Dios.’”
 
 ## Romanos 14:12
 
@@ -54,7 +54,7 @@ Así que, cada uno de nosotros dará cuenta personal a Dios.
 
 ## Romanos 14:13
 
-Por lo tanto, dejemos de juzgarnos unos a otros. En su lugar, decidid no poner tropiezo u obstáculo en el camino de un hermano o hermana.
+Por lo tanto, dejemos de juzgarnos unos a otros. Más bien, decidid no poner tropiezo u obstáculo en el camino de un hermano o hermana.
 
 ## Romanos 14:14
 

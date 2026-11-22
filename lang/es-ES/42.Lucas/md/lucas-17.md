@@ -24,7 +24,7 @@ Los apóstoles imploraron al Señor: “¡Fortalece nuestra fe!”
 
 ## Lucas 17:6
 
-El Señor respondió: “Si tenéis fe tan pequeña como un grano de mostaza, podríais decir a este árbol de morera: ‘Desarráigate y plántate en el mar’, y os obedecería.
+El Señor respondió: “Si tuvierais una fe tan pequeña como una semilla de mostaza, podríais decirle a esta morera: ‘Arráncate de raíz y plántate en el mar’, y os obedecería.
 
 ---
 
@@ -68,7 +68,7 @@ Uno de ellos, al darse cuenta de que había sido sanado, regresó, glorificando 
 
 ## Lucas 17:16
 
-Cayó a los pies de Jesús y expresó su gratitud—y era un samaritano.
+Cayó a los pies de Jesús y expresó su gratitud —y era un samaritano—.
 
 ## Lucas 17:17
 

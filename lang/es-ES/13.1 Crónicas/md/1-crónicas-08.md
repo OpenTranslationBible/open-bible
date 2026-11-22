@@ -4,11 +4,11 @@
 
 Benjamín fue padre de:
 
-> Bela su primogénito, Asbel el segundo, Aharah el tercero,
+>  Bela su primogénito, Asbel el segundo, Ahara el tercero,
 
 ## 1 Crónicas 8:2
 
-> Nohah fue el cuarto, y Rapha el quinto.
+> Noha fue el cuarto, y Rafa el quinto.
 
 ---
 
@@ -16,11 +16,11 @@ Benjamín fue padre de:
 
 Los hijos de Bela incluyeron:
 
-> Addar, Gera, Abihud,
+>  Addar, Gera, Abihud,
 
 ## 1 Crónicas 8:4
 
-> Abisúa, y Naamán, y Ahoah,
+> Abisúa, y Naamán, y Ahoa,
 
 ## 1 Crónicas 8:5
 
@@ -31,36 +31,35 @@ Los hijos de Bela incluyeron:
 ## 1 Crónicas 8:6
 
 Estos son los descendientes de Ehud.  
-Ellos eran los líderes de las familias que vivían en Geba,
+ Ellos eran los líderes de las familias que vivían en Geba,
 
-> y fueron llevados al exilio a Manahat:
+>  y fueron llevados al exilio a Manahat:
 
 ---
 
 ## 1 Crónicas 8:7
 
-> a saber, Naamán, Ahijah, y Gera—él los llevó al exilio.  
-> Y él fue el padre de Uzza y Ahihud.
+> a saber, Naamán, Ahías y Gera —él los llevó al exilio—.  
+>  Y él fue el padre de Uza y Ahihud.
 
 ---
 
 ## 1 Crónicas 8:8
 
-Saharaim tuvo hijos en la tierra de Moab  
-después de haber despedido a Husim y Baara sus esposas.
+Saharaim tuvo hijos en la tierra de Moab después de haber despedido a Husim y Baara sus esposas.
 
 ---
 
 ## 1 Crónicas 8:9
 
-A través de Hodesh su esposa, tuvo:
+Con Hodes su esposa, tuvo: Jobab,
 
-> Jobab, Zibia, Mesa, Malcam,
+>  Zibia, Mesa, Malcam,
 
 ## 1 Crónicas 8:10
 
-> Jeuz, Sachia, y Mirmah.  
-> Estos fueron sus hijos, líderes de sus familias.
+> Jeuz, Saquías y Mirma.  
+>  Estos fueron sus hijos, líderes de sus familias.
 
 ---
 
@@ -68,7 +67,7 @@ A través de Hodesh su esposa, tuvo:
 
 Con Husim, engendró a:
 
-> Abitub y Elpaal.
+>  Abitub y Elpaal.
 
 ---
 
@@ -76,14 +75,14 @@ Con Husim, engendró a:
 
 Los hijos de Elpaal fueron:
 
-> Eber, Misam, y Semed—quien construyó Ono y Lod con sus ciudades—
+>  Eber, Misam, y Semed —quien construyó Ono y Lod con sus ciudades—
 
 ---
 
 ## 1 Crónicas 8:13
 
-> y Bería y Sema, que eran líderes de las familias  
-> de los habitantes de Aijalon, que expulsaron a los habitantes de Gat.
+> y Bería y Sema, que eran líderes de las familias de los habitantes de Ajalón,  
+>  que expulsaron a los habitantes de Gat.
 
 ---
 
@@ -107,13 +106,13 @@ Zebadías, y Mesulam, Hizki, Heber,
 
 ## 1 Crónicas 8:18
 
-Ismerai, e Izliah, y Jobab fueron los hijos de Elpaal.
+Ismerai, e Izlías, y Jobab fueron los hijos de Elpaal.
 
 ---
 
 ## 1 Crónicas 8:19
 
-con Jakim, y Zicri, y Zabdi,
+con Jaquim, y Zicri, y Zabdi,
 
 ## 1 Crónicas 8:20
 
@@ -139,13 +138,13 @@ Hananías, y Elam, y Antotías,
 
 ## 1 Crónicas 8:25
 
-Ifdeías, y Penuel -hijos de Sasac.
+Ifdeías y Penuel eran hijos de Sasac.
 
 ---
 
 ## 1 Crónicas 8:26
 
-Samsherai, y Seharías, y Atalías,
+Samserai, y Seharías, y Atalías,
 
 ## 1 Crónicas 8:27
 
@@ -157,15 +156,15 @@ Jaareías, y Elías, y Zicri fueron los hijos de Jeroham.
 
 Estos fueron líderes de familias según sus generaciones,
 
-> hombres prominentes que vivieron en Jerusalén.
+>  hombres prominentes que vivieron en Jerusalén.
 
 ---
 
 ## 1 Crónicas 8:29
 
-Ahora en Gabaón, Jeiel, el patriarca de Gabaón, vivía,
+En Gabaón vivía Jeiel, el patriarca de Gabaón,
 
-> y el nombre de su esposa era Maaca.
+>  y el nombre de su esposa era Maaca.
 
 ---
 
@@ -181,9 +180,9 @@ Gedor, y Ahio, y Zequer.
 
 ## 1 Crónicas 8:32
 
-Micloth fue el padre de Simea.
+Miclot fue el padre de Simea.
 
-> También residieron con sus parientes en Jerusalén frente a sus otros parientes.
+>  También residieron con sus parientes en Jerusalén frente a sus otros parientes.
 
 ---
 
@@ -191,8 +190,8 @@ Micloth fue el padre de Simea.
 
 Ner fue el padre de la línea de Quis,
 
-> Quis fue padre de Saúl,  
-> Saúl fue el padre de Jonatán, Malquisúa, Abinadab, y Es-baal.
+>  Quis fue padre de Saúl,  
+>  Saúl fue el padre de Jonatán, Malquisúa, Abinadab, y Es-baal.
 
 ---
 
@@ -200,7 +199,7 @@ Ner fue el padre de la línea de Quis,
 
 El hijo de Jonatán fue Merib-baal,
 
-> y Merib-baal fue padre de Micaía.
+>  y Merib-baal fue padre de Micaía.
 
 ---
 
@@ -208,26 +207,26 @@ El hijo de Jonatán fue Merib-baal,
 
 Los descendientes de Micaía fueron:
 
-> Pitón, Melec, Tarea, y Ahaz.
+>  Pitón, Melec, Tarea y Acaz.
 
 ---
 
 ## 1 Crónicas 8:36
 
-Ahaz fue el padre de Joada,
+Acaz fue el padre de Joada,
 
-> y Joada fue el padre de Alemet, Azmavet, y Zimri;  
-> y Zimri fue el padre de Moza.
+>  y Joada fue el padre de Alemet, Azmavet, y Zimri;  
+>  y Zimri fue el padre de Moza.
 
 ---
 
 ## 1 Crónicas 8:37
 
 Moza fue padre de Binea;  
-Rafa fue su hijo,
+ Rafa fue su hijo,
 
-> Eleasa su hijo,  
-> Azel su hijo.
+>  Eleasa su hijo,  
+>  Azel su hijo.
 
 ---
 
@@ -235,8 +234,8 @@ Rafa fue su hijo,
 
 Azel tuvo seis hijos, y estos son sus nombres:
 
-> Azricam, Boqueru, Ismael, Seharías, Abdías, y Hanán.  
-> Todos estos fueron los descendientes de Azel.
+>  Azricam, Boqueru, Ismael, Seharías, Abdías, y Hanán.  
+>  Todos estos fueron los descendientes de Azel.
 
 ---
 
@@ -244,7 +243,7 @@ Azel tuvo seis hijos, y estos son sus nombres:
 
 Los hijos de Eshec incluyeron:
 
-> Ulam su primogénito, Jeús el segundo, y Elifelet el tercero.
+>  Ulam su primogénito, Jeús el segundo, y Elifelet el tercero.
 
 ---
 
@@ -252,5 +251,5 @@ Los hijos de Eshec incluyeron:
 
 Los hijos de Ulam fueron valientes guerreros hábiles en el arco,
 
-> y tuvieron muchos hijos y nietos, 150 en total.  
-> Todos estos fueron entre los descendientes de Benjamín.
+>  y tuvieron muchos hijos y nietos, 150 en total.  
+>  Todos estos estaban entre los descendientes de Benjamín.

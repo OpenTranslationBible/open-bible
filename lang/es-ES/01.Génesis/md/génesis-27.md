@@ -31,7 +31,7 @@ Ve al rebaño y tráeme dos cabritos buenos, para que pueda prepararlos como una
 Luego llévaselo a tu padre para que lo coma, para que te bendiga antes de su muerte.”
 
 ## Génesis 27:11
-Jacob dijo a su madre Rebeca: “Pero mi hermano Esaú es un hombre velludo, y yo tengo la piel suave.”
+Jacob dijo a su madre Rebeca: “Pero mi hermano Esaú es un hombre velludo, y yo tengo la piel suave.
 
 ## Génesis 27:12
 Quizás mi padre me toque, y pareceré un engañador ante él, y traeré sobre mí una maldición en lugar de una bendición.”
@@ -82,7 +82,7 @@ Entonces su padre Isaac le dijo: “Por favor, acércate y dame un beso, hijo m�
 Así que se acercó y lo besó; y cuando Isaac percibió el olor de sus vestiduras, lo bendijo y dijo: “Mira, el olor de mi hijo es como el olor de un campo que el Señor ha bendecido.
 
 ## Génesis 27:28
-Que Dios te dé del rocío del cielo y de la riqueza de la tierra—una abundancia de grano y vino nuevo.
+Que Dios te dé del rocío del cielo y de la riqueza de la tierra —una abundancia de grano y vino nuevo—.
 
 ## Génesis 27:29
 Que las naciones te sirvan y los pueblos se inclinen ante ti. Sé señor sobre tus hermanos, y que los hijos de tu madre se inclinen ante ti. Malditos sean los que te maldigan, y benditos sean los que te bendigan.”
@@ -97,7 +97,7 @@ Ahora sucedió que, tan pronto como Isaac terminó de bendecir a Jacob, y Jacob 
 Su padre Isaac le preguntó: “¿Quién eres?” Y él dijo: “Soy tu hijo, tu primogénito, Esaú.”
 
 ## Génesis 27:33
-Entonces Isaac tembló violentamente y dijo: “¿Quién fue entonces el que cazó y me lo trajo? Lo comí todo antes de que vinieras y lo bendije—¡y de hecho será bendecido!”
+Entonces Isaac tembló violentamente y dijo: “¿Quién fue entonces el que cazó y me lo trajo? Lo comí todo antes de que vinieras y lo bendije, ¡y bendito será!”
 
 ## Génesis 27:34
 Cuando Esaú escuchó las palabras de su padre, gritó con un gran y amargo clamor y dijo a su padre: “¡Bendíceme, a mí también, padre mío!”
@@ -109,7 +109,7 @@ Pero él dijo: “Tu hermano vino con engaño y ha tomado tu bendición.”
 Esaú dijo: “¿No se llama con razón Jacob? Porque me ha traicionado estas dos veces: Me quitó mi primogenitura, y ahora ha tomado mi bendición.” Luego preguntó: “¿No has reservado una bendición para mí?”
 
 ## Génesis 27:37
-Isaac respondió a Esaú: “Mira, lo he hecho tu señor, y he dado a todos sus parientes como siervos a él; y con grano y vino nuevo lo he sostenido. ¿Qué puedo hacer entonces por ti, hijo mío?”
+Isaac respondió a Esaú: “Mira, lo he hecho tu señor, y le he dado por siervos a todos sus parientes; y con grano y vino nuevo lo he sostenido. ¿Qué puedo hacer entonces por ti, hijo mío?”
 
 ## Génesis 27:38
 Esaú dijo a su padre: “¿Tienes solo una bendición, padre mío? ¡Bendíceme, a mí también, padre mío!” Entonces Esaú alzó su voz y lloró.
@@ -133,7 +133,7 @@ Ahora entonces, hijo mío, obedece mi voz y huye de inmediato a mi hermano Labá
 Quédate con él por un tiempo hasta que la ira de tu hermano se calme.
 
 ## Génesis 27:45
-Cuando tu hermano ya no esté enojado contigo y olvide lo que le hiciste, enviaré palabra para que regreses de allí. ¿Por qué debería perder a ambos en un solo día?”
+Cuando tu hermano ya no esté enojado contigo y olvide lo que le hiciste, mandaré a buscarte para que regreses de allí. ¿Por qué he de perderos a los dos en un solo día?”
 
 ## Génesis 27:46
-Y Rebeca dijo a Isaac: “Estoy cansada de vivir por causa de las hijas de Het. Si Jacob toma una esposa de entre las hijas de Het, como estas de las hijas de la tierra, ¿qué bien me hará la vida?”
+Y Rebeca dijo a Isaac: “Estoy cansada de vivir por causa de las hijas de Het. Si Jacob toma una esposa de entre las hijas de Het, como estas de las hijas de la tierra, ¿de qué me servirá la vida?”

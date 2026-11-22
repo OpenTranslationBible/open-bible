@@ -4,76 +4,75 @@
 
 ## Salmo 84:1
 
-> ¡Cuán amables son tus moradas,  
-> Señor de los ejércitos!
+> ¡Qué hermosos son los lugares donde vives,  
+>  Señor de los ejércitos!
 
 ## Salmo 84:2
 
-> Mi alma anhela y aun desea con ansias los atrios del Señor;  
-> Mi corazón y mi carne cantan con gozo al Dios vivo.
+> Mi alma suspira, y hasta se consume de ganas, por los patios del Señor;  
+>  mi corazón y todo mi cuerpo se alegran en el Dios vivo.
 
 ## Salmo 84:3
 
-> Aun el gorrión halla casa,  
-> Y la golondrina nido para sí, donde poner sus polluelos:  
-> Tus altares, Señor de los ejércitos,  
-> Mi Rey y mi Dios.
+> Hasta el pájaro encuentra una casa,  
+>  y la golondrina un nido donde poner a sus crías:  
+>  junto a tus altares, Señor de los ejércitos,  
+>  mi Rey y mi Dios.
 
 ## Salmo 84:4
 
-> ¡Dichosos los que habitan en tu casa!  
-> Continuamente te alaban.
+> ¡Felices los que viven en tu casa!  
+>  No dejan de alabarte.
 
-> Selah
+>  Selah
 
 ---
 
 ## Salmo 84:5
 
-> Dichoso el hombre cuya fortaleza está en ti,  
-> En cuyo corazón están los caminos a Sion.
+> ¡Feliz la persona que encuentra en ti su fuerza,  
+>  que lleva en el corazón los caminos hacia Sion!
 
 ## Salmo 84:6
 
 > Al pasar por el Valle de Baca, lo convierten en un lugar de manantiales;  
-> También la lluvia temprana lo cubre de bendiciones.
+>  también la lluvia temprana lo cubre de bendiciones.
 
 ## Salmo 84:7
 
-> Van de poder en poder,  
-> Cada uno de ellos aparece ante Dios en Sion.
+> Avanzan cada vez con más fuerza,  
+>  y cada uno se presenta ante Dios en Sion.
 
 ---
 
 ## Salmo 84:8
 
-> Señor Dios de los ejércitos, escucha mi oración;  
-> Atiende, Dios de Jacob.
+> Señor Dios de los ejércitos, oye mi oración;  
+>  préstame atención, Dios de Jacob.
 
-> Selah
+>  Selah
 
 ## Salmo 84:9
 
-> Mira, oh Dios, escudo nuestro,  
-> Y pon los ojos en el rostro de tu ungido.
+> Dios, mira a nuestro escudo;  
+>  fíjate en el rostro de tu ungido.
 
 ---
 
 ## Salmo 84:10
 
-> Porque mejor es un día en tus atrios que mil fuera de ellos.  
-> Preferiría estar en el umbral de la casa de mi Dios  
-> Que habitar en las tiendas de la maldad.
+> Porque vale más un día en tus patios que mil en cualquier otra parte.  
+>  Prefiero quedarme a la entrada de la casa de mi Dios antes que vivir en las tiendas de los malvados.
 
 ## Salmo 84:11
 
 > Porque el Señor Dios es sol y escudo;  
-> El Señor concede gracia y honor;  
-> No niega ningún bien a los que andan en integridad.
+>  el Señor da su favor y su honra;  
+>  no les niega nada bueno a los que viven con integridad.
 
 ---
 
 ## Salmo 84:12
 
 > Señor de los ejércitos,  
-> Dichoso el hombre que confía en ti.
+>  ¡feliz la persona que pone en ti su confianza!

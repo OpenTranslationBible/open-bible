@@ -122,11 +122,11 @@ Jacob también estuvo con Raquel, y amaba a Raquel más que a Lea. Trabajó para
 
 ## Génesis 29:31
 
-Cuando el Señor vio que Lea no era amada, le permitió concebir, pero Raquel permaneció sin hijos.
+Cuando el Señor vio que Lea no era amada, hizo que concibiera, pero Raquel permaneció sin hijos.
 
 ## Génesis 29:32
 
-Lea quedó embarazada y dio a luz un hijo. Lo llamó Rubén, porque dijo, “El Señor ha visto mi miseria. Seguramente ahora mi esposo me amará.”
+Lea quedó embarazada y dio a luz un hijo. Lo llamó Rubén, porque dijo, “El Señor ha visto mi aflicción. Seguramente ahora mi esposo me amará.”
 
 ## Génesis 29:33
 

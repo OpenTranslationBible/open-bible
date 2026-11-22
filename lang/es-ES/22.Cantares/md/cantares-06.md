@@ -2,94 +2,87 @@
 
 ## Cantar de los Cantares 6:1
 
-¿Adónde ha ido tu amado,  
-Oh la más hermosa de las mujeres?  
-¿Adónde se ha dirigido tu amado,  
-Para que lo busquemos contigo?
+¿Adónde se fue tu amado,  
+ tú, la más hermosa de las mujeres?  
+ ¿Hacia dónde se marchó tu amado,  
+ para que lo busquemos contigo?
 
 ---
 
 ## Cantar de los Cantares 6:2
 
-Mi amado ha descendido a su jardín,  
-A los parterres de bálsamo,  
-Para apacentar su rebaño en los jardines  
-Y recoger lirios.
+Mi amado bajó a su jardín,  
+ a los bancales de bálsamo,  
+ para llevar a pastar su rebaño entre los jardines y recoger lirios.
 
 ## Cantar de los Cantares 6:3
 
-Yo soy de mi amado, y mi amado es mío,  
-Él apacienta su rebaño entre los lirios.
+Yo soy de mi amado y mi amado es mío;  
+ él lleva a pastar su rebaño entre los lirios.
 
 ---
 
 ## Cantar de los Cantares 6:4
 
-Eres tan encantadora como Tirsa, amada mía,  
-Tan hermosa como Jerusalén,  
-Tan majestuosa como un ejército con banderas.
+Eres encantadora como Tirsa, amada mía,  
+ hermosa como Jerusalén,  
+ imponente como un ejército con sus banderas.
 
 ## Cantar de los Cantares 6:5
 
-Aparta tus ojos de mí,  
-Porque me han abrumado;  
-Tu cabello es como un rebaño de cabras  
-Que descienden de Galaad.
+Deja de mirarme,  
+ que tus ojos me tienen rendido;  
+ tu cabello es como un rebaño de cabras que baja de Galaad.
 
 ## Cantar de los Cantares 6:6
 
-Tus dientes son como un rebaño de ovejas  
-Que suben del lavadero,  
-Todas ellas tienen mellizos,  
-Y ninguna de ellas ha perdido su cría.
+Tus dientes son como un rebaño de ovejas que vuelven de bañarse;  
+ todas tienen mellizos y a ninguna le falta su cría.
 
 ## Cantar de los Cantares 6:7
 
-Tus sienes son como la parte interior de una granada  
-Detrás de tu velo.
+Tus mejillas son como una granada partida en dos, detrás de tu velo.
 
 ## Cantar de los Cantares 6:8
 
-Hay sesenta reinas y ochenta concubinas,  
-Y doncellas sin número;
+Puede haber sesenta reinas y ochenta concubinas,  
+ y muchachas a montones;
 
 ## Cantar de los Cantares 6:9
 
-Pero mi paloma, mi perfecta, está sola:  
-Es la única hija de su madre;  
-Es la niña querida de la que la dio a luz.  
-Las jóvenes la vieron y la llamaron bienaventurada,  
-También las reinas y las concubinas, y la alabaron, diciendo,
+pero mi paloma, mi preciosa, es única:  
+ la hija única de su madre,  
+ la niña mimada de la que la trajo al mundo.  
+ Las muchachas la vieron y la llamaron dichosa;  
+ también las reinas y las concubinas la elogiaron, diciendo:
 
 ---
 
 ## Cantar de los Cantares 6:10
 
-“¿Quién es esta que aparece como el alba,  
-Tan hermosa como la luna llena,  
-Tan pura como el sol,  
-Tan majestuosa como un ejército con banderas?”
+“¿Quién es esta que se asoma como la aurora,  
+ bella como la luna llena,  
+ radiante como el sol,  
+ imponente como un ejército con sus banderas?”
 
 ---
 
 ## Cantar de los Cantares 6:11
 
-Descendí al bosque de nogales  
-Para ver los brotes del valle,  
-Para ver si la vid había florecido  
-O si los granados habían brotado.
+Bajé al huerto de los nogales para ver los brotes del valle,  
+ para ver si ya habían brotado las viñas o si habían florecido los granados.
 
 ## Cantar de los Cantares 6:12
 
-Antes de darme cuenta, mi alma me puso  
-Entre los carros de mi noble pueblo.
+Sin darme cuenta,  
+ mi alma me puso entre los carros de mi noble pueblo.
 
 ---
 
 ## Cantar de los Cantares 6:13
 
 Vuelve, vuelve, oh Sulamita;  
-Vuelve, vuelve, para que te contemplemos.
+ Vuelve, vuelve, para que te contemplemos.
 
-¿Por qué habéis de contemplar a la Sulamita,  
-Como en la danza de dos campamentos?
+ ¿Por qué habéis de contemplar a la Sulamita,  
+ Como en la danza de dos campamentos?

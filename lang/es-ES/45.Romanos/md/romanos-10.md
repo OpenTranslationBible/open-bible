@@ -34,11 +34,11 @@ Pero ¿qué dice? “La palabra está cerca de ti; está en tu boca y en tu cora
 
 ## Romanos 10:9
 
-Si reconoces con tu boca, “Jesús es el Señor,” y tienes fe en tu corazón que Dios lo resucitó de entre los muertos, serás salvo.
+Si reconoces con tu boca, “Jesús es el Señor,” y crees en tu corazón que Dios lo resucitó de entre los muertos, serás salvo.
 
 ## Romanos 10:10
 
-Porque con el corazón se cree y se justifica, y con la boca se declara y se salva.
+Porque con el corazón uno cree y es justificado, y con la boca uno declara y es salvo.
 
 ## Romanos 10:11
 
@@ -70,28 +70,28 @@ Así que la fe viene del oír, y el oír por el mensaje de Cristo.
 
 ## Romanos 10:18
 
-Pero pregunto: ¿No oyeron? En verdad lo hicieron:
+Pero pregunto: ¿No oyeron? Por supuesto que sí:
 
-> “Su voz ha salido por toda la tierra,
-> y sus palabras hasta los confines del mundo.”
+>  “Su voz ha salido por toda la tierra,
+>  y sus palabras hasta los confines del mundo.”
 
 ## Romanos 10:19
 
 De nuevo pregunto: ¿No entendió Israel? Primero, Moisés dice,
 
-> “Os provocaré a celos con los que no son nación;
-> os haré enojar con una nación que carece de entendimiento.”
+>  “Os provocaré a celos con los que no son nación;
+>  os haré enojar con una nación que carece de entendimiento.”
 
 ## Romanos 10:20
 
 E Isaías declara con confianza,
 
-> “Fui hallado por aquellos que no me buscaban;
-> me revelé a aquellos que no preguntaban por mí.”
+>  “Fui hallado por aquellos que no me buscaban;
+>  me revelé a aquellos que no preguntaban por mí.”
 
 ## Romanos 10:21
 
 Pero respecto a Israel, él afirma,
 
-> “Todo el día extendí mis manos
-> a un pueblo desobediente y obstinado.”
+>  “Todo el día extendí mis manos a un pueblo desobediente y obstinado.
+> ”

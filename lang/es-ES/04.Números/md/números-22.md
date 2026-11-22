@@ -25,7 +25,7 @@ Los ancianos de Moab y de Madián partieron, llevando consigo la paga para la ad
 Balaam les dijo: “Pasad aquí la noche, y os traeré la respuesta que el Señor me dé.” Así que los líderes moabitas se quedaron con él.
 
 ## Números 22:9
-El Señor se acercó a Balaam y le preguntó: “¿Quiénes son estos hombres que están contigo?”
+Dios se acercó a Balaam y le preguntó: “¿Quiénes son estos hombres que están contigo?”
 
 ## Números 22:10
 Balaam respondió a Dios: “Balac, hijo de Zipor, rey de Moab, me envió este mensaje:
@@ -91,7 +91,7 @@ Balaam respondió al asna: “¡Me has avergonzado! Si tuviera una espada en mi 
 El asna le dijo a Balaam: “¿No soy yo tu propia asna, en la que has montado toda tu vida hasta hoy? ¿Acaso he tenido la costumbre de hacerte esto?” “No,” respondió él.
 
 ## Números 22:31
-Entonces el Señor permitió que Balaam viera claramente, y percibió al ángel del Señor de pie en el camino con su espada desenvainada. Así que se inclinó y cayó rostro en tierra.
+Entonces el Señor abrió los ojos de Balaam, y este vio al ángel del Señor de pie en el camino con su espada desenvainada. Así que se inclinó y cayó rostro en tierra.
 
 ## Números 22:32
 El ángel del Señor le preguntó: “¿Por qué has golpeado a tu asna estas tres veces? He venido aquí para oponerme a ti porque tu camino es imprudente ante mí.

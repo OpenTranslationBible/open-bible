@@ -1,7 +1,7 @@
 # Deuteronomio Capítulo 7
 
 ## Deuteronomio 7:1
-Cuando el Señor tu Dios te introduzca en la tierra que vas a poseer, y expulse a muchas naciones delante de ti—los hititas, gergeseos, amorreos, cananeos, ferezeos, heveos y jebuseos, siete naciones más grandes y poderosas que tú—
+Cuando el Señor tu Dios te introduzca en la tierra que vas a poseer, y expulse a muchas naciones delante de ti —los hititas, gergeseos, amorreos, cananeos, ferezeos, heveos y jebuseos, siete naciones más grandes y poderosas que tú—
 
 ## Deuteronomio 7:2
 y cuando el Señor tu Dios las entregue delante de ti y las derrotes, las destruirás por completo. No harás pacto con ellas, ni les tendrás misericordia.
@@ -22,13 +22,13 @@ Porque tú eres un pueblo santo para el Señor tu Dios. El Señor tu Dios te ha 
 El Señor no te escogió porque fueras más numeroso que otros pueblos, pues eras el más pequeño de todos los pueblos.
 
 ## Deuteronomio 7:8
-Sino porque el Señor te amó y guardó el juramento que hizo a tus antepasados, te sacó con mano poderosa y te redimió de la casa de esclavitud, del poder del faraón, rey de Egipto.
+Sino que, porque el Señor te amó y guardó el juramento que hizo a tus antepasados, te sacó con mano poderosa y te redimió de la casa de esclavitud, del poder del faraón, rey de Egipto.
 
 ## Deuteronomio 7:9
 Entiende, por tanto, que el Señor tu Dios es Dios; Él es el Dios fiel, que mantiene su pacto de amor a mil generaciones de aquellos que lo aman y guardan sus mandamientos.
 
 ## Deuteronomio 7:10
-Pero a los que lo odian les retribuirá en su cara con destrucción; no dudará en retribuir en su cara a los que lo odian.
+Pero a los que lo odian les dará su merecido en persona, destruyéndolos; no tardará en dar su merecido en persona a los que lo odian.
 
 ## Deuteronomio 7:11
 Así que, sé diligente en seguir los mandamientos, decretos y leyes que te doy hoy.
@@ -37,7 +37,7 @@ Así que, sé diligente en seguir los mandamientos, decretos y leyes que te doy 
 Si prestas atención a estas leyes y tienes cuidado de seguirlas, entonces el Señor tu Dios mantendrá su pacto de amor contigo, como juró a tus antepasados.
 
 ## Deuteronomio 7:13
-Él te amará, te bendecirá y aumentará tu número. Bendecirá el fruto de tu vientre, las cosechas de tu tierra—tu grano, vino nuevo y aceite de oliva—los terneros de tus manadas y los corderos de tus rebaños en la tierra que juró a tus antepasados darte.
+Él te amará, te bendecirá y aumentará tu número. Bendecirá el fruto de tu vientre, las cosechas de tu tierra —tu grano, vino nuevo y aceite de oliva— los terneros de tus manadas y los corderos de tus rebaños en la tierra que juró a tus antepasados darte.
 
 ## Deuteronomio 7:14
 Serás bendecido sobre todos los pueblos; ninguno de tus hombres o mujeres será estéril, ni tampoco tu ganado estará sin crías.
@@ -61,7 +61,7 @@ Fuiste testigo con tus propios ojos de las grandes pruebas, las señales y marav
 Además, el Señor tu Dios enviará el avispón entre ellos hasta que incluso los sobrevivientes que se escondan de ti hayan perecido.
 
 ## Deuteronomio 7:21
-No te desanimes por ellos, porque el Señor tu Dios, que está contigo, es un Dios poderoso e impresionante.
+No te desanimes por ellos, porque el Señor tu Dios, que está contigo, es un Dios poderoso y temible.
 
 ## Deuteronomio 7:22
 El Señor tu Dios expulsará a esas naciones delante de ti, poco a poco. No podrás eliminarlas todas de una vez, o los animales salvajes se volverán demasiado numerosos para ti.

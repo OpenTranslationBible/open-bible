@@ -24,13 +24,13 @@ Entonces los fariseos y los escribas le preguntaron, “¿Por qué tus discípul
 
 Él respondió, “Isaías tenía razón cuando profetizó sobre vosotros, hipócritas, como está escrito:
 
-> ‘Este pueblo me honra con los labios,
-> pero su corazón está lejos de mí.
+>  ‘Este pueblo me honra con los labios,
+>  pero su corazón está lejos de mí.
 
 ## Marcos 7:7
 
 > En vano me adoran;
-> sus enseñanzas son meramente mandamientos humanos.’
+>  sus enseñanzas son meramente mandamientos humanos.’
 
 ## Marcos 7:8
 
@@ -46,7 +46,7 @@ Porque Moisés dijo, ‘Honra a tu padre y a tu madre,’ y, ‘Cualquiera que m
 
 ## Marcos 7:11
 
-Pero vosotros decís que si alguien declara que lo que podría haber sido usado para ayudar a su padre o madre es Corbán (es decir, dedicado a Dios)—
+Pero vosotros decís que si alguien declara que lo que podría haber sido usado para ayudar a su padre o madre es Corbán (es decir, dedicado a Dios),
 
 ## Marcos 7:12
 
@@ -146,7 +146,7 @@ Jesús lo llevó aparte, lejos de la multitud, y puso Sus dedos en los oídos de
 
 ## Marcos 7:34
 
-Miró hacia arriba, suspiró profundamente y le dijo, “¡Effatá!” (que significa “¡Sé abierto!”).
+Miró hacia arriba, suspiró profundamente y le dijo, “¡Effatá!” (que significa “¡Ábrete!”).
 
 ## Marcos 7:35
 

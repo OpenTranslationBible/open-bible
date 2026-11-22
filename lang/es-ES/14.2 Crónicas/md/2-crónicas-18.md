@@ -140,7 +140,7 @@ Entonces Sedequías, hijo de Quenaana, se acercó y golpeó a Micaías en la mej
 
 ## 2 Crónicas 18:24
 
-Micaías dijo: “He aquí, vas a ver en ese día cuando vayas de una habitación interna a otra para esconderte.”
+Micaías dijo: “He aquí, lo verás el día en que vayas de una habitación interna a otra para esconderte.”
 
 ---
 
@@ -176,7 +176,7 @@ Y el rey de Israel dijo a Josafat: “Me disfrazaré y entraré en la batalla, p
 
 ## 2 Crónicas 18:30
 
-Ahora el rey de Aram había ordenado a los capitanes de sus carros, diciendo: “No luchéis con nadie pequeño ni grande, excepto con el rey de Israel solo.”
+Ahora el rey de Aram había ordenado a los capitanes de sus carros, diciendo: “No luchéis con nadie pequeño ni grande, sino solo con el rey de Israel.”
 
 ---
 
@@ -195,11 +195,11 @@ Cuando los capitanes de los carros se dieron cuenta de que no era el rey de Isra
 ## 2 Crónicas 18:33
 
 Ahora un hombre disparó su arco al azar e hirió al rey de Israel en una juntura de la armadura.  
-Así que dijo al conductor del carro: “Da la vuelta y sácame de la batalla, porque estoy gravemente herido.”
+ Así que dijo al conductor del carro: “Da la vuelta y sácame de la batalla, porque estoy gravemente herido.”
 
 ---
 
 ## 2 Crónicas 18:34
 
 La batalla continuó ese día, y el rey de Israel se sostuvo en su carro contra los arameos hasta la tarde;  
-y al atardecer murió.
+ y al atardecer murió.

@@ -4,7 +4,7 @@
 
 Trajeron el arca de Dios y la colocaron dentro de la tienda que David había preparado para ella,
 
-> y presentaron holocaustos y ofrendas de paz delante de Dios.
+>  y presentaron holocaustos y ofrendas de paz delante de Dios.
 
 ---
 
@@ -12,7 +12,7 @@ Trajeron el arca de Dios y la colocaron dentro de la tienda que David había pre
 
 Cuando David hubo terminado de ofrecer los holocaustos y las ofrendas de paz,
 
-> bendijo al pueblo en el nombre del Señor.
+>  bendijo al pueblo en el nombre del Señor.
 
 ---
 
@@ -20,7 +20,7 @@ Cuando David hubo terminado de ofrecer los holocaustos y las ofrendas de paz,
 
 Distribuyó a todos los de Israel, tanto hombres como mujeres,
 
-> a cada uno un pan, una porción de carne y un pastel de pasas.
+>  a cada uno un pan, una porción de carne y un pastel de pasas.
 
 ---
 
@@ -28,16 +28,16 @@ Distribuyó a todos los de Israel, tanto hombres como mujeres,
 
 Designó a algunos de los levitas como ministros delante del arca del Señor,
 
-> para celebrar, dar gracias y alabar al Señor Dios de Israel:
+>  para celebrar, dar gracias y alabar al Señor Dios de Israel:
 
 ---
 
 ## 1 Crónicas 16:5
 
 > Asaf el jefe,  
-> y el segundo después de él Zacarías, luego Jeiel, Semiramot, Jehiel, Matatías, Eliab, Benaía y Obed-edom,  
-> y Jeiel con arpas y liras;  
-> Asaf tocaba címbalos resonantes,
+>  y el segundo después de él Zacarías, luego Jeiel, Semiramot, Jehiel, Matatías, Eliab, Benaía y Obed-edom,  
+>  y Jeiel con arpas y liras;  
+>  Asaf tocaba címbalos resonantes,
 
 ---
 
@@ -49,217 +49,217 @@ Designó a algunos de los levitas como ministros delante del arca del Señor,
 
 ## 1 Crónicas 16:7
 
-Entonces, aquel día David designó por primera vez este canto de acción de gracias al Señor
+Entonces,
 
-> por Asaf y sus parientes:
+>  aquel día David designó por primera vez este canto de acción de gracias al Señor por Asaf y sus parientes:
 
 ---
 
 ## 1 Crónicas 16:8
 
-> Dad gracias al Señor, invocad su nombre;  
-> Dad a conocer sus obras entre los pueblos.
+> “Dad gracias al Señor y clamad a su nombre;  
+>  haced que los pueblos conozcan lo que Él ha hecho.
 
 ---
 
 ## 1 Crónicas 16:9
 
 > Cantadle, ofrecedle alabanzas;  
-> Contad todas sus maravillas.
+>  Contad todas sus maravillas.
 
 ---
 
 ## 1 Crónicas 16:10
 
-> Gloriaos en su santo nombre;  
-> Alégrese el corazón de los que buscan al Señor.
+> Sentíos orgullosos de su santo nombre;  
+>  que se alegre el corazón de quienes buscan al Señor.
 
 ---
 
 ## 1 Crónicas 16:11
 
-> Buscad al Señor y su fortaleza;  
-> Buscad su presencia continuamente.
+> Id tras el Señor y tras su fuerza;  
+>  procurad siempre estar en su presencia.
 
 ---
 
 ## 1 Crónicas 16:12
 
-> Recordad sus maravillas que ha hecho,  
-> Sus prodigios y los juicios de su boca,
+> Acordaos de los prodigios que realizó,  
+>  de sus maravillas y de las sentencias que salieron de su boca,
 
 ---
 
 ## 1 Crónicas 16:13
 
-> Vosotros, descendencia de Israel, su siervo,  
-> Hijos de Jacob, sus escogidos.
+> vosotros, descendientes de Israel, su siervo;  
+>  vosotros, hijos de Jacob, sus elegidos.
 
 ---
 
 ## 1 Crónicas 16:14
 
 > Él es el Señor nuestro Dios;  
-> Sus juicios se extienden por toda la tierra.
+>  Sus juicios se extienden por toda la tierra.
 
 ---
 
 ## 1 Crónicas 16:15
 
-> Recordad su pacto para siempre,  
-> La palabra que mandó para mil generaciones,
+> Tened siempre presente su pacto,  
+>  la palabra que dictó para mil generaciones,
 
 ---
 
 ## 1 Crónicas 16:16
 
 > El pacto que estableció con Abraham,  
-> Y su promesa a Isaac.
+>  y su promesa a Isaac.
 
 ---
 
 ## 1 Crónicas 16:17
 
-> También lo confirmó a Jacob como decreto,  
-> A Israel como pacto eterno,
+> Él se lo confirmó también a Jacob como un decreto,  
+>  a Israel como un pacto que dura para siempre,
 
 ---
 
 ## 1 Crónicas 16:18
 
-> Diciendo: “A ti te daré la tierra de Canaán,  
-> Como la porción de tu herencia.”
+> cuando dijo: ‘Te daré la tierra de Canaán;  
+>  será la parte que te toca en herencia.’
 
 ---
 
 ## 1 Crónicas 16:19
 
-> Cuando erais pocos en número,  
-> Muy pocos, y extranjeros en ella,
+> Cuando erais pocos, apenas un puñado,  
+>  y vivíais allí como extranjeros,
 
 ---
 
 ## 1 Crónicas 16:20
 
-> Y anduvieron de nación en nación,  
-> Y de un reino a otro pueblo,
+> e iban de una nación a otra,  
+>  de un reino a otro pueblo,
 
 ---
 
 ## 1 Crónicas 16:21
 
-> No permitió que nadie los oprimiera,  
-> Y reprendió a reyes por su causa, diciendo,
+> Él no dejó que nadie los maltratara,  
+>  y por causa de ellos reprendió a reyes, diciendo,
 
 ---
 
 ## 1 Crónicas 16:22
 
-> “No toquéis a mis ungidos,  
-> Y no hagáis mal a mis profetas.”
+> ‘No pongáis la mano sobre mis ungidos,  
+>  ni les hagáis daño a mis profetas.’
 
 ---
 
 ## 1 Crónicas 16:23
 
-> Cantad al Señor, toda la tierra;  
-> Anunciad de día en día su salvación.
+> ¡Que toda la tierra cante al Señor!  
+>  Anunciad día tras día la buena noticia de su salvación.
 
 ---
 
 ## 1 Crónicas 16:24
 
 > Proclamad su gloria entre las naciones,  
-> Sus maravillas entre todos los pueblos.
+>  Sus maravillas entre todos los pueblos.
 
 ---
 
 ## 1 Crónicas 16:25
 
-> Porque grande es el Señor y digno de suprema alabanza;  
-> Temible es Él sobre todos los dioses.
+> Porque el Señor es grande y merece gran alabanza;  
+>  hay que reverenciarlo por encima de todos los dioses.
 
 ---
 
 ## 1 Crónicas 16:26
 
-> Porque todos los dioses de los pueblos son ídolos vanos,  
-> Pero el Señor hizo los cielos.
+> Porque los dioses de los pueblos no son más que ídolos,  
+>  pero el Señor hizo los cielos.
 
 ---
 
 ## 1 Crónicas 16:27
 
 > Esplendor y majestad están delante de Él,  
-> Fuerza y alegría hay en su morada.
+>  Fuerza y alegría hay en su morada.
 
 ---
 
 ## 1 Crónicas 16:28
 
 > Atribuid al Señor, familias de los pueblos,  
-> Atribuid al Señor gloria y fuerza.
+>  Atribuid al Señor gloria y fuerza.
 
 ---
 
 ## 1 Crónicas 16:29
 
-> Atribuid al Señor la gloria debida a su nombre;  
-> Traed ofrenda, y venid ante Él;  
-> Adorad al Señor en vestiduras sagradas.
+> Atribuid al Señor la gloria que su nombre merece;  
+>  llevad una ofrenda y presentaos delante de Él;  
+>  adorad al Señor con vestiduras sagradas.
 
 ---
 
 ## 1 Crónicas 16:30
 
 > Temed ante Él, toda la tierra;  
-> Ciertamente, el mundo está bien establecido, no será movido.
+>  Ciertamente, el mundo está bien establecido, no será movido.
 
 ---
 
 ## 1 Crónicas 16:31
 
-> Alégrense los cielos, y regocíjese la tierra;  
-> Y digan entre las naciones: “El Señor reina.”
+> Que los cielos estén alegres y la tierra se llene de gozo;  
+>  y que se diga entre las naciones: ‘El Señor reina.’
 
 ---
 
 ## 1 Crónicas 16:32
 
-> Resuene el mar, y todo lo que contiene;  
-> Regocíjese el campo, y todo lo que hay en él.
+> Que retumbe el mar con todo lo que hay en él;  
+>  que el campo salte de júbilo con todo lo que contiene.
 
 ---
 
 ## 1 Crónicas 16:33
 
-> Entonces cantarán de alegría los árboles del bosque delante del Señor;  
-> Porque Él viene a juzgar la tierra.
+> Entonces los árboles del bosque gritarán de alegría delante del Señor,  
+>  porque Él viene a hacer justicia en la tierra.
 
 ---
 
 ## 1 Crónicas 16:34
 
 > Dad gracias al Señor, porque Él es bueno;  
-> Porque su fidelidad es eterna.
+>  porque su fidelidad es eterna.
 
 ---
 
 ## 1 Crónicas 16:35
 
-> Y decid: “Sálvanos, Dios de nuestra salvación,  
-> Y recógenos y líbranos de las naciones,  
-> Para dar gracias a tu santo nombre,  
-> Y gloriarnos en tu alabanza.”
+> Y decid: ‘Sálvanos, oh Dios que nos salvas;  
+>  reúnenos y rescátanos de entre las naciones,  
+>  para que demos gracias a tu santo nombre y encontremos nuestra gloria en alabarte.  
+> ’
 
 ---
 
 ## 1 Crónicas 16:36
 
-> ¡Bendito sea el Señor, el Dios de Israel,  
-> Desde la eternidad hasta la eternidad!”  
-> Entonces todo el pueblo dijo,  
-> “Amén,” y alabó al Señor.
+> ¡Alabado sea el Señor, el Dios de Israel,  
+>  desde siempre y para siempre!”  
+>  Entonces todo el pueblo dijo:  
+>  “Amén”, y alabó al Señor.
 
 ---
 
@@ -267,7 +267,7 @@ Entonces, aquel día David designó por primera vez este canto de acción de gra
 
 Así que dejó a Asaf y a sus parientes allí delante del arca del pacto del Señor,
 
-> para ministrar delante del arca continuamente, según lo requería el trabajo de cada día;
+>  para ministrar delante del arca continuamente, según lo requería el trabajo de cada día;
 
 ---
 
@@ -275,14 +275,13 @@ Así que dejó a Asaf y a sus parientes allí delante del arca del pacto del Se�
 
 y a Obed-edom con sus sesenta y ocho parientes;
 
-> Obed-edom, también hijo de Jedutún, y a Hosá, como porteros.
+>  Obed-edom, también hijo de Jedutún, y a Hosa, como porteros.
 
 ---
 
 ## 1 Crónicas 16:39
 
-Dejó a Sadoc el sacerdote y a sus hermanos los sacerdotes delante del tabernáculo del Señor  
-en el lugar alto que estaba en Gabaón,
+Dejó a Sadoc el sacerdote y a sus hermanos los sacerdotes delante del tabernáculo del Señor en el lugar alto que estaba en Gabaón,
 
 ---
 
@@ -290,7 +289,7 @@ en el lugar alto que estaba en Gabaón,
 
 para ofrecer holocaustos al Señor en el altar del holocausto continuamente por la mañana y por la tarde,
 
-> conforme a todo lo que está escrito en la Ley del Señor, que Él mandó a Israel.
+>  conforme a todo lo que está escrito en la Ley del Señor, que Él mandó a Israel.
 
 ---
 
@@ -298,8 +297,8 @@ para ofrecer holocaustos al Señor en el altar del holocausto continuamente por 
 
 Con ellos estaban Hemán y Jedutún, y los demás que fueron escogidos,
 
-> que fueron designados por nombre para dar gracias al Señor,  
-> porque su fidelidad es eterna.
+>  que fueron designados por nombre para dar gracias al Señor,  
+>  porque su fidelidad es eterna.
 
 ---
 
@@ -307,12 +306,12 @@ Con ellos estaban Hemán y Jedutún, y los demás que fueron escogidos,
 
 Con ellos estaban Hemán y Jedutún con trompetas y címbalos para los que tocaban fuerte,
 
-> y con instrumentos para los cantos de Dios,  
-> y los hijos de Jedutún para la puerta.
+>  y con instrumentos para los cantos de Dios,  
+>  y los hijos de Jedutún para la puerta.
 
 ---
 
 ## 1 Crónicas 16:43
 
 Entonces todo el pueblo se fue, cada uno a su casa;  
-y David regresó para bendecir su casa.
+ y David regresó para bendecir su casa.

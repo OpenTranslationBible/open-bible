@@ -22,7 +22,7 @@ Entonces vino a mí un mensaje del Señor, diciendo:
 
 ## Jeremías 1:6
 
-Entonces dije: “¡Ay, Señor Soberano! No sé hablar, porque soy joven.”
+Entonces dije: “¡Ay, Señor Dios! No sé hablar, porque soy joven.”
 
 ## Jeremías 1:7
 
@@ -70,7 +70,7 @@ Pronunciaré mis juicios contra ellos por su maldad al abandonarme, al quemar in
 
 ## Jeremías 1:18
 
-Hoy te he hecho como una ciudad fortificada, un pilar de hierro y un muro de bronce para resistir contra toda la tierra—contra los reyes de Judá, sus oficiales, sus sacerdotes y el pueblo de la tierra.
+Hoy te he hecho como una ciudad fortificada, un pilar de hierro y un muro de bronce para resistir contra toda la tierra —contra los reyes de Judá, sus oficiales, sus sacerdotes y el pueblo de la tierra—.
 
 ## Jeremías 1:19
 

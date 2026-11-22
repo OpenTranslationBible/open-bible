@@ -2,165 +2,165 @@
 
 ## 1 Corintios 14:1
 
-Seguid el amor y procurad los dones espirituales, pero sobre todo que profeticéis.
+Buscad el amor por encima de todo y desead con ganas los dones espirituales, sobre todo el de profetizar.
 
 ## 1 Corintios 14:2
 
-Porque el que habla en lengua no habla a los hombres, sino a Dios; porque nadie le entiende, aunque en espíritu habla misterios.
+Porque quien habla en una lengua no les habla a las personas, sino a Dios; nadie le entiende, pero él, con su espíritu, dice misterios.
 
 ## 1 Corintios 14:3
 
-Pero el que profetiza habla a los hombres para edificación, exhortación y consolación.
+En cambio, quien profetiza les habla a las personas para fortalecerlas, animarlas y consolarlas.
 
 ## 1 Corintios 14:4
 
-El que habla en lengua, a sí mismo se edifica; pero el que profetiza, edifica a la iglesia.
+Quien habla en una lengua se fortalece a sí mismo, pero quien profetiza hace crecer a la iglesia.
 
 ## 1 Corintios 14:5
 
-Así que, quisiera que todos hablaseis en lenguas, pero más que profetizaseis; porque mayor es el que profetiza que el que habla en lenguas, a no ser que las interprete, para que la iglesia reciba edificación.
+Me gustaría que todos vosotros hablarais en lenguas, pero mucho más que profetizarais; quien profetiza es más importante que quien habla en lenguas, a menos que alguien las interprete, para que la iglesia crezca.
 
 ## 1 Corintios 14:6
 
-Ahora pues, hermanos, si yo voy a vosotros hablando en lenguas, ¿qué os aprovechará, si no os hablo con revelación, o con ciencia, o con profecía, o con doctrina?
+Hermanos y hermanas, si yo fuera a veros y os hablara en lenguas, ¿de qué os serviría si no os trajera alguna revelación, algún conocimiento, alguna profecía o alguna enseñanza?
 
 ## 1 Corintios 14:7
 
-Ciertamente las cosas inanimadas que producen sonido, como la flauta o el arpa, si no dan distinción de voces, ¿cómo se sabrá lo que se toca con la flauta o con el arpa?
+Pasa lo mismo con los instrumentos que no tienen vida, como la flauta o el arpa: si no dan notas distintas, ¿cómo se va a saber qué melodía se está tocando?
 
 ## 1 Corintios 14:8
 
-Y si la trompeta da un sonido incierto, ¿quién se preparará para la batalla?
+Y si la trompeta no da un toque claro, ¿quién se va a preparar para la batalla?
 
 ## 1 Corintios 14:9
 
-Así también vosotros, si por la lengua no diereis palabra bien comprensible, ¿cómo se entenderá lo que decís? Porque hablaréis al aire.
+Así también vosotros: si con la lengua no decís palabras que se entiendan, ¿cómo se va a saber lo que decís? Estaréis hablando al aire.
 
 ## 1 Corintios 14:10
 
-Tantas clases de idiomas hay, seguramente, en el mundo, y ninguno de ellos carece de significado.
+Puede que haya muchísimos idiomas en el mundo, y todos tienen sentido.
 
 ## 1 Corintios 14:11
 
-Pero si yo ignoro el valor de las palabras, seré como extranjero para el que habla, y el que habla será como extranjero para mí.
+Pero si yo no sé lo que significa lo que oigo, seré un extranjero para el que habla, y el que habla será un extranjero para mí.
 
 ## 1 Corintios 14:12
 
-Así también vosotros, pues que anheláis dones espirituales, procurad abundar en ellos para edificación de la iglesia.
+Lo mismo os pasa a vosotros: ya que tenéis tantas ganas de recibir dones espirituales, procurad destacar en los que hacen crecer a la iglesia.
 
 ## 1 Corintios 14:13
 
-Por lo cual, el que habla en lengua extraña, pida en oración poder interpretarla.
+Por eso, quien habla en una lengua debe pedir en oración que pueda interpretarla.
 
 ## 1 Corintios 14:14
 
-Porque si yo oro en lengua desconocida, mi espíritu ora, pero mi entendimiento queda sin fruto.
+Porque si oro en una lengua, mi espíritu ora, pero mi mente no saca provecho.
 
 ## 1 Corintios 14:15
 
-¿Qué, pues? Oraré con el espíritu, pero oraré también con el entendimiento; cantaré con el espíritu, pero cantaré también con el entendimiento.
+¿Qué hacer, entonces? Oraré con el espíritu, pero también oraré con la mente; cantaré con el espíritu, y también cantaré con la mente.
 
 ## 1 Corintios 14:16
 
-De otra manera, si bendices solo con el espíritu, ¿cómo dirá el amén el que ocupa el lugar de simple oyente a tu acción de gracias, puesto que no sabe lo que has dicho?
+Porque, si solo alabas a Dios con el espíritu, ¿cómo va a decir amén a tu acción de gracias el que está allí como alguien de fuera, si no entiende lo que dices?
 
 ## 1 Corintios 14:17
 
-Porque tú, a la verdad, bien das gracias; pero el otro no es edificado.
+Tú das gracias muy bien, pero el otro no sale fortalecido.
 
 ## 1 Corintios 14:18
 
-Doy gracias a Dios que hablo en lenguas más que todos vosotros;
+Doy gracias a Dios porque hablo en lenguas más que todos vosotros;
 
 ## 1 Corintios 14:19
 
-Pero en la iglesia prefiero hablar cinco palabras con mi entendimiento, para enseñar también a otros, que diez mil palabras en lengua desconocida.
+Pero en la iglesia prefiero decir cinco palabras que se entiendan, para enseñar también a los demás, antes que diez mil palabras en una lengua.
 
 ## 1 Corintios 14:20
 
-Hermanos, no seáis niños en el modo de pensar, sino sed niños en la malicia, pero maduros en el modo de pensar.
+Hermanos y hermanas, no penséis como niños; sed como bebés en cuanto a la maldad, pero en vuestra manera de pensar sed adultos.
 
 ## 1 Corintios 14:21
 
-En la ley está escrito:
+En la Ley está escrito:
 
-> “En otras lenguas y con otros labios
-> hablaré a este pueblo,
-> y ni aun así me oirán,”
-> dice el Señor.
+>  “Hablaré a este pueblo por medio de gente de otras lenguas y por boca de extranjeros,
+>  y ni así me escucharán”
+> ,
+>  dice el Señor.
 
 ## 1 Corintios 14:22
 
-Así que, las lenguas son por señal, no a los creyentes, sino a los incrédulos; pero la profecía, no a los incrédulos, sino a los creyentes.
+Así que las lenguas son una señal, no para los que creen, sino para los que no creen; en cambio, la profecía no es para los que no creen, sino para los que creen.
 
 ## 1 Corintios 14:23
 
-Si, pues, toda la iglesia se reúne en un solo lugar, y todos hablan en lenguas, y entran indoctos o incrédulos, ¿no dirán que estáis locos?
+Por eso, si toda la iglesia se reúne y todos hablan en lenguas, y entran personas de fuera o que no creen, ¿no dirán que os habéis vuelto locos?
 
 ## 1 Corintios 14:24
 
-Pero si todos profetizan, y entra algún incrédulo o indocto, por todos es convencido, por todos es juzgado;
+Pero si todos profetizan y entra alguien que no cree o que es de fuera, todos le harán ver su pecado y todos le pedirán cuentas;
 
 ## 1 Corintios 14:25
 
-Lo oculto de su corazón se hace manifiesto; y así, postrándose sobre el rostro, adorará a Dios, declarando que verdaderamente Dios está entre vosotros.
+Lo que esconde en su corazón quedará al descubierto; y así se postrará rostro en tierra y adorará a Dios, reconociendo que Dios está de verdad entre vosotros.
 
 ## 1 Corintios 14:26
 
-¿Qué hay, pues, hermanos? Cuando os reunís, cada uno de vosotros tiene salmo, tiene doctrina, tiene lengua, tiene revelación, tiene interpretación. Hágase todo para edificación.
+¿Qué conclusión sacamos, hermanos y hermanas? Cuando os reunís, uno tiene un salmo, otro una enseñanza, otro una revelación, otro una lengua y otro una interpretación. Que todo se haga para que la iglesia crezca.
 
 ## 1 Corintios 14:27
 
-Si habla alguno en lengua extraña, sea esto por dos, o a lo más tres, y por turno; y uno interprete.
+Si alguien habla en una lengua, que hablen dos, o tres como mucho, uno después del otro, y que alguien interprete;
 
 ## 1 Corintios 14:28
 
-Y si no hay intérprete, calle en la iglesia, y hable para sí mismo y para Dios.
+Pero si no hay nadie que interprete, que se queden callados en la iglesia y que hablen consigo mismos y con Dios.
 
 ## 1 Corintios 14:29
 
-Asimismo, los profetas hablen dos o tres, y los demás juzguen.
+Que hablen dos o tres profetas, y que los demás valoren lo que dicen.
 
 ## 1 Corintios 14:30
 
-Y si algo le fuere revelado a otro que estuviere sentado, calle el primero.
+Pero si otro que está sentado recibe una revelación, el primero debe callarse.
 
 ## 1 Corintios 14:31
 
-Porque podéis profetizar todos uno por uno, para que todos aprendan y todos sean exhortados.
+Porque todos podéis profetizar, uno tras otro, para que todos aprendan y todos reciban ánimo;
 
 ## 1 Corintios 14:32
 
-Y los espíritus de los profetas están sujetos a los profetas;
+Y los profetas pueden dominar su propio espíritu;
 
 ## 1 Corintios 14:33
 
-Porque Dios no es Dios de confusión, sino de paz. Como en todas las iglesias de los santos,
+Porque Dios es un Dios de paz y no de desorden. Como pasa en todas las iglesias del pueblo santo,
 
 ## 1 Corintios 14:34
 
-Vuestras mujeres callen en las congregaciones; porque no les es permitido hablar, sino que estén sujetas, como también la ley lo dice.
+Las mujeres deben guardar silencio en las reuniones de la iglesia; no se les permite hablar, sino que deben mostrarse sumisas, como también dice la Ley.
 
 ## 1 Corintios 14:35
 
-Y si quieren aprender algo, pregunten en casa a sus maridos; porque es indecoroso que una mujer hable en la congregación.
+Si quieren aprender algo, que se lo pregunten a sus maridos en casa; porque no está bien visto que una mujer hable en la iglesia.
 
 ## 1 Corintios 14:36
 
-¿Acaso ha salido de vosotros la palabra de Dios, o solo a vosotros ha llegado?
+¿Acaso la palabra de Dios salió de vosotros? ¿O sois los únicos a quienes ha llegado?
 
 ## 1 Corintios 14:37
 
-Si alguno se cree profeta, o espiritual, reconozca que lo que os escribo son mandamientos del Señor.
+Si alguien se tiene por profeta o por espiritual, debe reconocer que lo que os escribo es un mandato del Señor.
 
 ## 1 Corintios 14:38
 
-Mas el que ignora, ignore.
+Y si alguien no lo reconoce, tampoco a él se le reconocerá.
 
 ## 1 Corintios 14:39
 
-Así que, hermanos, procurad profetizar, y no impidáis el hablar en lenguas;
+Así que, hermanos y hermanas míos, desead con ganas profetizar, y no prohibáis que se hable en lenguas.
 
 ## 1 Corintios 14:40
 
-Pero hágase todo decentemente y con orden.
+Pero que todo se haga de forma correcta y ordenada.

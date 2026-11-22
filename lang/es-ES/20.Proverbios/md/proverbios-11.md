@@ -52,7 +52,7 @@ Una mujer bondadosa gana honor, pero los hombres despiadados solo ganan riquezas
 Una persona misericordiosa se beneficia a sí misma, pero los crueles se causan daño a sí mismos.
 
 ## Proverbios 11:18
-Una persona malvada gana salarios engañosos, pero quien siembra justicia recibe una verdadera recompensa.
+El malvado obtiene una paga engañosa, pero quien siembra justicia recibe una verdadera recompensa.
 
 ## Proverbios 11:19
 Los firmes en la justicia alcanzan la vida, pero quienes persiguen el mal encuentran la muerte.
@@ -91,4 +91,4 @@ Quien trae problemas a su familia heredará solo viento, y el necio servirá al 
 El fruto de los justos es un árbol de vida, y los sabios salvan vidas.
 
 ## Proverbios 11:31
-Si los justos son recompensados en la tierra, ¡cuánto más los malvados y el pecador!
+Si los justos son retribuidos en la tierra, ¡cuánto más los malvados y el pecador!

@@ -10,7 +10,7 @@ Porque si el mensaje hablado por medio de ángeles era inmutable, y toda transgr
 
 ## Hebreos 2:3
 
-¿cómo escaparemos nosotros si descuidamos una salvación tan grande? Esta salvación, que fue inicialmente anunciada por el Señor, nos fue confirmada por los que le oyeron.
+¿cómo vamos a escapar nosotros si no hacemos caso de una salvación tan grande? Esta salvación fue anunciada primero por el Señor, y luego nos la confirmaron los que le escucharon.
 
 ## Hebreos 2:4
 
@@ -24,19 +24,19 @@ Porque no es a los ángeles a quienes ha sometido el mundo venidero, del cual es
 
 Pero alguien ha testificado en alguna parte, diciendo,
 
-> “¿Qué es el hombre, para que te acuerdes de él,
-> o el hijo del hombre, para que cuides de él?
+>  “¿Qué es el hombre, para que te acuerdes de él,
+>  o el hijo del hombre, para que cuides de él?
 
 ## Hebreos 2:7
 
 > Le hiciste un poco menor que los ángeles;
-> le coronaste de gloria y honor
+>  le coronaste de gloria y honor
 
 ## Hebreos 2:8
 
 > y pusiste todo bajo sus pies.”
 
-Al someterle todas las cosas, no dejó nada que no le sea sujeto. Sin embargo, por el momento, no vemos que todo le sea sujeto.
+ Al someterle todas las cosas, no dejó nada que no le sea sujeto. Sin embargo, por el momento, no vemos que todo le sea sujeto.
 
 ## Hebreos 2:9
 
@@ -44,7 +44,7 @@ Pero vemos a Jesús, que fue hecho un poco menor que los ángeles por un corto t
 
 ## Hebreos 2:10
 
-Porque convenía que aquel para quien y por quien todo existe, llevando a muchos hijos e hijas a la gloria, perfeccionara al autor de su salvación por medio de sufrimientos.
+Porque era justo que Dios, para quien y por medio de quien existe todo, queriendo llevar a muchos hijos e hijas a la gloria, hiciera perfecto por medio de sufrimientos a Jesús, el que abre el camino de la salvación de ellos.
 
 ## Hebreos 2:11
 
@@ -54,19 +54,19 @@ Porque tanto el que santifica como los que son santificados, todos provienen de 
 
 diciendo,
 
-> “Proclamaré Tu nombre a Mis hermanos
-> y hermanas; en medio de la asamblea,
-> cantaré Tus alabanzas.”
+>  “Proclamaré Tu nombre a Mis hermanos y hermanas;
+>  en medio de la asamblea,
+>  cantaré Tus alabanzas.”
 
 ## Hebreos 2:13
 
 Y además,
 
-> “Pondré Mi confianza en Él.”
+>  “Pondré Mi confianza en Él.”
 
-Y también,
+ Y también,
 
-> “Aquí estoy, junto con los hijos que Dios Me ha dado.”
+>  “Aquí estoy, junto con los hijos que Dios Me ha dado.”
 
 ## Hebreos 2:14
 

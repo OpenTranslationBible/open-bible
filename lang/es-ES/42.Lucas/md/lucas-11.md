@@ -8,19 +8,19 @@ Sucedió que mientras Jesús estaba orando en cierto lugar, cuando concluyó, un
 
 Él respondió: “Cuando oréis, decid:
 
-> ‘Padre, santificado sea tu nombre.
-> Venga tu reino.
+>  ‘Padre, santificado sea tu nombre.
+>  Venga tu reino.
 
 ## Lucas 11:3
 
-> Danos hoy nuestro pan de cada día.
+> Danos cada día nuestro pan de cada día.
 
 ## Lucas 11:4
 
 > Y perdona nuestros pecados,
-> porque también nosotros perdonamos a todos los que pecan contra nosotros.
-> Y no nos dejes caer en la tentación,
-> sino líbranos del mal.’”
+>  porque también nosotros perdonamos a todos los que pecan contra nosotros.
+>  Y no nos dejes caer en la tentación,
+>  sino líbranos del mal.’”
 
 ---
 
@@ -58,7 +58,7 @@ O si pide un huevo, ¿le ofrecerá un escorpión?
 
 ## Lucas 11:13
 
-Si vosotros, siendo malos, sabéis dar buenas dádivas a vuestros hijos, ¿cuánto más vuestro Padre celestial dará el Espíritu Santo a los que se lo pidan?”
+Pues si vosotros, aunque sois malos, sabéis dar buenos regalos a vuestros hijos, ¡con mayor razón vuestro Padre del cielo dará el Espíritu Santo a los que se lo pidan!”
 
 ---
 
@@ -76,7 +76,7 @@ Otros, para probarle, buscaban de Él una señal del cielo.
 
 ## Lucas 11:17
 
-Pero Él, conociendo sus pensamientos, les dijo: “Todo reino dividido contra sí mismo es asolado, y una casa dividida contra sí misma cae.
+Pero Él, que sabía lo que pensaban, les dijo: “Todo reino dividido contra sí mismo queda en ruinas, y una casa dividida contra sí misma se derrumba.
 
 ## Lucas 11:18
 
@@ -88,7 +88,7 @@ Si yo expulso demonios por Beelzebú, ¿por quién los expulsan vuestros seguido
 
 ## Lucas 11:20
 
-Pero si yo expulso demonios por el poder de Dios, entonces el reino de Dios ha llegado a vosotros.
+Pero si yo expulso demonios por el dedo de Dios, entonces el reino de Dios ha llegado a vosotros.
 
 ## Lucas 11:21
 

@@ -37,7 +37,7 @@ El que cultiva su tierra tendrá comida en abundancia, pero el que persigue fant
 El malvado codicia el botín de los malhechores, pero la raíz de los justos da fruto.
 
 ## Proverbios 12:13
-Los malhechores quedan atrapados por su charla pecaminosa, pero los justos escapan de la angustia.
+Los malhechores quedan atrapados por sus palabras pecaminosas, pero los justos escapan de la angustia.
 
 ## Proverbios 12:14
 Del fruto de sus palabras, la gente se llena de cosas buenas, y el trabajo de sus manos les trae recompensa.
@@ -61,7 +61,7 @@ Las palabras veraces son duraderas, pero las palabras engañosas son efímeras.
 Los que albergan engaño en su corazón traman el mal, pero los que promueven la paz experimentan alegría.
 
 ## Proverbios 12:21
-Los justos no sufren daño duradero, pero los malvados están llenos de problemas.
+Los justos no sufren daño, pero los malvados están llenos de problemas.
 
 ## Proverbios 12:22
 El Señor detesta los labios mentirosos, pero se deleita en los que son dignos de confianza.

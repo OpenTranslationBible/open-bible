@@ -58,11 +58,11 @@ Pero otros se burlaban de ellos y decían: “Han bebido demasiado vino nuevo.�
 
 ## Hechos 2:14
 
-Entonces Pedro se puso de pie con los Once, alzó la voz y se dirigió a la multitud: “Hombres de Judea y todos los que viven en Jerusalén, que esto les sea conocido, y escuchen atentamente mis palabras.
+Entonces Pedro se puso de pie con los Once, alzó la voz y se dirigió a la multitud: “Hombres de Judea y todos los que vivís en Jerusalén, sabed esto, y escuchad atentamente mis palabras.
 
 ## Hechos 2:15
 
-Estas personas no están borrachas, como suponen, pues apenas son las nueve de la mañana.
+Estas personas no están borrachas, como suponéis, pues apenas son las nueve de la mañana.
 
 ## Hechos 2:16
 
@@ -71,43 +71,40 @@ En cambio, esto es lo que fue predicho por el profeta Joel:
 ## Hechos 2:17
 
 > ‘En los últimos días,’ dice Dios,
-> ‘derramaré mi Espíritu sobre toda la gente;
-> sus hijos e hijas profetizarán,
-> sus jóvenes verán visiones,
-> y sus ancianos soñarán sueños.
+>  ‘derramaré mi Espíritu sobre toda la gente;
+>  vuestros hijos e hijas profetizarán,
+>  vuestros jóvenes verán visiones,
+>  y vuestros ancianos soñarán sueños.
 
 ## Hechos 2:18
 
-> Sobre mis siervos y siervas
-> derramaré mi Espíritu en aquellos días,
-> y profetizarán.
+> Sobre mis siervos y siervas derramaré mi Espíritu en aquellos días,
+>  y profetizarán.
 
 ## Hechos 2:19
 
-> Mostraré maravillas en los cielos arriba
-> y señales en la tierra abajo,
-> sangre, fuego y nubes de humo.
+> Mostraré maravillas en los cielos arriba y señales en la tierra abajo,
+>  sangre,
+>  fuego y nubes de humo.
 
 ## Hechos 2:20
 
-> El sol se oscurecerá
-> y la luna se convertirá en sangre
-> antes de que llegue el gran y glorioso día del Señor.
+> El sol se oscurecerá y la luna se convertirá en sangre antes de que llegue el gran y glorioso día del Señor.
 
 ## Hechos 2:21
 
-> Y todo el que invoque el nombre del Señor
-> encontrará salvación.’
+> Y todo el que invoque el nombre del Señor encontrará salvación.
+> ’
 
 ---
 
 ## Hechos 2:22
 
-“Hombres de Israel, escuchen esto: Jesús de Nazaret fue un hombre acreditado por Dios ante ustedes mediante milagros, maravillas y señales, que Dios realizó entre ustedes por medio de él, como ustedes mismos saben.
+“Hombres de Israel, escuchad esto: Jesús de Nazaret fue un hombre acreditado por Dios ante vosotros mediante milagros, maravillas y señales, que Dios realizó entre vosotros por medio de él, como vosotros mismos sabéis.
 
 ## Hechos 2:23
 
-Este hombre fue entregado a ustedes por el plan deliberado y el conocimiento previo de Dios; y ustedes, con la ayuda de hombres sin ley, lo mataron clavándolo en la cruz.
+Este hombre os fue entregado por el plan deliberado y el conocimiento previo de Dios; y vosotros, con la ayuda de hombres sin ley, lo matasteis clavándolo en la cruz.
 
 ## Hechos 2:24
 
@@ -117,29 +114,29 @@ Sin embargo, Dios lo resucitó de entre los muertos, liberándolo de la agonía 
 
 David habló acerca de él:
 
-> ‘Veía al Señor siempre delante de mí.
-> Porque él está a mi derecha, no seré sacudido.
+>  ‘Veía al Señor siempre delante de mí.
+>  Porque él está a mi derecha, no seré sacudido.
 
 ## Hechos 2:26
 
-> Por eso mi corazón se alegra y mi lengua se exalta;
-> y mi cuerpo descansará en esperanza,
+> Por eso mi corazón se alegra y mi lengua se regocija;
+>  y mi cuerpo descansará en esperanza,
 
 ## Hechos 2:27
 
 > porque no me abandonarás al reino de los muertos,
-> ni permitirás que tu Santo vea corrupción.
+>  ni permitirás que tu Santo vea corrupción.
 
 ## Hechos 2:28
 
 > Me has revelado los caminos de la vida;
-> me llenarás de alegría en tu presencia.’
+>  me llenarás de alegría en tu presencia.’
 
 ---
 
 ## Hechos 2:29
 
-“Hermanos, puedo decirles con confianza que el patriarca David murió y fue sepultado, y su tumba está aquí hasta el día de hoy.
+“Hermanos, puedo deciros con confianza que el patriarca David murió y fue sepultado, y su tumba está aquí hasta el día de hoy.
 
 ## Hechos 2:30
 
@@ -155,23 +152,23 @@ Dios ha resucitado a este Jesús, y todos nosotros somos testigos de este hecho.
 
 ## Hechos 2:33
 
-Exaltado a la derecha de Dios, ha recibido del Padre el Espíritu Santo prometido y ha derramado lo que ahora observan y oyen.
+Exaltado a la derecha de Dios, ha recibido del Padre el Espíritu Santo prometido y ha derramado lo que ahora veis y oís.
 
 ## Hechos 2:34
 
 Porque David no ascendió al cielo, y sin embargo dijo,
 
-> ‘El Señor declaró a mi Señor:
-> “Siéntate a mi derecha
+>  ‘El Señor declaró a mi Señor:
+>  “Siéntate a mi derecha
 
 ## Hechos 2:35
 
-> hasta que ponga a tus enemigos
-> bajo tus pies.”’
+> hasta que ponga a tus enemigos por estrado de tus pies.
+> ”’
 
 ## Hechos 2:36
 
-“Por tanto, que toda la casa de Israel tenga la seguridad de esto: Dios ha hecho a este Jesús, a quien ustedes crucificaron, Señor y Mesías.”
+“Por tanto, que toda la casa de Israel tenga la seguridad de esto: Dios ha hecho a este Jesús, a quien vosotros crucificasteis, Señor y Mesías.”
 
 ---
 
@@ -181,15 +178,15 @@ Cuando la gente oyó esto, se sintieron profundamente conmovidos y dijeron a Ped
 
 ## Hechos 2:38
 
-Pedro respondió: “Arrepiéntanse y sean bautizados, cada uno de ustedes, en el nombre de Jesucristo para el perdón de sus pecados. Y recibirán el don del Espíritu Santo.
+Pedro respondió: “Arrepentíos y sed bautizados, cada uno de vosotros, en el nombre de Jesucristo para el perdón de vuestros pecados. Y recibiréis el don del Espíritu Santo.
 
 ## Hechos 2:39
 
-Esta promesa es para ustedes y sus hijos y para todos los que están lejos, para todos los que el Señor nuestro Dios llame.”
+Esta promesa es para vosotros y vuestros hijos y para todos los que están lejos, para todos los que el Señor nuestro Dios llame.”
 
 ## Hechos 2:40
 
-Con muchas otras palabras les advirtió; y les instó: “Sálvense de esta generación corrupta.”
+Con muchas otras palabras les advirtió; y les instó: “Salvaos de esta generación corrupta.”
 
 ## Hechos 2:41
 

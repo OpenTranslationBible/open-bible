@@ -6,7 +6,7 @@
 
 ## Romanos 3:2
 
-¡Mucho, en todos los sentidos! En primer lugar, se les ha confiado las mismas palabras de Dios.
+¡Mucho, en todos los sentidos! En primer lugar, se les han confiado las palabras mismas de Dios.
 
 ## Romanos 3:3
 
@@ -16,8 +16,8 @@
 
 ¡De ninguna manera! Que Dios sea veraz, y toda persona mentirosa, tal como está escrito:
 
-> “Para que seas justificado en tus palabras
-> y prevalezcas cuando seas juzgado.”
+>  “Para que seas justificado en tus palabras y prevalezcas cuando seas juzgado.
+> ”
 
 ## Romanos 3:5
 
@@ -33,34 +33,34 @@ Pero si a través de mi falsedad la veracidad de Dios aumenta para su gloria, ¿
 
 ## Romanos 3:8
 
-¿Y por qué no decir—como se nos calumnia diciendo—“Hagamos el mal para que venga el bien”? Su condenación es justa.
+¿Y por qué no decir —como se nos calumnia diciendo— “Hagamos el mal para que venga el bien”? Su condenación es justa.
 
 ## Romanos 3:9
 
-¿Qué, pues? ¿Somos nosotros mejores? ¡De ninguna manera! Porque ya hemos acusado que tanto judíos como griegos están todos bajo el poder del pecado.
+¿Qué, pues? ¿Somos nosotros mejores? ¡De ninguna manera! Porque ya hemos acusado tanto a judíos como a griegos de estar todos bajo el poder del pecado.
 
 ## Romanos 3:10
 
 Porque está escrito:
 
-> “No hay justo, ni siquiera uno;
+>  “No hay justo, ni siquiera uno;
 
 ## Romanos 3:11
 
 > no hay quien entienda de verdad;
-> no hay quien busque a Dios.
+>  no hay quien busque a Dios.
 
 ## Romanos 3:12
 
 > Todos se han desviado, se han vuelto inútiles;
-> no hay quien haga el bien,
-> ni siquiera uno.”
+>  no hay quien haga el bien,
+>  ni siquiera uno.”
 
 ## Romanos 3:13
 
 > “Sus gargantas son sepulcros abiertos;
-> con sus lenguas engañan continuamente.”
-> “Veneno de víboras hay en sus labios.”
+>  con sus lenguas engañan continuamente.”
+>  “Veneno de víboras hay en sus labios.”
 
 ## Romanos 3:14
 
@@ -100,15 +100,15 @@ Esta justicia se da mediante la fe en Jesucristo a todos los que creen. No hay d
 
 ## Romanos 3:23
 
-porque todos han pecado y están destituidos de la gloria de Dios,
+porque todos han pecado y se han quedado lejos de la gloria de Dios,
 
 ## Romanos 3:24
 
-y todos son justificados gratuitamente por su gracia mediante la redención que es en Cristo Jesús.
+y todos reciben gratis la justificación por su gracia, gracias a la redención que hay en Cristo Jesús.
 
 ## Romanos 3:25
 
-Dios presentó a Cristo como un sacrificio de expiación, mediante el derramamiento de su sangre, a ser recibido por fe. Lo hizo para demostrar su justicia, porque en su paciencia había pasado por alto los pecados cometidos anteriormente—
+Dios presentó a Cristo como un sacrificio de expiación, mediante el derramamiento de su sangre, para ser recibido por la fe. Lo hizo para demostrar su justicia, porque en su paciencia había pasado por alto los pecados cometidos anteriormente;
 
 ## Romanos 3:26
 

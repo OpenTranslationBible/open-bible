@@ -86,7 +86,7 @@ Les habló siguiendo el consejo de los jóvenes, diciendo: “Mi padre hizo vues
 
 ## 2 Crónicas 10:15
 
-Así que el rey no escuchó al pueblo, porque fue un giro de los acontecimientos de parte de Dios para que el Señor estableciera Su palabra, que había hablado por medio de Ahías el silonita a Jeroboam hijo de Nabat.
+Así que el rey no escuchó al pueblo, porque así lo dispuso Dios, para que el Señor estableciera Su palabra, que había hablado por medio de Ahías el silonita a Jeroboam hijo de Nabat.
 
 ---
 
@@ -94,12 +94,12 @@ Así que el rey no escuchó al pueblo, porque fue un giro de los acontecimientos
 
 Cuando todo Israel vio que el rey no los había escuchado, el pueblo respondió al rey, diciendo,
 
-> “¿Qué parte tenemos en David?  
-> No tenemos herencia en el hijo de Isaí.  
-> ¡A tus tiendas, Israel!  
-> ¡Ahora cuida de tu propia casa, David!”
+>  “¿Qué parte tenemos en David?  
+>  No tenemos herencia en el hijo de Isaí.  
+>  ¡A tus tiendas, Israel!  
+>  ¡Ahora cuida de tu propia casa, David!”
 
-Así que todo Israel se fue a sus tiendas.
+ Así que todo Israel se fue a sus tiendas.
 
 ---
 

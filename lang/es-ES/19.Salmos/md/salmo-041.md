@@ -5,76 +5,76 @@
 ## Salmo 41:1
 
 > Bienaventurado el que considera al desvalido;  
-> El Señor lo salvará en el día del mal.
+>  el Señor lo salvará en el día del mal.
 
 ## Salmo 41:2
 
-> El Señor lo protegerá y preservará su vida,  
-> Y será considerado bienaventurado en la tierra;  
-> Y no lo entregues a la voluntad de sus enemigos.
+> El Señor lo cuidará y le conservará la vida,  
+>  y todos en la tierra lo tendrán por dichoso;  
+>  no lo dejes a merced de sus enemigos.
 
 ## Salmo 41:3
 
 > El Señor lo sostendrá en su lecho de enfermo;  
-> En su enfermedad, Tú lo restaurarás a la salud.
+>  en su enfermedad, Tú lo restaurarás a la salud.
 
 ---
 
 ## Salmo 41:4
 
-> En cuanto a mí, dije: “Señor, ten misericordia de mí;  
-> Sana mi alma, porque he pecado contra Ti.”
+> Yo, por mi parte, dije: “Señor, ten compasión de mí;  
+>  sana mi alma, porque te he ofendido con mi pecado.”
 
 ## Salmo 41:5
 
 > Mis enemigos hablan mal de mí,  
-> “¿Cuándo morirá, y perecerá su nombre?”
+>  “¿Cuándo se morirá, y se olvidará su nombre?”
 
 ## Salmo 41:6
 
-> Y cuando viene a verme, habla con falsedad;  
-> Su corazón alberga maldad;  
-> Cuando sale afuera, la divulga.
+> Y cuando alguno viene a visitarme, no habla con sinceridad;  
+>  Por dentro va guardando maldad;  
+>  y en cuanto sale, la va contando por ahí.
 
 ---
 
 ## Salmo 41:7
 
-> Todos los que me desprecian murmuran juntos contra mí;  
-> Traman daño contra mí, diciendo,
+> Todos los que me odian cuchichean entre ellos contra mí;  
+>  Planean hacerme daño, y dicen,
 
 ## Salmo 41:8
 
 > “Un mal terrible se ha apoderado de él,  
-> De modo que cuando se acueste, no se levantará más.”
+>  de modo que cuando se acueste, no se levantará más.”
 
 ## Salmo 41:9
 
 > Incluso mi amigo íntimo en quien confiaba,  
-> Que compartía mi pan,  
-> Se ha vuelto contra mí.
+>  que compartía mi pan,  
+>  se ha vuelto contra mí.
 
 ---
 
 ## Salmo 41:10
 
-> Pero Tú, Señor, ten misericordia de mí y levántame,  
-> Para que yo les pague.
+> Pero Tú, Señor, ten compasión de mí y ponme otra vez en pie,  
+>  para que pueda darles su merecido.
 
 ## Salmo 41:11
 
 > Por esto sé que te complaces en mí,  
-> Porque mi enemigo no triunfa sobre mí.
+>  porque mi enemigo no triunfa sobre mí.
 
 ## Salmo 41:12
 
 > Pero en cuanto a mí, Tú me sostienes en mi integridad,  
-> Y me colocas en Tu presencia para siempre.
+>  y me colocas en Tu presencia para siempre.
 
 ---
 
 ## Salmo 41:13
 
 > Bendito sea el Señor, el Dios de Israel,  
-> Desde la eternidad hasta la eternidad.  
-> Amén y Amén.
+>  desde la eternidad hasta la eternidad.  
+>  Amén y Amén.

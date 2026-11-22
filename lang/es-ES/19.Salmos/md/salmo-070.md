@@ -5,31 +5,31 @@
 ## Salmo 70:1
 
 > Dios, apresúrate a salvarme;  
-> Señor, apresúrate a ayudarme.
+>  Señor, apresúrate a ayudarme.
 
 ---
 
 ## Salmo 70:2
 
-> Sean avergonzados y humillados los que buscan mi vida;  
-> Sean vueltos atrás y deshonrados los que se deleitan en mi daño.
+> Que pasen vergüenza y humillación los que quieren quitarme la vida;  
+>  Que tengan que retroceder deshonrados los que disfrutan con mi mal.
 
 ## Salmo 70:3
 
-> Sean vueltos atrás a causa de su vergüenza  
-> Los que dicen con burla: “¡Ajá, ajá!”
+> Que los que se burlan diciendo: “¡Ajá, ajá!”  
+>  Tengan que echarse atrás por su propia vergüenza.
 
 ## Salmo 70:4
 
-> Alégrense y regocíjense en Ti todos los que te buscan;  
-> Y digan continuamente los que aman tu salvación:  
-> “¡Sea exaltado Dios!”
+> Que todos los que te buscan se llenen de alegría y de gozo en Ti;  
+>  y que los que aman tu salvación digan siempre:  
+>  “¡Grande es Dios!”
 
 ---
 
 ## Salmo 70:5
 
-> Pero yo estoy afligido y necesitado;  
-> ¡Apresúrate a mí, Dios!  
-> Tú eres mi ayuda y mi salvador;  
-> Señor, no te demores.
+> Pero yo soy pobre y necesitado;  
+>  ¡Dios, ven pronto a mí!  
+>  Tú eres quien me ayuda y me salva;  
+>  Señor, no tardes.
