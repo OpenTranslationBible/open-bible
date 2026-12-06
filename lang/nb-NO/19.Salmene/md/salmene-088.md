@@ -53,10 +53,7 @@
 
 ## Salme 88:9
 
-> Mitt øye har svunnet bort på grunn av elendighet;
-
----
-
+> Mitt øye har svunnet bort på grunn av elendighet;  
 > Jeg har kalt på deg hver dag, Herre;  
 > Jeg har bredt ut mine hender til deg.
 

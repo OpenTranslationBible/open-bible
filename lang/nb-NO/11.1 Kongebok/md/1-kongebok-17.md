@@ -2,7 +2,7 @@
 
 ## 1 Kongebok 17:1
 
-Nå sa Elia fra Tisjbe, som var blant bosetterne i Gilead, til Ahab:  
+Nå sa Elia fra Tisjbe, som var blant bosetterne i Gilead, til Akab:  
 "Så sant Herren, Israels Gud, lever, han som jeg står for,  
 skal det verken være dugg eller regn i disse årene, uten ved mitt ord."
 

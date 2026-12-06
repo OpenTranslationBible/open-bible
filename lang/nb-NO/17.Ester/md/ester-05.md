@@ -43,9 +43,6 @@ Haman dro den dagen glad og med et lett hjerte. Men da han så Mordekai ved kong
 ## Ester 5:10
 
 Likevel behersket Haman seg og gikk hjem.
-
----
-
 Han kalte sammen sine venner og Seresj, sin kone,
 
 ## Ester 5:11

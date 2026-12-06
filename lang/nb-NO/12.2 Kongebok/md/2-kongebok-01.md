@@ -2,7 +2,7 @@
 
 ## 2 Kongebok 1:1
 
-Etter Ahabs død gjorde Moab opprør mot Israel.
+Etter Akabs død gjorde Moab opprør mot Israel.
 
 ## 2 Kongebok 1:2
 

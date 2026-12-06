@@ -66,8 +66,8 @@ Men den som er åndelig vurderer alle ting, men han selv blir vurdert av ingen.
 
 ## 1 Korinterbrev 2:16
 
-For
+For hvem kan kjenne Herrens sinn,
 
-> hvem kan kjenne Herrens sinn, så han kan gi Ham råd?
+> så han kan gi Ham råd?
 
 Likevel har vi Kristi sinn.

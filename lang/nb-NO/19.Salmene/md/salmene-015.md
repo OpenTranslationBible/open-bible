@@ -29,8 +29,5 @@
 ## Salme 15:5
 
 > Han låner ikke ut sine penger urettferdig,  
-> Og tar ikke imot bestikkelser mot den uskyldige.
-
----
-
+> Og tar ikke imot bestikkelser mot den uskyldige.  
 > Den som lever på denne måten vil forbli standhaftig.

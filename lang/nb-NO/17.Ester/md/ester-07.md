@@ -39,9 +39,6 @@ Da kongen kom tilbake fra palassthagen til stedet for banketten, falt Haman på 
 ## Ester 7:9
 
 Da sa Harbona, en av evnukkene som tjente kongen, “Se, en galge femti alen høy står ved Hamans hus. Han fikk den laget for Mordekai, som talte for å hjelpe kongen.”
-
----
-
 Kongen sa, “Heng ham på den!”
 
 ## Ester 7:10

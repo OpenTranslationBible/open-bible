@@ -10,18 +10,12 @@
 ## Salme 101:2
 
 > Jeg vil strebe etter å følge integritetens vei.  
-> Når vil du besøke meg?
-
----
-
+> Når vil du besøke meg?  
 > Jeg vil vandre innenfor husets haller med et oppriktig hjerte.
 
 ## Salme 101:3
 
-> Jeg vil ikke sette noe verdiløst for mine øyne;
-
----
-
+> Jeg vil ikke sette noe verdiløst for mine øyne;  
 > Jeg forakter gjerningene til dem som forviller seg;  
 > Det skal ikke klamre seg til meg.
 

@@ -70,9 +70,8 @@ For det er tid for dommen å begynne med Guds hus; og hvis det begynner med oss 
 
 ## 1 Peter 4:18
 
-Og
+Og hvis det er med vanskelighet at den rettferdige blir frelst,
 
-> hvis det med vanskelighet er at den rettferdige blir frelst,
 > hva vil da skje med den ugudelige og synderen?
 
 ## 1 Peter 4:19

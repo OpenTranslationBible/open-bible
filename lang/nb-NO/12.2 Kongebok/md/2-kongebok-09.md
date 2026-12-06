@@ -35,18 +35,18 @@ Så reiste han seg og gikk inn i huset, og den unge mannen helte oljen over hode
 
 ## 2 Kongebok 9:7
 
-Du skal slå din herre Ahabs hus,  
+Du skal slå din herre Akabs hus,  
 så jeg kan hevne blodet av mine tjenere profetene,  
 og blodet av alle Herrens tjenere, ved Jesabels hånd.
 
 ## 2 Kongebok 9:8
 
-For hele Ahabs hus skal gå til grunne,  
-og jeg vil utrydde fra Ahab hver mannlig, både trell og fri i Israel.
+For hele Akabs hus skal gå til grunne,  
+og jeg vil utrydde fra Akab hver mannlig, både trell og fri i Israel.
 
 ## 2 Kongebok 9:9
 
-Jeg vil ødelegge Ahabs hus, som jeg gjorde med Jeroboams hus, sønn av Nebat,  
+Jeg vil ødelegge Akabs hus, som jeg gjorde med Jeroboams hus, sønn av Nebat,  
 og Baesas hus, sønn av Ahia.
 
 ## 2 Kongebok 9:10
@@ -146,7 +146,7 @@ og pilen gikk gjennom hans hjerte, og han sank i vognen.
 
 Og Jehu sa til Bidkar, sin offiser,  
 “Ta ham opp og kast ham på Nabots jizre'elittens mark,  
-for husk, da du og jeg red sammen bak Ahab, hans far,  
+for husk, da du og jeg red sammen bak Akab, hans far,  
 uttalte Herren denne dommen mot ham:
 
 ## 2 Kongebok 9:26
@@ -171,7 +171,7 @@ og la ham til hvile med hans forfedre i Davids by.
 
 ## 2 Kongebok 9:29
 
-Det var i det ellevte året av Joram, sønn av Ahab, at Akasja begynte sin regjeringstid over Juda.
+Det var i det ellevte året av Joram, sønn av Akab, at Akasja begynte sin regjeringstid over Juda.
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## 1 Kongebok 19:1
 
-Ahab fortalte Jezabel alt det Elia hadde gjort,  
+Akab fortalte Jezabel alt det Elia hadde gjort,  
 inkludert hvordan han hadde drept alle profetene med sverdet.
 
 ## 1 Kongebok 19:2

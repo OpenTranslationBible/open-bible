@@ -36,7 +36,7 @@ Nå dro kongen og hans menn til Jerusalem mot jebusittene,
 landets innbyggere.  
 Og de sa til David,  
 "Du skal ikke komme inn her, men de blinde og de lamme vil vende deg bort,"  
-tenkende, "David kan ikke komme inn her."
+for de tenkte: "David kan ikke komme inn her."
 
 ## 2 Samuel 5:7
 

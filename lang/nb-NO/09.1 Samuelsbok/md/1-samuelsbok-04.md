@@ -2,10 +2,7 @@
 
 ## 1 Samuel 4:1
 
-Og Samuels ord ble spredt over hele Israel.
-
----
-
+Og Samuels ord ble spredt over hele Israel.  
 Nå dro israelittene ut for å kjempe mot filisterne. De slo leir ved Eben-Eser, og filisterne slo leir ved Afek.
 
 ## 1 Samuel 4:2

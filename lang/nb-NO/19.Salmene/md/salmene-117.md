@@ -8,8 +8,5 @@
 ## Salme 117:2
 
 > For hans godhet mot oss er stor,  
-> Og Herrens trofasthet varer evig.
-
----
-
+> Og Herrens trofasthet varer evig.  
 > Pris Herren!

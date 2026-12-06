@@ -25,10 +25,7 @@
 ## Salme 81:5
 
 > Han satte det opp som et vitnesbyrd i Josef,  
-> Da han dro gjennom Egyptens land;
-
----
-
+> Da han dro gjennom Egyptens land;  
 > Jeg hørte et språk som var ukjent for meg:
 
 ---

@@ -238,11 +238,11 @@ Da disiplene Jakob og Johannes så dette, spurte de: "Herre, vil du at vi skal k
 
 ## Lukas 9:55
 
-Men Jesus vendte seg mot dem og irettesatte dem.
+Men Jesus vendte seg mot dem og irettesatte dem [og sa: "Dere vet ikke hva slags ånd dere er av."].
 
 ## Lukas 9:56
 
-Så dro han og disiplene til en annen landsby.
+[For Menneskesønnen kom ikke for å ødelegge menneskers liv, men for å frelse dem.] Så dro han og disiplene til en annen landsby.
 
 ---
 

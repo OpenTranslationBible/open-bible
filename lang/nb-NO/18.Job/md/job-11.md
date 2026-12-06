@@ -62,7 +62,7 @@ Sofar fra Na'ama svarte:
 ## Job 11:12
 
 > En meningsløs person vil få forståelse
-> når et villasins føll blir født som et menneske.
+> når et villesels føll blir født som et menneske.
 
 ---
 

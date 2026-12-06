@@ -194,10 +194,7 @@ For levittene var mer samvittighetsfulle i å innvie seg enn prestene.
 
 ## 2 Krønikebok 29:35
 
-Det var også mange brennoffer med fettet fra fredsofferne og med drikkofrene for brennofferne.
-
----
-
+Det var også mange brennoffer med fettet fra fredsofferne og med drikkofrene for brennofferne.  
 Slik ble tjenesten i Herrens hus gjenopprettet.
 
 ## 2 Krønikebok 29:36

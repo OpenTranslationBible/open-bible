@@ -172,10 +172,7 @@
 ## Salme 37:28
 
 > For Herren elsker rett  
-> Og vil ikke forlate sine trofaste;
-
----
-
+> Og vil ikke forlate sine trofaste;  
 > De skal bli bevart for evig,  
 > Men de ugudeliges ætt skal utryddes.
 

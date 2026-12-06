@@ -14,7 +14,7 @@ I disse søylegangene lå en mengde syke, blinde, lamme eller lammede.
 
 ## Johannes 5:4
 
-[4]
+[Fra tid til annen steg en engel ned i dammen og satte vannet i bevegelse, og den første som gikk ut i det etter at vannet var satt i bevegelse, ble frisk av hvilken sykdom han enn hadde.]
 
 ## Johannes 5:5
 

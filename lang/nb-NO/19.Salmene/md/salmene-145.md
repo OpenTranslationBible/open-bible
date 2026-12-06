@@ -71,12 +71,9 @@
 ## Salme 145:13
 
 > Ditt rike er et evigvarende rike,  
-> og ditt herredømme varer gjennom alle generasjoner.
-
----
-
+> og ditt herredømme varer gjennom alle generasjoner.  
 > Herren er trofast i alle sine løfter  
-> og trofast i alt han gjør
+> og trofast i alt han gjør.
 
 ## Salme 145:14
 

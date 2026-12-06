@@ -68,7 +68,7 @@ Så vil du bli frelst?
 ## 2 Kongebok 19:12
 
 Reddet gudene til de nasjonene som mine fedre ødela dem—  
-Gosan, Karan, Resef, og Edens sønner som var i Telassar?
+Gosan, Haran, Resef, og Edens sønner som var i Telassar?
 
 ## 2 Kongebok 19:13
 

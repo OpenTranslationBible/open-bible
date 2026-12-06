@@ -46,12 +46,8 @@ Til slutt, brødre og søstre, gled dere, sikt mot gjenopprettelse, bli oppmuntr
 
 ## 2 Korinter 13:12
 
-Hils hverandre varmt med et hellig kyss.
+Hils hverandre varmt med et hellig kyss. Alle de troende sender sine hilsener til dere.
 
 ## 2 Korinter 13:13
-
-Alle de troende sender sine hilsener til dere.
-
-## 2 Korinter 13:14
 
 Må vår Herre Jesu Kristi nåde, Guds kjærlighet, og Den Hellige Ånds fellesskap være med dere alle, i all evighet.
