@@ -93,7 +93,7 @@
         {
             "verse": 13,
             "text": [
-                "Mais s'il plaît à mon père de te faire du mal, que l'Éternel me traite avec la plus grande sévérité,",
+                "Mais s'il plaît à mon père de te faire du mal, que l'Éternel traite Jonathan avec la plus grande sévérité, et pire encore,",
                 "si je ne t'en informe pas et ne te laisse partir, afin que tu puisses aller en sécurité.",
                 "Et que l'Éternel soit avec toi comme il a été avec mon père."
             ]
@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Jonathan dit à David : « Va en paix, puisque nous avons juré au nom de l'Éternel, en disant,",
-                "‘L'Éternel sera entre moi et toi, et entre mes descendants et tes descendants pour toujours.’ »",
+                "‘L'Éternel sera entre moi et toi, et entre mes descendants et tes descendants pour toujours.’ »"
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "Alors David partit et Jonathan rentra dans la ville."
             ]
         }

@@ -162,7 +162,7 @@ Comme ils continuaient leur chemin, ils arrivèrent à un point d'eau, et l'eunu
 
 ## Actes 8:37
 
-[Ce verset est traditionnellement inclus dans certains manuscrits : "Philippe dit : 'Si tu crois de tout ton cœur, tu peux.' Et il répondit : 'Je crois que Jésus-Christ est le Fils de Dieu.'"]
+[Philippe dit : « Si tu crois de tout ton cœur, tu le peux. » Et il répondit : « Je crois que Jésus-Christ est le Fils de Dieu. »]
 
 ## Actes 8:38
 

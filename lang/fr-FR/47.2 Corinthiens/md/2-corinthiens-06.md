@@ -81,8 +81,7 @@ C'est pourquoi,
 
 ## 2 Corinthiens 6:18
 
-Et
+Et Je serai un père pour vous,
 
-> Je serai un père pour vous,  
 > Et vous serez Mes fils et Mes filles,”  
 > Déclare le Seigneur Tout-Puissant.

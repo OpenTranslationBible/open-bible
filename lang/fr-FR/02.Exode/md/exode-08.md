@@ -55,7 +55,7 @@ Ils firent cela, et quand Aaron étendit sa main avec le bâton et frappa la pou
 Les magiciens essayèrent de produire des moucherons par leurs arts secrets, mais ils ne purent pas. Il y avait des moucherons sur les gens et les animaux partout.
 
 ## Exode 8:19
-Les magiciens dirent à Pharaon : « C'est l'œuvre de Dieu. » Mais le cœur de Pharaon était obstiné, et il n'écouta pas, comme le Seigneur l'avait dit.
+Les magiciens dirent à Pharaon : « C'est le doigt de Dieu. » Mais le cœur de Pharaon était obstiné, et il n'écouta pas, comme le Seigneur l'avait dit.
 
 ## Exode 8:20
 Alors le Seigneur dit à Moïse : « Lève-toi tôt le matin et confronte Pharaon alors qu'il se rend au fleuve et dis-lui : ‘Voici ce que dit le Seigneur : Laisse aller mon peuple, afin qu'il me serve.

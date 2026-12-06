@@ -49,7 +49,7 @@ Je les ai rassemblés près du fleuve qui coule vers Ahava, et nous y avons camp
 J'ai donc convoqué Éliézer, Ariel, Shemaiah, Elnathan, Jarib, Elnathan, Nathan, Zacharie et Meshullam, qui étaient des hommes dirigeants, et Joïarib et Elnathan, qui étaient des enseignants.
 
 ## Esdras 8:17
-Je les ai envoyés à Iddo, le chef à Cassiphia, en leur donnant des instructions sur ce qu'ils devaient dire à Iddo et à ses collègues Lévites, les serviteurs du temple à Cassiphia, pour nous amener des ministres pour la maison de notre Dieu.
+Je les ai envoyés à Iddo, le chef à Cassiphia, en leur donnant des instructions sur ce qu'ils devaient dire à Iddo et à ses frères, les serviteurs du temple à Cassiphia, pour nous amener des ministres pour la maison de notre Dieu.
 
 ## Esdras 8:18
 Parce que la bonne main de notre Dieu était sur nous, ils nous ont amené Sherebia, un homme de discernement, des descendants de Mahli, fils de Lévi, fils d'Israël, et les fils et frères de Sherebia, 18 au total ;

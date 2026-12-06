@@ -2,9 +2,9 @@
 
 ## Zacharie 9:1
 
-Le message
+Le message de la parole du Seigneur est dirigé vers le pays de Hadrach,
 
-> La parole du Seigneur est dirigée vers le pays de Hadrach, avec Damas comme son lieu de repos—  
+> avec Damas comme son lieu de repos—
 > Car les yeux de l'humanité, en particulier toutes les tribus d'Israël, sont tournés vers le Seigneur—
 
 ## Zacharie 9:2

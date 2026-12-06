@@ -182,10 +182,9 @@ Quant à Abishaï, frère de Joab, il était chef des trente.
 
 ## 1 Chroniques 11:21
 
-Il était honoré parmi les trente,
+Il fut doublement honoré parmi les trois et devint leur chef,
 
-> mais il n'atteignit pas les trois.  
-> Et David le mit à la tête de sa garde.
+> mais il n'était pas compté parmi les trois.
 
 ---
 

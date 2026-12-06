@@ -2,389 +2,356 @@
 
 ## Jérémie 51:1
 
-« Voici le message du Seigneur concernant Babylone, au sujet du pays des Babyloniens, par Jérémie le prophète :
+Ainsi parle le Seigneur : « Voici, je vais susciter contre Babylone et contre les habitants de Leb-Kamaï l'esprit d'un destructeur.
 
 ## Jérémie 51:2
 
-« ‘Déclarez et proclamez parmi les nations, levez une bannière ; proclamez-le et ne le cachez pas, dites : “Babylone a été capturée, Bel a été couvert de honte, Marduk a été brisé ; ses images ont été couvertes de honte, ses idoles ont été brisées.”
+J'enverrai à Babylone des étrangers qui la vanneront et videront son pays ; car ils viendront contre elle de tous côtés au jour de son malheur.
 
 ## Jérémie 51:3
 
-Car une nation du nord est montée contre elle ; elle fera de son pays une désolation, une horde vantarde ; ses habitants seront chassés, tant l'homme que la bête.
+Que l'archer ne bande pas son arc et ne revête pas sa cuirasse. N'épargnez pas ses jeunes hommes ; vouez toute son armée à la destruction !
 
 ## Jérémie 51:4
 
-« ‘En ces jours-là et en ce temps-là,’ déclare le Seigneur, ‘les sons d'ailes bruissantes seront entendus dans le pays des Babyloniens, car j'apporte la destruction sur eux depuis le pays du nord.
+Ils tomberont, tués, dans le pays des Chaldéens, et transpercés dans ses rues.
 
 ## Jérémie 51:5
 
-« À Babylone l'habitant, au pays des Chaldéens, dont l'ancienne gloire a péri—  
-Parlez, et dites : “Les jeunes hommes sont frappés dans les rues, et leurs vêtements sont laissés dans la honte.
+Car Israël et Juda n'ont pas été abandonnés par leur Dieu, le Seigneur des armées,
+bien que leur pays soit rempli de culpabilité devant le Saint d'Israël. »
 
 ## Jérémie 51:6
 
-« ‘Préparez-vous à la guerre contre elle !  
-Que tous ceux qui manient la charrue rebroussent chemin et passent en armure complète.
+Fuyez du milieu de Babylone ! Sauvez votre vie !
+Ne périssez pas dans son châtiment. Car c'est le temps de la vengeance du Seigneur ; Il va lui rendre ce qu'elle mérite.
 
 ## Jérémie 51:7
 
-« ‘Pourquoi revêtir les plus beaux vêtements, cherchant à se distinguer ?  
-Vous qui maniez l'arc, mettez votre casque !  
-Ne ménagez pas l'épée ; ne retenez pas les flèches !  
-Une nation vient du nord,  
-Et un grand roi surgira des confins de la terre.
+Babylone était une coupe d'or dans la main du Seigneur,
+qui enivrait toute la terre.
+Les nations ont bu de son vin ;
+c'est pourquoi les nations sont devenues folles.
 
 ## Jérémie 51:8
 
-Il a dressé les tentes de son commandement,  
-Couvrant ses lieux de rassemblement,  
-Il est monté vers elle, et ses jeunes hommes sont tombés dans ses rues.
+Soudain, Babylone est tombée et a été brisée.
+Lamentez-vous sur elle ;
+prenez du baume pour sa douleur ; peut-être pourra-t-elle être guérie.
 
 ## Jérémie 51:9
 
-« ‘Ô arc des puissants sera brisé, et ceux qui fuient marcheront blessés ;  
-Car le Seigneur a conçu un jugement contre Babylone,  
-Pour détruire le pays des Chaldéens ;  
-Et le pays deviendra un objet de désolation, sans habitant.”
+« Nous avons voulu guérir Babylone, mais elle n'a pas pu être guérie.
+Abandonnez-la ! Allons chacun dans notre pays,
+car son jugement atteint jusqu'au ciel et s'élève jusqu'aux nues. »
 
 ## Jérémie 51:10
 
-Ô vous qui habitez près de nombreuses eaux, riches en trésors, votre fin est venue,  
-La mesure de votre destruction.
+« Le Seigneur a fait éclater notre justice ; venez,
+racontons dans Sion ce que le Seigneur notre Dieu a accompli. »
 
 ## Jérémie 51:11
 
-« ‘Le Seigneur des armées a juré par Lui-même :  
-“Assurément, je vous remplirai d'hommes comme des sauterelles,  
-Et avec une telle multitude de gens que le bruit d'eux vous étonnera.
+Aiguisez les flèches ! Remplissez les carquois !
+Le Seigneur a réveillé l'esprit des rois des Mèdes,
+car Son dessein vise Babylone pour la détruire ; c'est la vengeance du Seigneur, la vengeance de Son temple.
 
 ## Jérémie 51:12
 
-Vous mangerez, serez satisfaits, et louerez le Seigneur votre Dieu,  
-Parce qu'il vous a donné le désir de votre cœur.”  
-Il élargit votre domaine,  
-Et vous donne la liberté à la gloire de votre nom.
+Levez une bannière contre les murailles de Babylone ; renforcez la garde,
+postez les sentinelles ; préparez les embuscades.
+Car le Seigneur a conçu et accompli ce qu'Il a dit contre les habitants de Babylone.
 
 ## Jérémie 51:13
 
-« ‘Car le Seigneur dit,  
-“Voici, je défendrai votre cause  
-Et prendrai vengeance pour vous.  
-Je tarirai sa mer et assécherai ses sources.
+Toi qui demeures près des grandes eaux,
+riche en trésors,
+ta fin est venue ;
+le fil de ta vie est coupé.
 
 ## Jérémie 51:14
 
-« ‘Et Babylone deviendra un tas de ruines, un lieu de demeure pour les chacals, une désolation.
+Le Seigneur des armées l'a juré par Lui-même : « Assurément, je te remplirai d'hommes comme de sauterelles, et ils pousseront sur toi des cris de triomphe. »
 
 ## Jérémie 51:15
 
-Comme des villages qui ne sont pas habités, une terre sèche et désertique.
+C'est Lui qui, par Sa puissance, a fait la terre. Il a établi le monde par Sa sagesse, et par Son intelligence Il a déployé les cieux.
 
 ## Jérémie 51:16
 
-« ‘Je chasserai d'elle ceux qui se réjouissent de sa force,  
-Et ses peuples seront accablés de folie ;  
-Ses officiers et ses sages deviendront des fous.
+Quand Il parle, les eaux grondent dans les cieux,
+et Il fait monter les nuages des extrémités de la terre.
+Il produit les éclairs avec la pluie et fait sortir le vent de Ses réservoirs.
 
 ## Jérémie 51:17
 
-Alors je mettrai des étrangers sur elle,  
-Et les méchants seront en son sein ;  
-Je mettrai fin à leur mal,  
-Et le son de leurs chants ne sera plus entendu.
+Tout homme est insensé,
+dépourvu de connaissance ; tout orfèvre est couvert de honte par ses idoles,
+car ses images ne sont que mensonge,
+et il n'y a pas de souffle en elles.
 
 ## Jérémie 51:18
 
-Je ferai de Babylone une possession pour le hérisson,  
-Et des étangs d'eau,  
-Je la balayerai avec le balai de la destruction,’  
-Dit le Seigneur des armées.
+Elles sont vaines, objets de moquerie ;
+au temps de leur châtiment,
+elles périront.
 
 ## Jérémie 51:19
 
-« ‘La mer est montée sur Babylone ;  
-Elle a été couverte par ses vagues rugissantes.
+La Part de Jacob n'est pas comme elles ; car Il est le Créateur de toutes choses,
+y compris de la tribu de Son héritage ; le Seigneur des armées est Son nom.
 
 ## Jérémie 51:20
 
-« ‘“Sortez du milieu d'elle, Mon peuple !  
-Et que chacun sauve sa vie de la colère ardente du Seigneur.
+« Tu es Ma massue, Mon arme de guerre.
+Par toi je brise les nations ; par toi je ruine les royaumes.
 
 ## Jérémie 51:21
 
-« ‘Levez une bannière sur les murs de Babylone !  
-Renforcez la garde,  
-Placez la vigie,  
-Envoyez les ambassadeurs,  
-Ne vous arrêtez pas !  
-Avancez les chevaux,  
-Montez les destriers !  
-Rassemblez les puissants !
+Par toi je brise le cheval et son cavalier ;
+par toi je brise le char et son conducteur.
 
 ## Jérémie 51:22
 
-« ‘Envoyez les archers !  
-Hâtez-vous et dressez-vous contre elle tout autour ;  
-Ne laissez personne s'échapper !  
-Rendez-lui selon ses œuvres ;  
-Faites-lui exactement ce qu'elle a fait.
+Par toi je brise l'homme et la femme ;
+par toi je brise le vieillard et le jeune garçon ;
+par toi je brise le jeune homme et la jeune fille.
 
 ## Jérémie 51:23
 
-« ‘Coupez le souffle de son bras tendu ;  
-Que le Seigneur lui rende son iniquité.
+Par toi je brise le berger et son troupeau ; par toi je brise le laboureur et ses bœufs ;
+par toi je brise les gouverneurs et les magistrats.
 
 ## Jérémie 51:24
 
-« ‘Je disperserai ses fils et ses filles  
-Aux peuples de tous les quartiers ;  
-Je donnerai à Babylone  
-Une plaie du cœur, de douleurs, et de lamentations.
+Sous vos yeux, je rendrai à Babylone et à tous les habitants de la Chaldée tout le mal qu'ils ont fait dans Sion, »
+déclare le Seigneur.
 
 ## Jérémie 51:25
 
-« ‘Je suis contre toi, ô montagne destructrice,  
-Qui détruis toute la terre,” dit le Seigneur ;  
-“Et j'étendrai Ma main contre toi,  
-Et te roulerai des falaises,  
-Et te rendrai une montagne brûlée.
+« Voici, je suis contre toi, montagne de destruction,
+toi qui dévastes toute la terre,
+déclare le Seigneur. J'étendrai Ma main contre toi ;
+je te roulerai du haut des rochers et je ferai de toi une montagne calcinée.
 
 ## Jérémie 51:26
 
-Alors aucune pierre ne sera prise  
-De toi pour un mémorial,  
-Et tu ne seras plus relevée,  
-Car je ferai de Babylone une désolation pour toujours.”
+On ne tirera de toi ni pierre angulaire ni pierre de fondation,
+car tu seras une désolation pour toujours, »
+déclare le Seigneur.
 
 ## Jérémie 51:27
 
-« Levez une bannière dans le pays !  
-Sonnez de la trompette parmi les peuples !  
-Préparez les nations à la bataille contre elle !  
-Convoquez contre elle les royaumes, les Araméens, les Guébaliens,  
-Les Ammonites, et les Moabites, contre elle,  
-Le peuple de whobbeth et Thammuz,  
-Contre elle, les nations de toute la face du pays.
+« Levez une bannière dans le pays !
+Sonnez du cor parmi les nations ! Préparez les nations contre elle.
+Convoquez contre elle les royaumes d'Ararat,
+de Minni et d'Ashkenaz.
+Établissez contre elle un chef ;
+faites monter des chevaux comme des essaims de sauterelles.
 
 ## Jérémie 51:28
 
-« ‘Oui, rassemblez contre elle les royaumes d'Ararat, de Minni, et d'Ashkenaz ;  
-Désignez des archers contre elle ;  
-Donnez l'ordre de la détruire !  
-Envoyez les chevaux, mettez-les en mouvement !  
-Montez, guerriers, et enveloppez-vous de votre honte !
+Préparez les nations au combat contre elle—les rois des Mèdes,
+leurs gouverneurs et tous leurs magistrats,
+et tous les pays de leur domination.
 
 ## Jérémie 51:29
 
-« ‘Le Seigneur a suscité un esprit des rois des Mèdes ;  
-D'un pays lointain ils sont venus, et je les ferai se mouvoir contre elle ;  
-Personne ne regardera l'argent, ni ne se délectera de l'or.
+La terre tremble et se tord, car les desseins du Seigneur contre Babylone s'accomplissent : faire du pays de Babylone une désolation
+sans habitants.
 
 ## Jérémie 51:30
 
-Leurs arcs massacreront les jeunes hommes ;  
-Ils n'auront aucune pitié pour le fruit des entrailles ;  
-Leur œil n'épargnera pas les enfants.
+Les guerriers de Babylone ont cessé de combattre ; ils se tiennent dans leurs forteresses.
+Leur force est épuisée ; ils sont devenus comme des femmes. On a mis le feu aux demeures de Babylone, les barres de ses portes sont brisées.
 
 ## Jérémie 51:31
 
-« ‘Et Babylone deviendra un tas dans le pays désolé,  
-Une proie et un dilemme pour les nations.
+Un coureur court à la rencontre d'un autre, et un messager suit un messager,
+pour annoncer au roi de Babylone que sa ville est prise de bout en bout.
 
 ## Jérémie 51:32
 
-La mer est montée sur Babylone ;  
-Elle est couverte par ses vagues rugissantes.
+Les gués sont occupés,
+les marais sont livrés au feu, et les soldats sont terrifiés. »
 
 ## Jérémie 51:33
 
-« ‘Ses villes sont devenues une désolation,  
-Une terre sèche et désertique, une terre dans laquelle personne ne demeure,  
-Ni aucun homme ne passe.
+Car ainsi parle le Seigneur des armées, le Dieu d'Israël :
+« La fille de Babylone est comme une aire au moment où on la foule.
+Encore un peu de temps, et le temps de sa moisson viendra. »
 
 ## Jérémie 51:34
 
-« ‘Et je punirai Bel à Babylone,  
-Et je sortirai l'image taillée de Marduk, et les prêtres idolâtres,  
-Avec ceux qui les adorent en même temps,  
-Qu'ils deviennent folie et proie capturée.
+« Nabuchodonosor, roi de Babylone, m'a dévorée ;
+il m'a écrasée. Il m'a laissée de côté comme un vase vide ;
+il m'a engloutie comme un monstre ;
+il a rempli son ventre de mes délices, puis il m'a vomie.
 
 ## Jérémie 51:35
 
-« ‘Ô vous qui habitez près de nombreuses eaux, riches en trésors,  
-Votre fin est venue, la mesure de votre destruction.
+Que la violence faite à moi et à ma chair retombe sur Babylone, » dit l'habitante de Sion.
+« Que mon sang retombe sur les habitants de la Chaldée, » dit Jérusalem.
 
 ## Jérémie 51:36
 
-« ‘Le Seigneur a parlé :  
-“Assurément, je vous remplirai d'hommes  
-Comme des sauterelles, et ils élèveront un cri de bataille  
-Contre vous.
+C'est pourquoi ainsi parle le Seigneur :
+« Voici,
+je défendrai ta cause et j'exercerai la vengeance en ta faveur ;
+je dessécherai sa mer et je tarirai ses sources.
 
 ## Jérémie 51:37
 
-« ‘Ils élèveront un cri contre vous,  
-Comme celui qui élève un cri de bataille menaçant sur les montagnes ;  
-Parce que le Seigneur vous a pris  
-Et vous a troublé avec le son de votre flèche.
+Babylone deviendra un monceau de ruines,
+un repaire de chacals,
+un objet d'horreur et de moquerie,
+sans habitants.
 
 ## Jérémie 51:38
 
-« ‘Mais ses jeunes hommes tomberont dans ses rues,  
-Et tous ses guerriers seront détruits en ce jour-là,’  
-Déclare le Seigneur.
+Ils rugiront ensemble comme de jeunes lions ;
+ils gronderont comme des lionceaux.
 
 ## Jérémie 51:39
 
-« ‘Voici, je suis contre toi, toi l'arrogant,’  
-Déclare le Seigneur Dieu des armées,  
-“Car ton jour est venu, le temps où je te punirai.
+Quand ils seront échauffés, je leur servirai un festin,
+et je les enivrerai pour qu'ils se livrent à la joie ;
+puis ils s'endormiront d'un sommeil éternel et ne se réveilleront plus, déclare le Seigneur.
 
 ## Jérémie 51:40
 
-L'arrogant trébuchera et tombera  
-Sans que personne ne le relève,  
-Et je mettrai le feu à ses villes,  
-Et elles seront brûlées.
+Je les ferai descendre comme des agneaux à l'abattoir,
+comme des béliers avec des boucs.
 
 ## Jérémie 51:41
 
-« ‘“Je prendrai vengeance ;  
-Je ne montrerai aucune pitié ;  
-Et leurs propres yeux auront un regard satanique à l'exécution.’”
+Comment Shéshac a-t-elle été prise !
+La gloire de toute la terre a été saisie.
+Quelle horreur Babylone est devenue parmi les nations !
 
 ## Jérémie 51:42
 
-« ‘Disposez-vous en ordre de bataille contre Babylone de tous côtés,  
-Tous ceux qui bandent l'arc, tirez sur elle ;  
-Ne ménagez pas vos flèches !  
-Car elle a péché contre le Seigneur.
+La mer est montée sur Babylone ;
+elle est couverte de ses vagues tumultueuses.
 
 ## Jérémie 51:43
 
-« ‘Voici, le Seigneur amène sur elle ceux qui se lèvent comme le vent du nord ;  
-Et ils la chasseront comme la tempête.
+Ses villes sont devenues une désolation, une terre sèche et aride, un pays où personne n'habite,
+où ne passe aucun fils d'homme.
 
 ## Jérémie 51:44
 
-Les hautes portes et les barres de bronze seront brisées !  
-Le roi et les princes s'assoiront là dans la honte ;  
-Ils se renfermeront et grimperont sur les murs,  
-Mais j'allumerai un feu dans leurs mentons,  
-Et il les consumera.”
+Je punirai Bel à Babylone.
+Je lui ferai rendre ce qu'il a englouti.
+Les nations n'afflueront plus vers lui ;
+même la muraille de Babylone tombera.
 
 ## Jérémie 51:45
 
-« ‘“Sortez du milieu d'elle, Mon peuple !  
-Que chacun sauve sa vie de la colère ardente du Seigneur.
+Sortez du milieu d'elle, Mon peuple !
+Que chacun de vous sauve sa vie de la colère ardente du Seigneur.
 
 ## Jérémie 51:46
 
-« ‘Inclinez votre oreille et venez à moi ;  
-Écoutez, et votre vie sera préservée.
+Que votre cœur ne faiblisse pas, et ne craignez pas la rumeur qu'on entendra dans le pays ;
+car une année viendra une rumeur, puis une autre l'année suivante, annonçant la violence dans le pays et un dominateur contre un dominateur.
 
 ## Jérémie 51:47
 
-Voici, je vais susciter et amener contre Babylone  
-Une assemblée de grandes nations du pays du nord—
+C'est pourquoi, voici, les jours viennent où je punirai les idoles de Babylone.
+Tout son pays sera couvert de honte, et tous ses blessés à mort tomberont au milieu d'elle.
 
 ## Jérémie 51:48
 
-Ils camperont contre elle ;  
-Ils auront mur et rempart, et tireront sur elle avec des flèches depuis le sol.
+Alors les cieux et la terre et tout ce qu'ils contiennent pousseront des cris de joie sur Babylone, car les dévastateurs viendront du nord contre elle, »
+déclare le Seigneur.
 
 ## Jérémie 51:49
 
-Ils élèveront une rampe de siège,  
-Ils construiront un mur,  
-Ils entreront par ses portes,  
-Comme des hommes pénétrant dans une ville.
+« Babylone doit tomber à cause des morts d'Israël,
+comme les morts de toute la terre sont tombés à cause de Babylone.
 
 ## Jérémie 51:50
 
-Mais ils seront capturés, leur flèche ne sera pas retournée,  
-Et la corde de l'arc sera brisée,  
-Car le Seigneur est un Dieu de rétribution ;  
-Il rendra en plein.
+Vous qui avez échappé à l'épée, partez et ne vous arrêtez pas !
+De loin, souvenez-vous du Seigneur,
+et que Jérusalem vous revienne à l'esprit. »
 
 ## Jérémie 51:51
 
-« ‘Voici, je suscite contre eux  
-Les Mèdes, qui n'ont aucun égard pour l'argent ;  
-Quant à l'or, ils n'y prennent aucun plaisir.
+« Nous sommes couverts de honte, car nous avons entendu l'outrage ;
+la confusion a couvert nos visages,
+parce que des étrangers sont entrés dans les lieux saints de la maison du Seigneur. »
 
 ## Jérémie 51:52
 
-Leurs arcs massacreront les jeunes hommes ;  
-Ils n'auront aucune pitié pour le fruit des entrailles ;  
-Leur œil n'épargnera pas les enfants.
+« C'est pourquoi, voici, les jours viennent, »
+déclare le Seigneur, « où je punirai ses idoles,
+et dans tout son pays gémiront les blessés.
 
 ## Jérémie 51:53
 
-« ‘Et Babylone deviendra un tas dans le désert,  
-Une terre sèche et un désert,  
-Une terre dans laquelle aucun homme ne vit ni ne passe.
+Même si Babylone s'élevait jusqu'aux cieux et fortifiait sa haute citadelle,
+les dévastateurs que j'enverrai viendront contre elle, »
+déclare le Seigneur.
 
 ## Jérémie 51:54
 
-« ‘Je rendrai rétribution à Babylone et à tous les habitants de Chaldée  
-Pour tout le mal qu'ils ont fait à Sion sous vos yeux,’  
-Déclare le Seigneur.
+« Un cri retentit de Babylone,
+le fracas d'un grand désastre monte du pays des Chaldéens !
 
 ## Jérémie 51:55
 
-Vous qui avez échappé à l'épée des Chaldéens,  
-Mettez les voiles pour les habiter,  
-Et enterrez dans la terre votre vêtement,  
-Cachez-le de la face de l'oppresseur.
+Car le Seigneur dévaste Babylone ;
+Il fait taire sa voix puissante.
+Leurs vagues mugissent comme les grandes eaux ;
+le tumulte de leurs voix retentit.
 
 ## Jérémie 51:56
 
-Car le Seigneur a fixé un jour  
-De vengeance—Il a de l'indignation sur Babylone ;  
-Et la puissance de ses tués tombera au milieu d'elle.
+Car le dévastateur vient contre elle, contre Babylone.
+Ses guerriers seront capturés, et leurs arcs seront brisés,
+car le Seigneur est un Dieu de rétribution ; Il rendra pleinement à chacun son dû.
 
 ## Jérémie 51:57
 
-Et toute la terre tremblera au son de sa chute,  
-Au son d'un cri, au son d'un rugissement ;  
-“Car sa voix a résonné comme la mer ;  
-Car elle a parlé comme le dragon,  
-Criant contre Sion,  
-Lançant des menaces, élevant férocement sa voix.
+J'enivrerai ses princes et ses sages,
+ainsi que ses gouverneurs, ses magistrats
+et ses guerriers.
+Alors ils s'endormiront d'un sommeil éternel et ne se réveilleront plus, »
+déclare le Roi,
+dont le nom est le Seigneur des armées.
 
 ## Jérémie 51:58
 
-C'est pourquoi les tués du Seigneur tomberont en ce jour-là  
-D'un bout de la terre à l'autre ;  
-Ils ne seront pas pleurés,  
-Ni rassemblés, Ni enterrés ;  
-Ils seront du fumier sur le sol.
+Ainsi parle le Seigneur des armées : « Les épaisses murailles de Babylone seront rasées,
+et ses hautes portes seront consumées par le feu.
+Ainsi les peuples auront travaillé pour rien ;
+les nations se seront épuisées pour alimenter les flammes. »
 
 ## Jérémie 51:59
 
-“De plus, la parole que Jérémie le prophète commanda à Seraja fils de Nérija, fils de Mahséja, lorsqu'il alla avec Sédécias roi de Juda à Babylone la quatrième année de son règne était :
+Voici le message que Jérémie le prophète donna à l'intendant Seraja, fils de Nérija, fils de Mahséja, lorsqu'il alla à Babylone avec Sédécias, roi de Juda, la quatrième année du règne de Sédécias.
 
 ## Jérémie 51:60
 
-Car ainsi dit le Seigneur à Jérémie : ‘Prends un grand rouleau et écris dessus toutes les paroles que j'ai prononcées contre Babylone et contre toutes les nations, depuis le jour où j'ai d'abord parlé à leur sujet, jusqu'à ce jour.’
+Jérémie avait écrit dans un seul rouleau tout le malheur qui devait venir sur Babylone, toutes ces paroles qui avaient été écrites contre Babylone.
 
 ## Jérémie 51:61
 
-De plus, attache une pierre à cela et jette-la dans le fleuve Euphrate,
+Et Jérémie dit à Seraja : « Quand tu arriveras à Babylone, veille à lire à haute voix toutes ces paroles,
 
 ## Jérémie 51:62
 
-et dis, “Ainsi Babylone s'enfoncera et ne se relèvera plus, à cause du désastre que j'amène sur elle.  
-Et s'ils vous demandent, ‘Pourquoi avez-vous fait cela ?’ alors vous leur direz, ‘Parce que le Seigneur a parlé et promis de faire ces choses.’
+et dis : “Seigneur, Tu as promis de retrancher ce lieu, afin qu'il n'y reste personne, ni homme ni bête.
+Oui, il sera désolé pour toujours.”
 
 ## Jérémie 51:63
 
-“Et quand tu auras fini de lire ce rouleau, attache une pierre à cela et jette-la dans le fleuve Euphrate,
+Quand tu auras fini de lire ce rouleau, attaches-y une pierre et jette-le dans l'Euphrate,
 
 ## Jérémie 51:64
 
-et dis, ‘Ainsi Babylone s'enfoncera et ne se relèvera plus  
-À cause du désastre que j'amène sur elle,’”
-
-Déclare le Seigneur.
+et dis : “Ainsi Babylone s'enfoncera et ne se relèvera pas, à cause du malheur que j'amène sur elle.
+Et ses habitants s'épuiseront.” »
+Ici finissent les paroles de Jérémie.

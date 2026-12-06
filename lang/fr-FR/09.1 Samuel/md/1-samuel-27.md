@@ -15,8 +15,7 @@ vers Akish, fils de Maoc, roi de Gath.
 
 ## 1 Samuel 27:3
 
-Et David vécut avec Akish à Gath, lui et ses hommes, chacun avec sa maison—  
-David avec ses deux femmes, Achinoam de Jezreel et Abigaïl, la veuve de Nabal de Carmel.
+Et David vécut avec Akish à Gath, lui et ses hommes, chacun avec sa maison — David avec ses deux femmes, Achinoam de Jezreel et Abigaïl, la veuve de Nabal de Carmel.
 
 ## 1 Samuel 27:4
 

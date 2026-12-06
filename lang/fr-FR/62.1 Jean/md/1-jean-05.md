@@ -26,11 +26,11 @@ C'est Lui qui est venu par l'eau et le sang, Jésus-Christ ; non seulement avec 
 
 ## 1 Jean 5:7
 
-Car il y a trois qui rendent témoignage :
+Car il y en a trois qui rendent témoignage [dans le ciel : le Père, la Parole et le Saint-Esprit ; et ces trois sont un.
 
 ## 1 Jean 5:8
 
-l'Esprit, l'eau et le sang ; et les trois sont en harmonie.
+Et il y en a trois qui rendent témoignage sur la terre] : l'Esprit, l'eau et le sang ; et les trois sont en harmonie.
 
 ## 1 Jean 5:9
 

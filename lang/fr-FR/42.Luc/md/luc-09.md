@@ -238,11 +238,11 @@ Voyant cela, les disciples Jacques et Jean dirent : « Seigneur, veux-Tu que nou
 
 ## Luc 9:55
 
-Mais Jésus se tourna vers eux et les réprimanda.
+Mais Jésus se tourna vers eux et les réprimanda [et dit : « Vous ne savez pas de quel esprit vous êtes. »].
 
 ## Luc 9:56
 
-Puis ils allèrent dans un autre village.
+[Car le Fils de l'homme n'est pas venu pour perdre des vies, mais pour les sauver.] Puis Il s'en alla avec Ses disciples dans un autre village.
 
 ---
 

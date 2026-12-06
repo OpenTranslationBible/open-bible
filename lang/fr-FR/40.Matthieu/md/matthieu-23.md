@@ -56,7 +56,7 @@ Car quiconque s'élève sera abaissé, et quiconque s'abaisse sera élevé.
 
 ## Matthieu 23:14
 
-[14]
+[« Malheur à vous, scribes et pharisiens, hypocrites ! Vous dévorez les maisons des veuves et, pour l'apparence, vous faites de longues prières. À cause de cela, vous serez jugés bien plus sévèrement. »]
 
 ## Matthieu 23:15
 
