@@ -58,7 +58,7 @@ Isäsi vaimon tyttären, joka on sisaresi, alastomuutta älä paljasta.
 
 ## 3. Mooseksen kirja 18:15
 
-Älä riisu miniääsi, sillä hän on poikasi vaimo.
+Älä paljasta miniäsi alastomuutta, sillä hän on poikasi vaimo; älä paljasta hänen alastomuuttaan.
 
 ## 3. Mooseksen kirja 18:16
 

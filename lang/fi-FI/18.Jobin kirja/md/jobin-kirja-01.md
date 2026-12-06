@@ -31,9 +31,6 @@ Eräänä päivänä Jumalan pojat tulivat esittäytymään Herran edessä, ja S
 ## Job 1:7
 
 Herra kysyi Saatanalta: "Mistä sinä tulet?"
-
----
-
 Saatana vastasi Herralle: "Maata kiertelemästä ja siellä vaeltelemasta."
 
 ## Job 1:8

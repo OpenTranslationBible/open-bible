@@ -4,33 +4,24 @@
 Tämä on Herran sana, joka tuli profeetta Jeremialle koskien filistealaisia ennen kuin farao hyökkäsi Gazaan.
 
 ## Jeremia 47:2  
-Näin sanoo Herra Sebaot: "Katso, vedet nousevat pohjoisesta—  
-ne muuttuvat tulvaksi ja peittävät maan ja kaiken, mitä se täyttää;  
-Kaupunki ja sen asukkaat menevät alas; taistelijat huutavat sinä päivänä.
+Näin sanoo Herra: "Katso, pohjoisesta nousee vesiä;  
+niistä tulee tulviva virta, joka hukuttaa maan ja kaiken, mitä siinä on,  
+kaupungin ja sen asukkaat. Ihmiset huutavat, ja kaikki maan asukkaat valittavat
 
 ## Jeremia 47:3  
-Kilven ja kilven ääni,  
-Taisteluhuudon ääni!  
-Sillä Herra tuhoaa filistealaisten maan ja pyyhkii pois rannikon asukkaat.
+hänen oriidensa laukkaavien kavioiden kopseesta, hänen sotavaunujensa jyrinästä ja pyörien kolinasta. Isät eivät käänny takaisin poikiensa tähden, sillä heidän kätensä riippuvat voimattomina.
 
 ## Jeremia 47:4  
-Kaljuus on tullut Gazaan;  
-Askelon on täysin katkaistu;  
-Orem ja Gaza häpeävät;  
-He ovat menettäneet luottamuksensa;  
-Kuningas ja hänen ruhtinaansa ovat lähteneet yhdessä.
+Sillä on tullut päivä, jolloin kaikki filistealaiset tuhotaan  
+ja Tyyrolta ja Sidonilta hävitetään jokainen jäljellä oleva liittolainen. Totisesti, Herra on tuhoamassa filistealaiset, Kaftorin rannikoiden jäännöksen.
 
 ## Jeremia 47:5  
-Oi rannikon jäännös,  
-Kuinka kauan viillät itseäsi?  
-Herra on luonut sinut;  
-Hän rankaisee sinua ankarasti ja palauttaa sinut terveyteen.
+Gaza on ajeltu kaljuksi; Askelon on vaiennettu. Oi heidän laaksonsa jäännös,  
+kuinka kauan viillät itseäsi?
 
 ## Jeremia 47:6  
-Sillä Herra Sebaot sanoo: "Katso, onnettomuus tulee rannikolle—  
-filistealaisille—ja suuri tuho.
+'Voi, Herran miekka, kuinka kauan kestää, ennen kuin lepäät? Palaa tuppeesi, lakkaa ja ole hiljaa!'
 
 ## Jeremia 47:7  
-Kaljuus on tullut Gazaan; Askelon on täysin katkaistu;  
-Orem ja Gaza häpeävät;  
-He ovat menneet yhdessä vankeuteen."
+Kuinka se voisi levätä, kun Herra on antanut sille käskyn? Hän on määrännyt sen Askelonia  
+ja sen meren rantaa vastaan."

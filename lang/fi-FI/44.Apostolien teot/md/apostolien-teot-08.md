@@ -162,7 +162,7 @@ Kun he matkustivat tietä pitkin, he tulivat veden äärelle, ja hoviherra sanoi
 
 ## Apostolien teot 8:37
 
-[Tämä jae sisältyy perinteisesti joihinkin käsikirjoituksiin: "Filippos sanoi: 'Jos uskot koko sydämestäsi, voit.' Ja hän vastasi: 'Uskon, että Jeesus Kristus on Jumalan Poika.'"]
+[Filippos sanoi: "Jos uskot koko sydämestäsi, se on mahdollista." Hän vastasi: "Minä uskon, että Jeesus Kristus on Jumalan Poika."]
 
 ## Apostolien teot 8:38
 

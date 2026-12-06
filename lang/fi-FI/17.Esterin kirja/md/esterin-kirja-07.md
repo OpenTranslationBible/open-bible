@@ -39,9 +39,6 @@ Kun kuningas palasi palatsin puutarhasta pitojen paikkaan, Haman oli kaatunut so
 ## Ester 7:9
 
 Sitten Harbona, yksi kuninkaan palvelijoista, sanoi: "Katso, Hamanin talossa on hirsipuu, viisikymmentä kyynärää korkea. Hän teetti sen Mordokaille, joka puhui auttaakseen kuningasta."
-
----
-
 Kuningas sanoi: "Hirttäkää hänet siihen!"
 
 ## Ester 7:10

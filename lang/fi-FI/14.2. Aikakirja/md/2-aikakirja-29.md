@@ -194,10 +194,7 @@ Sillä leeviläiset olivat tunnollisempia pyhittämään itsensä kuin papit.
 
 ## 2 Aikakirja 29:35
 
-Oli myös paljon polttouhreja rauhanuhrejen rasvan ja juomauhrien kanssa polttouhreille.
-
----
-
+Oli myös paljon polttouhreja rauhanuhrejen rasvan ja juomauhrien kanssa polttouhreille.  
 Näin Herran temppelin palvelus palautettiin.
 
 ## 2 Aikakirja 29:36

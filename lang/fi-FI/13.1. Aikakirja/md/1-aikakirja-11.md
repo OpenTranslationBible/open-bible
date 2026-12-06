@@ -182,10 +182,9 @@ Mitä tulee Abshaihin, Joabin veljeen, hän oli kolmenkymmenen päällikkö.
 
 ## 1. Aikakirja 11:21
 
-Hän oli kunnioitettu kolmenkymmenen joukossa,
+Häntä kunnioitettiin kaksin verroin enemmän kuin niitä kolmea, ja hänestä tuli heidän päällikkönsä,
 
-> mutta hän ei yltänyt kolmeen.  
-> Ja Daavid asetti hänet vartijoidensa johtajaksi.
+> vaikka hän ei itse kuulunut niiden kolmen joukkoon.
 
 ---
 

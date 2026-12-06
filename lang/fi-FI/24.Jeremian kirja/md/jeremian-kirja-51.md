@@ -2,389 +2,356 @@
 
 ## Jeremia 51:1
 
-"Tämä on Herran viesti koskien Babylonia, babylonialaisten maata, profeetta Jeremian kautta:
+Näin sanoo Herra: "Katso, minä herätän tuhoajan hengen Babylonia ja Leb-Kamain asukkaita vastaan.
 
 ## Jeremia 51:2
 
-"'Julistakaa ja kuuluttakaa kansojen keskuudessa, nostakaa lippu; kuuluttakaa se älkääkä salatko sitä, sanokaa: "Babylon on valloitettu, Bel on häpeään joutunut, Marduk on murskattu; hänen kuvansa ovat häpeään joutuneet, hänen epäjumalansa ovat murskattu."
+Minä lähetän Babyloniin muukalaisia, jotka viskaavat sen kuin jyvät ja tyhjentävät sen maan; sillä he hyökkäävät sitä vastaan joka puolelta sen onnettomuuden päivänä.
 
 ## Jeremia 51:3
 
-Sillä kansa pohjoisesta on noussut häntä vastaan; se tekee hänen maansa autioksi, kerskailevaksi joukoksi; hänen asukkaansa ajetaan pois, sekä ihmiset että eläimet.
+Älköön jousimies jännittäkö jousta älköönkä pukeutuko panssariinsa. Älkää säästäkö sen nuoria miehiä; vihkikää koko sen sotajoukko tuhon omaksi!
 
 ## Jeremia 51:4
 
-"'Noina päivinä ja siihen aikaan', julistaa Herra, 'kuullaan siipien havinaa babylonialaisten maassa, sillä minä tuon tuhon heille pohjoisesta.
+He kaatuvat surmattuina kaldealaisten maassa ja lävistettyinä sen kaduilla.
 
 ## Jeremia 51:5
 
-"Babylonin asukkaalle, kaldealaisten maalle, jonka entinen loisto on kadonnut—  
-Puhukaa ja sanokaa: "Nuorukaiset kaatuvat kaduilla, ja heidän vaatteensa jäävät häpeään.
+Sillä Israelia ja Juudaa ei ole hylännyt niiden Jumala, Herra Sebaot,  
+vaikka niiden maa on täynnä syyllisyyttä Israelin Pyhän edessä."
 
 ## Jeremia 51:6
 
-"'Valmistautukaa sotaan häntä vastaan!  
-Kaikki, jotka käsittelevät auraa, kääntykööt takaisin ja kulkekoot täydessä varustuksessa.
+Paetkaa Babylonista! Pelastakaa henkenne!  
+Älkää tuhoutuko sen rangaistuksessa. Sillä nyt on Herran koston aika; hän maksaa sille sen, minkä se on ansainnut.
 
 ## Jeremia 51:7
 
-"'Miksi pukeudutte hienoimpiin vaatteisiin, pyrkien erottumaan?  
-Te, jotka käsittelette jousta, laittakaa kypärä päähänne!  
-Älkää säästelkö miekkaa; pidättäkää nuolia!  
-Kansa on tulossa pohjoisesta,  
-Ja suuri kuningas nousee maan kaukaisista osista.
+Babylon oli kultainen malja Herran kädessä,  
+ja se juotti koko maan humalaan.  
+Kansat joivat sen viiniä;  
+siksi kansat ovat tulleet hulluiksi.
 
 ## Jeremia 51:8
 
-Hän on pystyttänyt komentotelttansa,  
-Peittänyt kokoontumispaikkansa,  
-Hän on noussut häntä vastaan, ja hänen nuorukaisensa ovat kaatuneet hänen kaduillaan.
+Äkkiä Babylon on kaatunut ja murskautunut.  
+Valittakaa sitä!  
+Tuokaa balsamia sen kipuun; ehkä se voidaan parantaa.
 
 ## Jeremia 51:9
 
-"'Oi voimakkaiden jousi on murtuva, ja pakenevat kävelevät haavoittuneina;  
-Sillä Herra "on laatinut tuomion Babylonia vastaan,  
-Tuhotakseen kaldealaisten maan;  
-Ja maa tulee autioksi, ilman asukkaita."
+"Me yritimme parantaa Babylonia, mutta se ei parantunut.  
+Jättäkää se! Lähtekäämme kukin omaan maahamme,  
+sillä sen tuomio ulottuu taivaaseen ja kohoaa pilviin asti."
 
 ## Jeremia 51:10
 
-Oi te, jotka asutte monien vesien äärellä, aarteita runsaasti, loppunne on tullut,  
-Tuomionne mitta.
+"Herra on tuonut julki meidän oikeutemme; tulkaa,  
+kertokaamme Siionissa, mitä Herra, meidän Jumalamme, on tehnyt."
 
 ## Jeremia 51:11
 
-"'Herra Sebaot on vannonut itsensä kautta:  
-"Totisesti, minä täytän sinut ihmisillä kuin heinäsirkoilla,  
-Ja sellaisella ihmisjoukolla, että heidän äänensä hämmästyttää sinua.
+Teroittakaa nuolet! Täyttäkää viinet!  
+Herra on herättänyt meedialaisten kuninkaiden hengen,  
+sillä hänen aikeensa on tuhota Babylon. Tämä on Herran kosto, kosto hänen temppelinsä puolesta.
 
 ## Jeremia 51:12
 
-Te syötte, tulette kylläisiksi, ja ylistätte Herraa, Jumalaanne,  
-Koska Hän on antanut teille sydämenne toiveen."  
-Hän laajentaa aluettanne,  
-Ja antaa teille vapauden nimenne kunniaksi.
+Nostakaa lippu Babylonin muureja vastaan; vahvistakaa vartio,  
+asettakaa vartijat, valmistakaa väijytys.  
+Sillä Herra on sekä suunnitellut että toteuttanut sen, minkä hän puhui Babylonin asukkaita vastaan.
 
 ## Jeremia 51:13
 
-"'Sillä Herra sanoo,  
-"Katso, minä puolustan asiaasi  
-Ja kostan puolestasi.  
-Minä kuivatan hänen merensä ja teen hänen lähteensä kuiviksi.
+Sinä, joka asut monien vesien äärellä,  
+rikas aarteista,  
+sinun loppusi on tullut,  
+elämäsi lanka on katkaistu.
 
 ## Jeremia 51:14
 
-"'Ja Babylonista tulee rauniokasa, sakaalien asuinpaikka, autio.
+Herra Sebaot on vannonut itsensä kautta: "Totisesti minä täytän sinut miehillä kuin heinäsirkoilla, ja he nostavat voitonhuudon sinun ylitsesi."
 
 ## Jeremia 51:15
 
-Kuin kylät, joita ei asuteta, kuiva maa ja autiomaa.
+Hän on se, joka voimallaan teki maan. Hän perusti maailman viisaudellaan ja levitti taivaat ymmärryksellään.
 
 ## Jeremia 51:16
 
-"'Minä ajan pois hänen luotaan ne, jotka iloitsevat hänen voimastaan,  
-Ja hänen kansansa painetaan alas hulluudella;  
-Hänen virkamiehensä ja viisaat miehensä tulevat hulluiksi.
+Kun hän puhuu, vedet pauhaavat taivaissa,  
+ja hän nostaa pilvet maan ääristä.  
+Hän lähettää salamat sateen kanssa ja tuo tuulen varastoistaan.
 
 ## Jeremia 51:17
 
-Sitten minä asetan muukalaiset hänen ylleen,  
-Ja jumalattomat ovat hänen keskellään;  
-Minä lopetan heidän pahuutensa,  
-Eikä heidän laulujensa ääntä enää kuulla.
+Jokainen ihminen on järjetön,  
+vailla tietoa; jokainen kultaseppä joutuu häpeään epäjumaliensa tähden,  
+sillä hänen kuvansa ovat petosta,  
+eikä niissä ole henkeä.
 
 ## Jeremia 51:18
 
-Minä teen Babylonista siilin omaisuuden,  
-Ja vesialtaita,  
-Minä pyyhin hänet tuhon luudalla,'  
-Sanoo Herra Sebaot.
+Ne ovat arvottomia, pilkan kohteita;  
+rangaistuksensa aikana  
+ne tuhoutuvat.
 
 ## Jeremia 51:19
 
-"'Meri on noussut Babylonin ylle;  
-Hän on peittynyt sen pauhaaviin aaltoihin.
+Jaakobin osa ei ole niiden kaltainen; sillä hän on kaiken Luoja,  
+myös perintönsä heimon; Herra Sebaot on hänen nimensä.
 
 ## Jeremia 51:20
 
-"'"Lähtekää hänen keskeltään, minun kansani!  
-Ja jokainen pelastakoon elämänsä Herran kiivaalta vihalta.
+"Sinä olet minun sotanuijani, minun taisteluaseeni.  
+Sinulla minä murskaan kansoja; sinulla minä hävitän valtakuntia.
 
 ## Jeremia 51:21
 
-"'Nostakaa lippu Babylonin muureille!  
-Vahvistakaa vartio,  
-Asettakaa tähystäjä,  
-Lähettäkää lähettiläät,  
-Älkää pysähtykö!  
-Edetkää hevoset,  
-Nouskaa ratsaille!  
-Kootkaa voimakkaat!
+Sinulla minä murskaan hevosen ja ratsastajan;  
+sinulla minä murskaan sotavaunut ja niiden ajajan.
 
 ## Jeremia 51:22
 
-"'Lähettäkää jousimiehet!  
-Kiirehtikää ja asettukaa häntä vastaan joka puolelta;  
-Älkää antako kenenkään paeta!  
-Maksakaa hänelle hänen tekojensa mukaan;  
-Tehkää hänelle juuri niin kuin hän on tehnyt.
+Sinulla minä murskaan miehen ja naisen;  
+sinulla minä murskaan vanhuksen ja nuorukaisen;  
+sinulla minä murskaan nuoren miehen ja neidon.
 
 ## Jeremia 51:23
 
-"'Katkaiskaa hänen ojennetun käsivartensa henki;  
-Antakaa Herran palauttaa hänen vääryytensä hänelle.
+Sinulla minä murskaan paimenen ja hänen laumansa; sinulla minä murskaan maanviljelijän ja hänen härkänsä;  
+sinulla minä murskaan käskynhaltijat ja virkamiehet.
 
 ## Jeremia 51:24
 
-"'Minä hajotan hänen poikansa ja tyttärensä  
-Kaikkien neljänneksen kansoille;  
-Minä annan Babylonille  
-Sydämen, surujen ja valitusten vitsauksen.
+Teidän silmienne edessä minä kostan Babylonille ja kaikille Kaldean asukkaille kaiken sen pahan, jonka he ovat tehneet Siionissa,"  
+sanoo Herra.
 
 ## Jeremia 51:25
 
-"'Minä olen sinua vastaan, oi tuhoava vuori,  
-Joka tuhoat koko maan," sanoo Herra;  
-"Ja minä ojennan käteni sinua vastaan,  
-Ja vieritän sinut alas kallioilta,  
-Ja teen sinusta palaneen vuoren.
+"Katso, minä olen sinua vastaan, sinä tuhoava vuori,  
+joka hävität koko maan,  
+sanoo Herra. Minä ojennan käteni sinua vastaan;  
+minä vieritän sinut alas kallioilta ja teen sinusta palaneen vuoren.
 
 ## Jeremia 51:26
 
-Sitten sinusta ei oteta kiveä  
-Muistomerkiksi,  
-Eikä sinua enää nosteta,  
-Sillä minä teen Babylonista aution ikuisesti."
+Sinusta ei oteta kulmakiveä eikä perustuskiveä,  
+sillä sinä jäät autioksi ikuisiksi ajoiksi,"  
+sanoo Herra.
 
 ## Jeremia 51:27
 
 "Nostakaa lippu maassa!  
-Puhaltakaa torveen kansojen keskuudessa!  
-Valmistakaa kansat sotaan häntä vastaan!  
-Kutsukaa häntä vastaan valtakunnat, aramealaiset, gebalilaiset,  
-Ammonilaiset ja moabilaiset, häntä vastaan,  
-Whobbethin ja Thammuzin kansa,  
-Häntä vastaan, kaikkien maan kasvojen kansat.
+Puhaltakaa pässinsarveen kansojen keskuudessa! Valmistakaa kansat sotaan sitä vastaan.  
+Kutsukaa valtakunnat sitä vastaan: Ararat,  
+Minni ja Askenas.  
+Asettakaa päällikkö sitä vastaan;  
+tuokaa hevoset kuin parveilevat heinäsirkat.
 
 ## Jeremia 51:28
 
-"'Kyllä, kokoontukaa häntä vastaan Araratin, Minnin ja Askenazin valtakunnat;  
-Asettakaa jousimiehet häntä vastaan;  
-Antakaa käsky tuhota hänet!  
-Lähettäkää hevoset, saattakaa ne liikkeelle!  
-Nouskaa, soturit, ja verhoutukaa häpeäänne!
+Valmistakaa kansat taisteluun sitä vastaan: meedialaisten kuninkaat,  
+heidän käskynhaltijansa ja kaikki heidän virkamiehensä  
+ja kaikki maat, joita he hallitsevat.
 
 ## Jeremia 51:29
 
-"'Herra on nostanut meedialaisten kuninkaiden hengen;  
-Kaukaisesta maasta he ovat tulleet, ja minä saan heidät liikkumaan häntä vastaan;  
-Kukaan ei välitä hopeasta, eikä iloitse kullasta.
+Maa järisee ja vapisee, sillä Herran aikeet Babylonia vastaan pysyvät: tehdä Babylonin maasta autio,  
+jossa ei asu ketään.
 
 ## Jeremia 51:30
 
-Heidän jousensa teurastavat nuorukaiset;  
-He eivät sääli kohdun hedelmää;  
-Heidän silmänsä eivät sääli lapsia.
+Babylonin soturit ovat lakanneet taistelemasta; he istuvat linnoituksissaan.  
+Heidän voimansa on lopussa; heistä on tullut kuin naisia. Babylonin asunnot on sytytetty palamaan, sen porttien salvat on murrettu.
 
 ## Jeremia 51:31
 
-"'Ja Babylonista tulee rauniokasa autiomaassa,  
-Saaliiksi ja pulmaksi kansoille.
+Pikalähetti juoksee toista vastaan, ja sanansaattaja seuraa sanansaattajaa  
+ilmoittamaan Babylonin kuninkaalle, että hänen kaupunkinsa on valloitettu laidasta laitaan.
 
 ## Jeremia 51:32
 
-Meri on noussut Babylonin ylle;  
-Hän on peittynyt sen pauhaaviin aaltoihin.
+Joen kahlaamot on vallattu,  
+kaislikot on sytytetty tuleen, ja sotilaat ovat kauhuissaan."
 
 ## Jeremia 51:33
 
-"'Hänen kaupunkinsa ovat tulleet autioiksi,  
-Kuivaksi maaksi ja autiomaaksi, maaksi, jossa ei asu kukaan,  
-Eikä kukaan ihminen kulje ohi.
+Sillä näin sanoo Herra Sebaot, Israelin Jumala:  
+"Tytär Babylon on kuin puimatanner silloin, kun sitä tallataan.  
+Vielä vähän aikaa, ja sen elonkorjuun aika tulee."
 
 ## Jeremia 51:34
 
-"'Ja minä rankaisen Belia Babylonissa,  
-Ja tuon esiin Mardukin veistetyn kuvan ja epäjumalanpalvelijat,  
-Yhdessä niiden kanssa, jotka palvovat heitä samaan aikaan,  
-Että heistä tulisi hulluutta ja vangittua saalista.
+"Nebukadnessar, Babylonin kuningas, on syönyt minut;  
+hän on murskannut minut. Hän on pannut minut syrjään kuin tyhjän astian;  
+hän on nielaissut minut kuin hirviö,  
+täyttänyt vatsansa herkuillani ja oksentanut minut ulos.
 
 ## Jeremia 51:35
 
-"'Oi te, jotka asutte monien vesien äärellä, aarteita runsaasti,  
-Loppunne on tullut, tuomionne mitta.
+"Tulkoon minulle ja minun lihalleni tehty väkivalta Babylonin päälle," sanoo Siionin asukas.  
+"Tulkoon minun vereni Kaldean asukkaiden päälle," sanoo Jerusalem.
 
 ## Jeremia 51:36
 
-"'Herra on puhunut:  
-"Totisesti, minä täytän sinut ihmisillä  
-Kuin heinäsirkoilla, ja he nostavat taisteluhuudon  
-Sinua vastaan.
+Sen tähden näin sanoo Herra:  
+"Katso,  
+minä ajan sinun asiaasi ja kostan puolestasi;  
+minä kuivaan sen meren ja kuivatan sen lähteet.
 
 ## Jeremia 51:37
 
-"'He nostavat huudon sinua vastaan,  
-Kuin se, joka nostaa uhkaavan taisteluhuudon vuorilla;  
-Koska Herra on ottanut sinut  
-Ja vaivannut sinua nuolesi äänellä.
+Babylonista tulee kivikasa,  
+sakaalien olinpaikka,  
+kauhistus ja pilkan aihe,  
+jossa ei asu ketään.
 
 ## Jeremia 51:38
 
-"'Mutta hänen nuorukaisensa kaatuvat hänen kaduillaan,  
-Ja kaikki hänen soturinsa tuhotaan sinä päivänä,'  
-Julistaa Herra.
+He karjuvat yhdessä kuin nuoret leijonat;  
+he murisevat kuin leijonanpennut.
 
 ## Jeremia 51:39
 
-"'Katso, minä olen sinua vastaan, sinä ylimielinen,'  
-Julistaa Herra Sebaot,  
-"Sillä sinun päiväsi on tullut, aika, jolloin minä rankaisen sinua.
+Kun he ovat kuumissaan, minä valmistan heille pidot  
+ja juotan heidät humalaan, niin että he riehuvat;  
+sitten he nukahtavat ikuiseen uneen eivätkä enää herää, sanoo Herra.
 
 ## Jeremia 51:40
 
-Ylimielinen kompastuu ja kaatuu  
-Eikä kukaan nosta häntä ylös,  
-Ja minä sytytän tulen hänen kaupunkeihinsa,  
-Ja ne palavat.
+Minä vien heidät alas kuin karitsat teuraaksi,  
+kuin oinaat ja pukit.
 
 ## Jeremia 51:41
 
-"'Minä tuon koston;  
-En osoita armoa;  
-Ja heidän omat silmänsä ovat saatanallisen katseen alla teloituksessa.'"
+Kuinka Sesak onkaan valloitettu!  
+Koko maan ylpeys on otettu saaliiksi.  
+Millainen kauhistus Babylonista onkaan tullut kansojen keskuudessa!
 
 ## Jeremia 51:42
 
-"'Asettukaa Babylonin ympärille joka puolelta,  
-Kaikki, jotka jännittävät jousen, ampukaa häntä;  
-Älkää säästelkö nuolianne!  
-Sillä hän on tehnyt syntiä Herraa vastaan.
+Meri on noussut Babylonin ylle;  
+sen kuohuvat aallot peittävät sen.
 
 ## Jeremia 51:43
 
-"'Katso, Herra tuo hänen päälleen ne, jotka nousevat pohjoistuulen tavoin;  
-Ja he ajavat hänet pois kuin myrsky.
+Sen kaupungit ovat tulleet autioiksi, kuivaksi ja karuksi maaksi, maaksi, jossa ei asu kukaan  
+ja jonka kautta ei kulje yksikään ihminen.
 
 ## Jeremia 51:44
 
-Korkeat portit ja pronssiset salvat murskataan!  
-Kuningas ja ruhtinaat istuvat siellä häpeässä;  
-He sulkeutuvat sisään ja kiipeävät muureille,  
-Mutta minä sytytän tulen heidän leukoihinsa,  
-Ja se kuluttaa heidät."
+Minä rankaisen Beliä Babylonissa.  
+Minä pakotan hänet oksentamaan sen, minkä hän on niellyt.  
+Kansat eivät enää virtaa hänen luokseen;  
+Babylonin muurikin kaatuu.
 
 ## Jeremia 51:45
 
-"'Lähtekää hänen keskeltään, minun kansani!  
-Antakaa jokaisen pelastaa elämänsä Herran kiivaalta vihalta.
+Lähtekää sen keskeltä, minun kansani!  
+Pelastakoon kukin teistä henkensä Herran kiivaalta vihalta.
 
 ## Jeremia 51:46
 
-"'Kallistakaa korvanne ja tulkaa minun luokseni;  
-Kuunnelkaa, ja elämänne säilyy.
+Älkää lannistuko älkääkä pelätkö, kun maassa kuuluu huhu;  
+sillä yhtenä vuonna tulee huhu ja seuraavana vuonna toinen, huhu väkivallasta maassa ja hallitsijasta hallitsijaa vastaan.
 
 ## Jeremia 51:47
 
-Katso, minä aion nostaa ja tuoda Babylonia vastaan  
-Suuren kansojen kokouksen pohjoisesta—
+Sen tähden, katso, päivät tulevat, jolloin minä rankaisen Babylonin epäjumalia.  
+Koko sen maa joutuu häpeään, ja kaikki sen surmatut makaavat kaatuneina sen keskellä.
 
 ## Jeremia 51:48
 
-He asettavat leirinsä häntä vastaan;  
-Heillä on muuri ja vallitus, ja ampuvat häntä nuolilla maasta.
+Silloin taivas ja maa ja kaikki, mitä niissä on, riemuitsevat Babylonin tähden, sillä tuhoajat tulevat pohjoisesta sitä vastaan,"  
+sanoo Herra.
 
 ## Jeremia 51:49
 
-He nostavat piiritysvallin,  
-He rakentavat muurin,  
-He menevät hänen porttiensa läpi,  
-Kuin miehet, jotka murtautuvat kaupunkiin.
+"Babylonin täytyy kaatua Israelin surmattujen tähden,  
+niin kuin koko maan surmatut ovat kaatuneet Babylonin tähden.
 
 ## Jeremia 51:50
 
-Mutta heidät vangitaan, heidän nuolensa eivät käänny takaisin,  
-Ja jousen jänne katkeaa,  
-Sillä Herra on koston Jumala;  
-Hän maksaa täysimääräisesti.
+Te, jotka olette päässeet pakoon miekkaa, lähtekää älkääkä viivytelkö!  
+Muistakaa Herraa kaukaisessa maassa  
+ja pitäkää Jerusalem mielessänne."
 
 ## Jeremia 51:51
 
-"'Katso, minä nostan heitä vastaan  
-Meedialaiset, jotka eivät välitä hopeasta;  
-Kultaan he eivät iloitse.
+"Me olemme häpeissämme, sillä olemme kuulleet herjausta;  
+häpeä on peittänyt kasvomme,  
+sillä muukalaiset ovat tulleet Herran huoneen pyhiin paikkoihin."
 
 ## Jeremia 51:52
 
-Heidän jousensa teurastavat nuorukaiset;  
-He eivät sääli kohdun hedelmää;  
-Heidän silmänsä eivät sääli lapsia.
+"Sen tähden, katso, päivät tulevat,"  
+sanoo Herra, "jolloin minä rankaisen sen epäjumalia,  
+ja koko sen maassa haavoittuneet voihkivat.
 
 ## Jeremia 51:53
 
-"'Ja Babylonista tulee rauniokasa autiomaassa,  
-Kuiva maa ja erämaa,  
-Maa, jossa ei asu ihminen eikä kulje läpi.
+Vaikka Babylon nousisi taivaisiin ja linnoittaisi korkean varustuksensa,  
+lähettämäni tuhoajat tulevat sitä vastaan,"  
+sanoo Herra.
 
 ## Jeremia 51:54
 
-"'Minä maksan Babylonille ja kaikille Kaldean asukkaille  
-Kaikesta pahasta, mitä he ovat tehneet Siionissa teidän nähtenne,'  
-Julistaa Herra.
+"Huudon ääni kuuluu Babylonista,  
+suuren tuhon jyrinä kaldealaisten maasta!
 
 ## Jeremia 51:55
 
-Te, jotka olette paenneet kaldealaisten miekkaa,  
-Lähtekää purjehtimaan asuttaaksenne heitä,  
-Ja haudatkaa maahan vaatteenne,  
-Piilottakaa se sortajan kasvoilta.
+Sillä Herra hävittää Babylonin;  
+hän vaientaa sen mahtavan äänen.  
+Aallot pauhaavat kuin suuret vedet;  
+niiden äänten kumu kaikuu.
 
 ## Jeremia 51:56
 
-Sillä Herra on määrännyt päivän  
-Kostolle—Hän on vihastunut Babylonia vastaan;  
-Ja hänen kaatuneidensa voima kaatuu hänen keskellään.
+Sillä tuhoaja tulee sitä vastaan, Babylonia vastaan.  
+Sen soturit otetaan vangiksi, ja heidän jousensa murretaan,  
+sillä Herra on kostava Jumala; hän maksaa täysimääräisesti.
 
 ## Jeremia 51:57
 
-Ja koko maa järisee hänen kaatumisensa äänestä,  
-Huudon äänestä, karjunnan äänestä;  
-"Sillä hänen äänensä on kuulunut kuin meri;  
-Sillä hän on puhunut kuin lohikäärme,  
-Huutaen Siionia vastaan,  
-Heittäen uhkauksia, kiivaasti korottaen ääntään.
+Minä juotan humalaan sen ruhtinaat ja viisaat,  
+sen käskynhaltijat, virkamiehet  
+ja soturit.  
+Sitten he nukahtavat ikuiseen uneen eivätkä enää herää,"  
+sanoo Kuningas,  
+jonka nimi on Herra Sebaot.
 
 ## Jeremia 51:58
 
-Siksi Herran kaatuneet kaatuvat sinä päivänä  
-Maan yhdestä päästä toiseen;  
-Heitä ei valiteta,  
-Eikä kerätä, Eikä haudata;  
-He ovat lantaa maassa.
+Näin sanoo Herra Sebaot: "Babylonin paksut muurit tasoitetaan maan tasalle,  
+ja sen korkeat portit palavat tulessa.  
+Niin kansojen vaiva menee hukkaan;  
+kansat uuvuttavat itsensä vain ruokkiakseen liekkejä."
 
 ## Jeremia 51:59
 
-"Lisäksi sana, jonka profeetta Jeremia käski Serajaa, Neriahin poikaa, Mahseian poikaa, kun hän meni Sidkian, Juudan kuninkaan, kanssa Babyloniin hänen hallituskautensa neljäntenä vuonna, oli:
+Tämä on sana, jonka profeetta Jeremia antoi majoituspäällikkö Serajalle, Nerian pojalle, Mahseian pojalle, kun tämä lähti Babyloniin Juudan kuninkaan Sidkian kanssa Sidkian hallituksen neljäntenä vuotena.
 
 ## Jeremia 51:60
 
-Sillä näin sanoi Herra Jeremialle: 'Ota suuri kirjakäärö ja kirjoita siihen kaikki sanat, jotka olen puhunut Babylonia vastaan ja kaikkia kansoja vastaan, siitä päivästä lähtien, kun ensimmäisen kerran puhuin heistä, aina tähän päivään saakka.'
+Jeremia oli kirjoittanut yhteen kirjakääröön kaikesta onnettomuudesta, joka oli tuleva Babylonin päälle, kaikki nämä sanat, jotka oli kirjoitettu Babylonista.
 
 ## Jeremia 51:61
 
-Lisäksi, sido kivi siihen ja heitä se Eufrat-jokeen,
+Ja Jeremia sanoi Serajalle: "Kun tulet Babyloniin, katso, että luet kaikki nämä sanat ääneen
 
 ## Jeremia 51:62
 
-ja sano, "Näin Babylon vajoaa eikä nouse enää, sen tuhon vuoksi, jonka minä tuon hänen päälleen.  
-Ja jos he kysyvät sinulta, 'Miksi olet tehnyt niin?' niin sinun tulee sanoa heille, 'Koska Herra on puhunut ja luvannut tehdä nämä asiat.'
+ja sanot: 'Herra, sinä olet luvannut hävittää tämän paikan, niin ettei siihen jää ketään, ei ihmistä eikä eläintä.  
+Totisesti, se on oleva autio ikuisesti.'
 
 ## Jeremia 51:63
 
-"Ja kun olet lukenut tämän kirjakäärön loppuun, sido kivi siihen ja heitä se Eufrat-jokeen,
+Kun olet lukenut tämän kirjakäärön loppuun, sido siihen kivi ja heitä se Eufrat-jokeen
 
 ## Jeremia 51:64
 
-ja sano, 'Näin Babylon vajoaa eikä nouse enää  
-Sen tuhon vuoksi, jonka minä tuon hänen päälleen,'"
-
-Julistaa Herra.
+ja sano: 'Näin Babylon vajoaa eikä enää nouse sen onnettomuuden tähden, jonka minä tuon sen päälle.  
+Ja sen kansa nääntyy.'"  
+Tähän päättyvät Jeremian sanat.

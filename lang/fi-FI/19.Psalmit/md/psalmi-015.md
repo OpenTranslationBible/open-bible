@@ -29,8 +29,5 @@
 ## Psalmi 15:5
 
 > Hän ei lainaa rahaansa epäoikeudenmukaisesti,  
-> Eikä ota lahjusta viatonta vastaan.
-
----
-
+> Eikä ota lahjusta viatonta vastaan.  
 > Joka elää näin, pysyy lujana.

@@ -56,7 +56,7 @@ Sillä joka itsensä korottaa, se alennetaan, ja joka itsensä alentaa, se korot
 
 ## Matteus 23:14
 
-[14]
+["Voi teitä, kirjanoppineet ja fariseukset, te ulkokullatut! Te nielette leskien talot ja pitkitätte näön vuoksi rukouksianne. Siksi teitä tuomitaan paljon ankarammin."]
 
 ## Matteus 23:15
 

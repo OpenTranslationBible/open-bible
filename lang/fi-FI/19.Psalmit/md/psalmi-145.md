@@ -71,12 +71,9 @@
 ## Psalmi 145:13
 
 > Sinun valtakuntasi on ikuinen valtakunta,  
-> ja sinun herruutesi pysyy läpi kaikkien sukupolvien.
-
----
-
+> ja sinun herruutesi pysyy läpi kaikkien sukupolvien.  
 > Herra on luotettava kaikissa lupauksissaan  
-> ja uskollinen kaikissa teoissaan
+> ja uskollinen kaikissa teoissaan.
 
 ## Psalmi 145:14
 

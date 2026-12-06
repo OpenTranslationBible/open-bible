@@ -138,7 +138,7 @@ Israelin kansa leiriytyi heidän eteensä kuin kaksi pientä vuohilaumaa, kun ta
 
 Sitten Jumalan mies tuli ja sanoi Israelin kuninkaalle:  
 "Tämä on Herran sana: Koska aramilaiset ovat sanoneet,  
-'Herran on vuorten jumala mutta ei laaksojen jumala,'  
+'Herra on vuorten jumala mutta ei laaksojen jumala,'  
 minä annan tämän valtavan armeijan sinun käsiisi, ja sinä tulet tietämään, että minä olen Herra."
 
 ---

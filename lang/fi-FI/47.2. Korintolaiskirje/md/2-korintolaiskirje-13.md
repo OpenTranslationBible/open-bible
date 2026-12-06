@@ -46,12 +46,8 @@ Lopuksi, veljet ja sisaret, iloitkaa, pyrkikää eheyteen, olkaa rohkaistuja, ol
 
 ## 2. Korinttilaiskirje 13:12
 
-Tervehtikää toisianne lämpimästi pyhällä suudelmalla.
+Tervehtikää toisianne lämpimästi pyhällä suudelmalla. Kaikki uskovat lähettävät teille tervehdyksensä.
 
 ## 2. Korinttilaiskirje 13:13
-
-Kaikki uskovat lähettävät teille tervehdyksensä.
-
-## 2. Korinttilaiskirje 13:14
 
 Olkoon Herramme Jeesuksen Kristuksen armo, Jumalan rakkaus ja Pyhän Hengen yhteys teidän kaikkien kanssa, aina ja ikuisesti.

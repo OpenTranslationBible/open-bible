@@ -4,7 +4,7 @@
 Herran sana tuli minulle ja sanoi:
 
 ## Hesekiel 38:2
-"Ihmislapsi, käännä kasvosi kohti Gogia, Maagogin maata, Mesekin ja Tubalin pääruhtinasta, ja ennusta häntä vastaan,
+"Ihmislapsi, käännä kasvosi Maagogin maan Gogia vastaan, joka on Mesekin ja Tubalin pääruhtinas, ja ennusta häntä vastaan,
 
 ## Hesekiel 38:3
 ja sano: 'Näin sanoo Herra, Herra: Katso, minä olen sinua vastaan, Gog, Mesekin ja Tubalin pääruhtinas.

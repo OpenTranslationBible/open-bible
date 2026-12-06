@@ -10,18 +10,12 @@
 ## Psalmi 101:2
 
 > Pyrin kulkemaan nuhteettomuuden tietä.  
-> Milloin tulet luokseni?
-
----
-
+> Milloin tulet luokseni?  
 > Kuljen taloni saleissa vilpittömin sydämin.
 
 ## Psalmi 101:3
 
-> En aseta mitään arvotonta silmieni eteen;
-
----
-
+> En aseta mitään arvotonta silmieni eteen;  
 > Vihaan niiden tekoja, jotka eksyvät;  
 > Ne eivät saa minua valtaansa.
 

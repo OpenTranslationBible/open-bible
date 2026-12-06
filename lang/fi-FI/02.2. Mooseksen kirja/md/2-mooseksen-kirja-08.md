@@ -55,7 +55,7 @@ He tekivät näin, ja kun Aaron ojensi kätensä sauvan kanssa ja löi maan tomu
 Noidat yrittivät tuottaa sääskiä salaisilla taidoillaan, mutta eivät voineet. Sääskiä oli kaikkialla ihmisissä ja eläimissä.
 
 ## 2. Mooseksen kirja 8:19
-Noidat sanoivat faraolle: "Tämä on Jumalan työtä." Mutta faraon sydän oli itsepäinen, eikä hän kuunnellut, aivan kuten Herra oli sanonut.
+Noidat sanoivat faraolle: "Tämä on Jumalan sormi." Mutta faraon sydän oli itsepäinen, eikä hän kuunnellut, aivan kuten Herra oli sanonut.
 
 ## 2. Mooseksen kirja 8:20
 Sitten Herra sanoi Moosekselle: "Nouse varhain aamulla ja kohtaa farao, kun hän menee joelle, ja sano hänelle: 'Näin sanoo Herra: Päästä minun kansani, jotta he voivat palvella minua.

@@ -8,8 +8,5 @@
 ## Psalmi 117:2
 
 > Sillä Hänen laupeutensa meitä kohtaan on valtava,  
-> Ja Herran uskollisuus kestää ikuisesti.
-
----
-
+> Ja Herran uskollisuus kestää ikuisesti.  
 > Kunnioittakaa Herraa!

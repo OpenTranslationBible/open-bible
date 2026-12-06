@@ -6,11 +6,9 @@ Nämä olivat Israelin pojat:
 
 > Ruuben, Simeon, Leevi, Juuda, Isaskar, Sebulon,
 
-> Dan, Joosef, Benjamin, Naftali, Gad ja Asser
-
 ## 1. Aikakirja 2:2
 
-.
+Dan, Joosef, Benjamin, Naftali, Gad ja Asser.
 
 ## 1. Aikakirja 2:3
 

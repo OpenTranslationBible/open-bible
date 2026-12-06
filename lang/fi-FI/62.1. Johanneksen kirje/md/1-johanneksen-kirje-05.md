@@ -26,11 +26,11 @@ Tämä on Hän, joka tuli veden ja veren kautta, Jeesus Kristus; ei ainoastaan v
 
 ## 1. Johanneksen kirje 5:7
 
-Sillä on kolme, jotka todistavat:
+Sillä on kolme, jotka todistavat [taivaassa: Isä, Sana ja Pyhä Henki; ja nämä kolme ovat yksi.
 
 ## 1. Johanneksen kirje 5:8
 
-Henki, vesi ja veri; ja nämä kolme ovat yhtä.
+Ja kolme todistaa maan päällä]: Henki, vesi ja veri; ja nämä kolme ovat yhtä.
 
 ## 1. Johanneksen kirje 5:9
 

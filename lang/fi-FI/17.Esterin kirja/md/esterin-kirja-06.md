@@ -25,9 +25,6 @@ Kuningas palvelijat vastasivat: "Haman seisoo pihalla." Kuningas sanoi: "Tuokaa 
 ## Ester 6:6
 
 Kun Haman tuli sisään, kuningas kysyi häneltä: "Mitä pitäisi tehdä miehelle, jota kuningas haluaa kunnioittaa?"
-
----
-
 Haman ajatteli itsekseen: "Ketä kuningas haluaisi kunnioittaa enemmän kuin minua?"
 
 ## Ester 6:7
@@ -59,9 +56,6 @@ Sen jälkeen Mordokai palasi kuninkaan portille, mutta Haman kiirehti kotiin, mu
 ## Ester 6:13
 
 Haman kertoi vaimolleen Seresille ja kaikille ystävilleen kaiken, mitä hänelle oli tapahtunut.
-
----
-
 Hänen viisaat miehensä ja hänen vaimonsa Seres sanoivat hänelle: "Jos Mordokai, jonka edessä olet alkanut kaatua, on juutalaista syntyperää, et voi voittaa häntä vastaan, vaan tulet varmasti tuhoutumaan."
 
 ## Ester 6:14

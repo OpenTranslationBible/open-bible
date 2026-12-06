@@ -66,8 +66,8 @@ Mutta hengellinen ihminen arvioi kaiken, mutta häntä itseään ei arvioi kukaa
 
 ## 1. Korinttilaiskirje 2:16
 
-Sillä
+Sillä kuka voi tuntea Herran mielen,
 
-> kuka voi tuntea Herran mielen, niin että voisi häntä neuvoa?
+> niin että voisi häntä neuvoa?
 
 Kuitenkin meillä on Kristuksen mieli.

@@ -14,7 +14,7 @@ Näissä pylväskäytävissä makasi suuri joukko sairaita, sokeita, rampoja tai
 
 ## Johanneksen 5:4
 
-[4]
+[Aika ajoin enkeli laskeutui altaaseen ja liikutti vettä, ja se, joka ensimmäisenä astui veteen sen liikuttua, parani, mikä sairaus hänellä sitten olikin.]
 
 ## Johanneksen 5:5
 

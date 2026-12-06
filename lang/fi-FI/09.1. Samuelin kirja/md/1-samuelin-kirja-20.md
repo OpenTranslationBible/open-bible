@@ -78,7 +78,7 @@ ei edes silloin, kun Herra hävittää jokaisen Daavidin vihollisen maan päält
 
 ## 1. Samuel 20:16
 
-Niin Jonatan teki liiton Daavidin suvun kanssa sanoen: "Herra vaatikaa Daavidin viholliset tilille."
+Niin Jonatan teki liiton Daavidin suvun kanssa sanoen: "Herra vaatikoon Daavidin viholliset tilille."
 
 ## 1. Samuel 20:17
 
@@ -108,7 +108,7 @@ tule esiin, sillä sinulle on turva eikä vaaraa, niin totta kuin Herra elää.
 
 ## 1. Samuel 20:22
 
-Mutta jos sanon nuorukaiselle: 'Katso, nuolet ovat sinun takanasi,' mene, sillä Herra on lähettänyt sinut pois.
+Mutta jos sanon nuorukaiselle: 'Katso, nuolet ovat kauempana sinusta,' mene, sillä Herra on lähettänyt sinut pois.
 
 ## 1. Samuel 20:23
 
@@ -186,7 +186,7 @@ Kun poika juoksi, hän ampui nuolen hänen ohitseen.
 ## 1. Samuel 20:37
 
 Kun poika saapui paikkaan, johon Jonatan oli ampunut nuolen,  
-Jonatan huusi pojalle ja sanoi: "Eikö nuoli ole sinun takanasi?"
+Jonatan huusi pojalle ja sanoi: "Eikö nuoli ole kauempana sinusta?"
 
 ## 1. Samuel 20:38
 
@@ -209,5 +209,8 @@ ja kumarsi kolme kertaa. Ja he suutelivat toisiaan ja itkivät yhdessä, mutta D
 ## 1. Samuel 20:42
 
 Jonatan sanoi Daavidille: "Mene turvassa, sillä olemme vannoneet Herran nimeen, sanoen:  
-'Herra on minun ja sinun välillä, ja minun jälkeläisteni ja sinun jälkeläistesi välillä ikuisesti.'"  
+'Herra on minun ja sinun välillä, ja minun jälkeläisteni ja sinun jälkeläistesi välillä ikuisesti.'"
+
+## 1. Samuel 20:43
+
 Niin Daavid lähti, ja Jonatan meni kaupunkiin.

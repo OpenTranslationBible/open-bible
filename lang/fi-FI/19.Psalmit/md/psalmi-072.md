@@ -96,10 +96,7 @@
 ## Psalmi 72:17
 
 > Hänen nimensä säilyköön ikuisesti;  
-> hänen nimensä jatkukoon niin kauan kuin aurinko paistaa;
-
----
-
+> hänen nimensä jatkukoon niin kauan kuin aurinko paistaa;  
 > ja ihmiset siunatkoot itseään hänen kauttaan;  
 > kaikki kansat kutsukoot häntä siunatuksi.
 

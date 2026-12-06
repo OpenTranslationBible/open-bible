@@ -37,10 +37,7 @@
 ## Psalmi 95:7
 
 > Sillä Hän on meidän Jumalamme,  
-> Ja me olemme Hänen kansansa, lauma jota Hän kaitsee.
-
----
-
+> Ja me olemme Hänen kansansa, lauma jota Hän kaitsee.  
 > Tänään, jos kuulette Hänen äänensä,
 
 ## Psalmi 95:8

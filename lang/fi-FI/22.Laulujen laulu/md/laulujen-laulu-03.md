@@ -10,7 +10,7 @@ Etsin häntä, mutta en löytänyt.
 
 Minun täytyy nyt nousta ja kulkea kaupungilla;  
 Kaduilla ja toreilla.  
-Minun täytyy etsiä häntä, jota sieluni rakastaa.”  
+Minun täytyy etsiä häntä, jota sieluni rakastaa.  
 Etsin häntä, mutta en löytänyt.
 
 ## Laulujen laulu 3:3

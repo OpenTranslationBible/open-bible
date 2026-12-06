@@ -2,10 +2,10 @@
 
 ## Sakarja 9:1
 
-Viesti
+Herran sanan julistus kohdistuu Hadrahin maahan,
 
-> Herran sana on suunnattu Hadrahin maalle, ja Damaskos on sen lepopaikka—  
-> Sillä ihmiskunnan silmät, erityisesti kaikki Israelin heimot, ovat Herran puolella—
+> ja Damaskos on sen lepopaikka—sillä ihmiskunnan silmät,  
+> erityisesti kaikkien Israelin heimojen, ovat Herrassa—
 
 ## Sakarja 9:2
 
