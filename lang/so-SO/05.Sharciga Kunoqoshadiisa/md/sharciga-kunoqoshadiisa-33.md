@@ -16,7 +16,7 @@ Muuse wuxuu na siiyey sharciga, oo waa hanti u ah ururka Yacquub.
 Wuxuu boqor ka ahaa Yashuurun markii hoggaamiyeyaasha dadka ay isugu yimaadeen, qabiilooyinka Israa'iil oo wada jira.
 
 ## Sharciga Kunoqoshadiisa 33:6
-“Re'uuben ha noolaado oo yuusan dhiman, dadkiisuna ha yaraadaan.”
+“Ruubeen ha noolaado oo yuusan dhiman, dadkiisuna ha yaraadaan.”
 
 ## Sharciga Kunoqoshadiisa 33:7
 Kanu waa wixii uu ka yidhi Yahuudah: “Maqal, Rabbiyow, codka Yahuudah, oo u keen dadkiisa. Gacmihiisa ayuu ugu dagaallamaa iyaga, adna waxaad u noqotaa caawimaad ka geysta cadowgiisa.”

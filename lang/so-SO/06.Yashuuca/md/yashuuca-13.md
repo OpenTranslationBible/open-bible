@@ -10,11 +10,11 @@ Kanu waa dhulka weli hadhay: dhammaan gobollada Filistiiniyiinta iyo Geshuriyaan
 
 ## Yashuuca 13:3
 
-laga bilaabo Shihor, oo ku yaal bariga Masar, ilaa xuduudda Ekrongalbeed, oo loo tixgeliyo Kan'aan; shanta amiir ee Filistiiniyiinta: Gazite, Ashdodite, Ashkelonite, Gittite, Ekronite; iyo Avvite
+laga bilaabo Shihor, oo ku yaal bariga Masar, ilaa xuduudda Ekrongalbeed, oo loo tixgeliyo Kancaan; shanta amiir ee Filistiiniyiinta: Gazite, Ashdodite, Ashkelonite, Gittite, Ekronite; iyo Avvite
 
 ## Yashuuca 13:4
 
-koofurta; dhammaan dhulka Kan'aaniyiinta, iyo Mearah oo ay leedahay reer Sidon, ilaa Afek, ilaa xuduudda reer Amor;
+koofurta; dhammaan dhulka Kancaaniyiinta, iyo Mearah oo ay leedahay reer Sidon, ilaa Afek, ilaa xuduudda reer Amor;
 
 ## Yashuuca 13:5
 
@@ -30,7 +30,7 @@ Haddaba, qaybso dhulkan sida dhaxal ahaan sagaalka qabiil iyo badhka qabiilka Ma
 
 ## Yashuuca 13:8
 
-Badhka kale ee qabiilka, Reubeniyiin iyo Gaadiyiin waxay heleen dhaxalkooda oo Muuse siiyay iyaga bari ee Urdun, sida Muuse, addoonkii Rabbiga, u siiyay iyaga;
+Badhka kale ee qabiilka, Ruubeeniyiin iyo Gaadiyiin waxay heleen dhaxalkooda oo Muuse siiyay iyaga bari ee Urdun, sida Muuse, addoonkii Rabbiga, u siiyay iyaga;
 
 ## Yashuuca 13:9
 
@@ -58,7 +58,7 @@ Kaliya qabiilka Laawi uma uusan siin dhaxal; allabariga dabka loogu talagalay Ra
 
 ## Yashuuca 13:15
 
-Sidaas darteed, Muuse wuxuu dhaxal siiyay qabiilka reer Reuben sida qoysaskooda:
+Sidaas darteed, Muuse wuxuu dhaxal siiyay qabiilka reer Ruubeen sida qoysaskooda:
 
 ## Yashuuca 13:16
 
@@ -90,7 +90,7 @@ Reer binu Israa'iil waxay sidoo kale seef ku dileen Balaam ina Beor, oo ku shaqa
 
 ## Yashuuca 13:23
 
-Xuduudda reer Reuben waxay ahayd Urdun. Kanu waa dhaxalka reer Reuben sida qoysaskooda, magaalooyinka iyo tuulooyinkooda.
+Xuduudda reer Ruubeen waxay ahayd Urdun. Kanu waa dhaxalka reer Ruubeen sida qoysaskooda, magaalooyinka iyo tuulooyinkooda.
 
 ## Yashuuca 13:24
 

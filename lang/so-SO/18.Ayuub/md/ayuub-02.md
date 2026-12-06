@@ -7,9 +7,6 @@ Maalin kale, wiilashii Eebbe waxay yimaadeen inay is-horjoogsadaan Rabbiga, Shay
 ## Ayuub 2:2
 
 Markaasaa Rabbigu wuxuu ku yidhi Shayddaanka, “Xaggee baad ka timid?”
-
----
-
 Shayddaankii wuxuu Rabbiga ugu jawaabay, “Dhulka oo dhan baan dhex mushaaxayay oo ku dhex socday.”
 
 ---

@@ -71,12 +71,9 @@
 ## Sabuurka 145:13
 
 > Boqortooyadaadu waa boqortooyo weligeed ah,  
-> Oo xukunkaaguna wuxuu sii soconayaa jiilalka oo dhan.
-
----
-
+> Oo xukunkaaguna wuxuu sii soconayaa jiilalka oo dhan.  
 > Rabbigu waa aamin dhammaan ballamadiisa  
-> oo aamin buu ku yahay dhammaan waxa uu sameeyo
+> oo aamin buu ku yahay dhammaan waxa uu sameeyo.
 
 ## Sabuurka 145:14
 

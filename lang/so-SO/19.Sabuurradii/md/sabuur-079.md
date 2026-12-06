@@ -55,10 +55,7 @@
 
 ## Sabuurka 79:10
 
-> Maxay quruumuhu u odhan, “Aaway Ilaahood?”
-
----
-
+> Maxay quruumuhu u odhan, “Aaway Ilaahood?”  
 > Ha la ogaado aargoosiga dhiiggii addoommadaada ee la daadiyey  
 > Quruumaha dhexdooda hortayada.
 

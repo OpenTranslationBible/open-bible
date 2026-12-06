@@ -208,7 +208,7 @@ Markaasay boqorkii hortiisa yimaadeen.
 
 Oo boqorkii wuxuu iyaga amray,  
 “Addoommada sayidkiinna la qaata,  
-oo wiilkayga Sulaymaan fuulsha dameerka aan leeyahay,  
+oo wiilkayga Sulaymaan fuulsha baqashayda,  
 oo u geeya Giixon.
 
 ## 1 Boqorradii 1:34
@@ -239,7 +239,7 @@ oo carshigiisa ha ka sarraysiiyo kan sayidkayga Boqor Daa'uud.”
 
 Markaasaa Saadooq oo ah wadaadka, Naatan oo ah nebi, Benayaah ina Yehoyadaah,  
 iyo reer Keret iyo reer Felet hoos u degeen  
-oo Sulaymaan fuulshiyeen dameerkii Boqor Daa'uud,  
+oo Sulaymaan fuulshiyeen baqashii Boqor Daa'uud,  
 oo u geeyeen Giixon.
 
 ## 1 Boqorradii 1:39
@@ -277,7 +277,7 @@ Laakiin Yoonaataan wuxuu Adoniyaah ugu jawaabay oo yidhi,
 
 Oo boqorkii wuxuu la diray isaga Saadooq oo ah wadaadka, Naatan oo ah nebi,  
 Benayaah ina Yehoyadaah, reer Keret iyo reer Felet,  
-oo waxay isaga fuulshiyeen dameerkii boqorka.
+oo waxay isaga fuulshiyeen baqashii boqorka.
 
 ## 1 Boqorradii 1:45
 

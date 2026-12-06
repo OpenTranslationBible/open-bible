@@ -54,7 +54,7 @@ Muuse wuxuu amray reer binu Israa'iil, isagoo leh, “Dalkan qaybiya oo dhaxal a
 
 ## Tirintii 34:14
 
-Waayo, qabiilka Reuben, qabiilka Gaad, iyo badhka qabiilka Manaseh waxay heleen dhaxalkooda sida qoysaskooda.
+Waayo, qabiilka Ruubeen, qabiilka Gaad, iyo badhka qabiilka Manaseh waxay heleen dhaxalkooda sida qoysaskooda.
 
 ## Tirintii 34:15
 

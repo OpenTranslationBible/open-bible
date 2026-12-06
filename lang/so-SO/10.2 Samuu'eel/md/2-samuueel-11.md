@@ -115,7 +115,7 @@ Miyaadan ogayn inay ka toogan doonaan derbiga?
 ## 2 Samuu'eel 11:21
 
 Yaa dilay Abimeleg ina Yerubbesheth?  
-Miyaanay naag dhagax cirif sare ah ka tuurin derbiga si uu ugu dhinto Thebes?  
+Miyaanay naag dhagaxa sare ee shiidka ka soo tuurin derbiga si uu ugu dhinto Thebez?  
 Maxaad ugu dhowaateen derbiga?’  
 —markaas waxaad odhan doontaa,  
 ‘Addoonkaaga Uriaah reer Xitiyahna wuu dhintay.’”

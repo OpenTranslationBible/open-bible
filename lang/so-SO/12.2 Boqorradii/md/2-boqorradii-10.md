@@ -205,7 +205,7 @@ oo Xasaeel wuxuu ku dhuftay dhulka oo dhan ee Israa'iil:
 ## 2 Boqorradii 10:33
 
 laga bilaabo Urdun bari, dhulka oo dhan ee Gilecaad—  
-Reer Gaad, reer Re'uubeen, iyo reer Manaseh—  
+Reer Gaad, reer Ruubeen, iyo reer Manaseh—  
 laga bilaabo Aroceer, oo ku yaal dooxada Arnoon, ilaa Gilecaad iyo Baashaan.
 
 ## 2 Boqorradii 10:34

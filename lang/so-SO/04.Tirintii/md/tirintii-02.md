@@ -38,7 +38,7 @@ Dhammaan ragga loo qoondeeyey xerada Yahuudah, sida qaybaha ay u kala baxaan, wa
 
 ## Tirintii 2:10
 
-Dhinaca koonfureed waxaa noqon doona qaybaha xerada Re'uuben, calankooda hoostiisa. Hoggaamiyaha dadka Re'uuben waa Eliisuur ina Sheede'uur.
+Dhinaca koonfureed waxaa noqon doona qaybaha xerada Ruubeen, calankooda hoostiisa. Hoggaamiyaha dadka Ruubeen waa Eliisuur ina Sheede'uur.
 
 ## Tirintii 2:11
 
@@ -62,7 +62,7 @@ Raggii kooxdiisa ahaa waxay ahaayeen 45,650.
 
 ## Tirintii 2:16
 
-Dhammaan ragga loo qoondeeyey xerada Re'uuben, sida qaybaha ay u kala baxaan, waxay ahaayeen 151,450. Waxay u bixi doonaan labaad.
+Dhammaan ragga loo qoondeeyey xerada Ruubeen, sida qaybaha ay u kala baxaan, waxay ahaayeen 151,450. Waxay u bixi doonaan labaad.
 
 ## Tirintii 2:17
 

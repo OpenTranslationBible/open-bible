@@ -53,10 +53,7 @@
 
 ## Sabuurka 88:9
 
-> Indhahaygu waxay ku baaba'een sababta dhibka;
-
----
-
+> Indhahaygu waxay ku baaba'een sababta dhibka;  
 > Maalin kasta waxaan ku baryay, Sayidow;  
 > Waxaan kuu fidiyay gacmahayga.
 

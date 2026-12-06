@@ -151,7 +151,7 @@ Carruurtii Elqaanaah waxay ahaayeen:
 
 Elqaanaah:
 
-> Elqaanaah oo dhalay, Soofay oo dhalay, Naaxad,
+> Elqaanaah oo dhalay, Soofay oo dhalay, Naaxad oo dhalay,
 
 ## 1 Taariikhdii 6:27
 
@@ -171,7 +171,7 @@ Carruurtii Samuu'eel waxay ahaayeen:
 
 Wiilashii Merari waxay ahaayeen:
 
-> Maxlii, Libni oo dhalay, Shimeeci oo dhalay, Cusaa,
+> Maxlii, Libni oo dhalay, Shimeeci oo dhalay, Cusaa oo dhalay,
 
 ## 1 Taariikhdii 6:30
 
@@ -364,7 +364,7 @@ iyo Manaseh ee Baashaan.
 ## 1 Taariikhdii 6:63
 
 Wiilashii Merari, sida qoysaskoodii,  
-waxay ka heleen laba iyo toban magaalo qabiillada Reuben, Gaad, iyo Sebulun.
+waxay ka heleen laba iyo toban magaalo qabiillada Ruubeen, Gaad, iyo Sebulun.
 
 ---
 
@@ -468,7 +468,7 @@ Intii kale oo reer Laawi, wiilashii Merari:
 
 Iyo dhinaca kale ee webiga Urdun ee Yerixoo, dhinaca bari ee Urdun:
 
-> Qabiilka Reuben: Beeser oo ku taal cidlada oo leh daaqsimaheeda, Yaaxas oo leh daaqsimaheeda,
+> Qabiilka Ruubeen: Beeser oo ku taal cidlada oo leh daaqsimaheeda, Yaaxas oo leh daaqsimaheeda,
 
 ## 1 Taariikhdii 6:79
 

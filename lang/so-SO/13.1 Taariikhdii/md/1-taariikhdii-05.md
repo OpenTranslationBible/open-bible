@@ -2,7 +2,7 @@
 
 ## 1 Taariikhdii 5:1
 
-Dadka ka soo farcamay Re'uuben oo ahaa curadkii Israa'iil,  
+Dadka ka soo farcamay Ruubeen oo ahaa curadkii Israa'iil,  
 (waayo, isagu wuxuu ahaa curadkii, laakiin maxaa yeelay, wuxuu nijaaseeyey sariirtii aabbihiis,
 
 > curadnimadiisii waxaa la siiyey wiilashii Yuusuf, oo ahaa wiilkii Israa'iil;  
@@ -21,7 +21,7 @@ In kastoo Yahuudah walaalihiis ka dhex muuqday,
 
 ## 1 Taariikhdii 5:3
 
-Carruurtii Re'uuben oo ahaa curadkii Israa'iil, waxaa ka mid ahaa:
+Carruurtii Ruubeen oo ahaa curadkii Israa'iil, waxaa ka mid ahaa:
 
 > Xanookh, Faluu, Xesroon, iyo Karmi.
 
@@ -41,7 +41,7 @@ Dadka ka soo farcamay Yo'eel waxaa ka mid ahaa:
 
 > iyo Beerac wiilkiisii,  
 > kaasoo Tilgaad-pilneser oo ahaa boqorkii Ashuur uu qafaashay oo uu kaxaystay.  
-> Isagu wuxuu ahaa hoggaamiyihii reer Re'uuben.
+> Isagu wuxuu ahaa hoggaamiyihii reer Ruubeen.
 
 ---
 
@@ -137,7 +137,7 @@ Kuwani oo dhan waxaa lagu qoray abtirsiintooda maalmihii Yootam oo ahaa boqorkii
 
 ## 1 Taariikhdii 5:18
 
-Dadka ka soo farcamay Re'uuben, reer Gaad, iyo badhkii qabiilka Manaseh—
+Dadka ka soo farcamay Ruubeen, reer Gaad, iyo badhkii qabiilka Manaseh—
 
 > oo ka koobnaa rag geesiyaal ah, raggaasoo sita gaashaanka iyo seefta,  
 > oo qaata qaanso, oo dagaalka u tababaran—  
@@ -213,6 +213,6 @@ Markaas Eebbe oo ahaa Ilaaha Israa'iil wuxuu kiciyey ruuxii Pul oo ahaa boqorkii
 taasoo ah, ruuxii Tilgaad-pilneser oo ahaa boqorkii Ashuur,  
 oo wuxuu qafaashay oo kaxaystay:
 
-> reer Re'uuben, reer Gaad, iyo badhkii qabiilka Manaseh,  
+> reer Ruubeen, reer Gaad, iyo badhkii qabiilka Manaseh,  
 > oo wuxuu geeyey Xalaah, Xaaboor, Xaaraa, iyo webiga Goosaan,  
 > ilaa maantadan la joogo.

@@ -71,7 +71,7 @@ Tani waa waxa Rabbigu leeyahay:
 ## Aamos 3:13
 
 > “Dhageysta oo markhaati ka noqda guriga Yacquub,”
-> ayaa Rabbiga Eebbe, Eebbe ciidammadu leeyahay.
+> ayaa Rabbiga Ilaaha ah, Ilaaha ciidammada, leeyahay.
 
 ## Aamos 3:14
 

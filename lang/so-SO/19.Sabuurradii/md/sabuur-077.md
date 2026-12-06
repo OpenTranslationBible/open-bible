@@ -20,7 +20,7 @@
 > Markaan ka fikiro Eebbe, waan kacsanahay;  
 > Markaan taahdo, ruuxaygu wuu daciifaa.
 
-> Selaah
+> Selah
 
 ## Sabuurka 77:4
 
@@ -55,7 +55,7 @@
 > Ma Eebbe wuu hilmaamay inuu naxariisto,  
 > Mise caradiisa ayuu joojiyey naxariistiisa?
 
-> Selaah
+> Selah
 
 ---
 
@@ -91,7 +91,7 @@
 > Awooddaada ayaad ku soo furtay dadkaaga,  
 > Farcankii Yacquub iyo Yuusuf.
 
-> Selaah
+> Selah
 
 ---
 

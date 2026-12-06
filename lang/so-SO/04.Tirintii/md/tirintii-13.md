@@ -14,7 +14,7 @@ Sidaas daraaddeed Muuse wuxuu iyaga ka soo diray cidlada Faaran amarka Rabbiga, 
 
 ## Tirintii 13:4
 
-Kuwanu waa magacyadoodii: qabiilka Re'uubeen, Shammuu ina Zakkur;
+Kuwanu waa magacyadoodii: qabiilka Ruubeen, Shammuu ina Zakkur;
 
 ## Tirintii 13:5
 

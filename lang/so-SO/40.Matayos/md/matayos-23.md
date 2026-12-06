@@ -56,7 +56,7 @@ Waayo, kii is-koryeela waa la hoosaysiin doonaa, kii is-hoosaysiiyana waa la kor
 
 ## Matayos 23:14
 
-[14]
+[“Hoog idinku, culimmada iyo Farrisiinta, munaafiqiinta! Waxaad cuntaan guryaha carmallada, oo iska-yeel baad tukashooyin dhaadheer u tukataan. Sidaas darteed xukun aad uga sii daran ayaa idinku dhici doona.”]
 
 ## Matayos 23:15
 

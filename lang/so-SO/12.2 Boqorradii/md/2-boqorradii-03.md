@@ -130,7 +130,7 @@ Hadda Mo'aabow, qaniimada qaado!”
 ## 2 Boqorradii 3:24
 
 Laakiin markii Moo'aabiiyiintii yimaadeen xeradii Israa'iil, reer binu Israa'iil baa kacay oo laayay.  
-Way ka carareen Israa'iil, oo iyaguna way eryadeen oo laayeen.
+Way ka carareen Israa'iil, oo reer binu Israa'iilna waxay galeen dalkoodii oo laayeen.
 
 ## 2 Boqorradii 3:25
 

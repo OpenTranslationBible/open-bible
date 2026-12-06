@@ -30,6 +30,6 @@
 
 ## Sabuurka 127:5
 
-> Waxaa barakaysan ninka guntadiisu ka buuxdo;  
+> Waxaa barakaysan ninka kiishka fallaadhihiisu ka buuxo;  
 > Iyagu ma ceeboobi doonaan  
 > Markay la kulmaan cadaawayaashooda iridda.

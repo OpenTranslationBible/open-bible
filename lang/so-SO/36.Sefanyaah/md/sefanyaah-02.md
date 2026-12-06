@@ -15,10 +15,9 @@
 ## Sefanya 2:3
 
 > Eebbe doondoona,  
-> Dhammaan kuwa dhulka ku dul sanqadha  
-> Kuwa amarradiisa ku dhaqmay;  
+> dhammaantiin kuwiinna is-hoosaysiiya ee dhulka, oo amarradiisa ku dhaqmay;  
 > Doondoona xaqnimada, doondoona is-hoosaysiinta.  
-> Waxaa laga yaabaa inaad qarsoontaan  
+> Waxaa laga yaabaa inaad qarsoonaataan  
 > Maalinta cadhada Eebbe.
 
 ---

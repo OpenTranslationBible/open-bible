@@ -92,14 +92,14 @@
 > Amiirrada reer Isakaar waxay la joogeen Deborah;
 > haa, Isakaar wuxuu la joogay Barak,
 > isagoo ku orday dooxada cagihiisa.
-> Qaybaha Reuben,
+> Qaybaha Ruubeen,
 > waxaa jiray baaritaan badan oo qalbiga ah.
 
 ## Xaakinnada 5:16
 
 > Maxaad ugu sii joogtay xerooyinka idaha
 > si aad u maqashid codka adhiga?
-> Qaybaha Reuben,
+> Qaybaha Ruubeen,
 > waxaa jiray baaritaan badan oo qalbiga ah.
 
 ## Xaakinnada 5:17
@@ -117,7 +117,7 @@
 ## Xaakinnada 5:19
 
 > “Boqorro ayaa yimid oo dagaallamay,
-> boqorradii Kana'an waxay ku dagaallameen Taanak,
+> boqorradii Kancaan waxay ku dagaallameen Taanak,
 > biyaha Megido;
 > ma aysan qaadan wax qaniimo ah oo lacag ah.
 
@@ -174,8 +174,8 @@
 
 ## Xaakinnada 5:28
 
-> “Daaqadda, hooyadii Sisera
-> waxay fiirisay oo qaylisay iyada oo ka dhex qaylinaysa,
+> “Hooyadii Sisera daaqadda ayay ka fiirisay,
+> oo shabaggii daaqadda ka qaylisay:
 > ‘Maxay gaadhigiisu u soo daahday?
 > Maxay buuqa gaadhigiisu u soo daahday?’
 

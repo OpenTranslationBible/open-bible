@@ -14,11 +14,11 @@ Markaasaa Eebbe barakeeyey maalintii toddobaad oo wuxuu ka dhigay quduus, maxaa 
 
 ## Bilowgii 2:4
 
-Kuwani waa xisaabtii samada iyo dhulka sida loo abuuray, wakhtigii Eebbe Eebbe uu sameeyey dhulka iyo samada.
+Kuwani waa xisaabtii samada iyo dhulka sida loo abuuray, wakhtigii Rabbiga Ilaaha ahu uu sameeyey dhulka iyo samada.
 
 ## Bilowgii 2:5
 
-Hadda geed yar oo duurka ah weli ma muuqan dhulka, iyo geed duurka ah weli ma soo bixin, waayo Eebbe Eebbe roob kuma soo dejin dhulka, mana jirin qof dhulka ka shaqeeya.
+Hadda geed yar oo duurka ah weli ma muuqan dhulka, iyo geed duurka ah weli ma soo bixin, waayo Rabbiga Ilaaha ahu roob kuma soo dejin dhulka, mana jirin qof dhulka ka shaqeeya.
 
 ## Bilowgii 2:6
 
@@ -26,15 +26,15 @@ Laakiin ceeryaamo ayaa ka soo kici jirtay dhulka oo biyeyn jirtay dusha sare ee 
 
 ## Bilowgii 2:7
 
-Markaasaa Eebbe Eebbe nin ka sameeyey ciidda dhulka oo afkiisa ku afuufay neefta nolosha, ninkii na wuxuu noqday naf nool.
+Markaasaa Rabbiga Ilaaha ahu nin ka sameeyey ciidda dhulka oo afkiisa ku afuufay neefta nolosha, ninkii na wuxuu noqday naf nool.
 
 ## Bilowgii 2:8
 
-Eebbe Eebbe wuxuu beer ku beeray bari, oo ku taal Cadan; halkaasuu ku dhex dhigay ninkii uu sameeyey.
+Rabbiga Ilaaha ahu wuxuu beer ku beeray bari, oo ku taal Cadan; halkaasuu ku dhex dhigay ninkii uu sameeyey.
 
 ## Bilowgii 2:9
 
-Dhulka, Eebbe Eebbe wuxuu ka soo bixiyey geed kasta oo indhaha u roon oo cuntada wanaagsan. Bartamaha beerta waxaa ku yaallay geedka nolosha iyo geedka aqoonta wanaagga iyo xumaanta.
+Dhulka, Rabbiga Ilaaha ahu wuxuu ka soo bixiyey geed kasta oo indhaha u roon oo cuntada wanaagsan. Bartamaha beerta waxaa ku yaallay geedka nolosha iyo geedka aqoonta wanaagga iyo xumaanta.
 
 ## Bilowgii 2:10
 
@@ -58,11 +58,11 @@ Magaca webiga saddexaad waa Dajlah; wuxuu ku socdaa bari ee Ashuur. Webiga afraa
 
 ## Bilowgii 2:15
 
-Eebbe Eebbe wuxuu qaatay ninkii oo ku dhex dhigay Beerta Cadan si uu u beero oo u ilaaliyo.
+Rabbiga Ilaaha ahu wuxuu qaatay ninkii oo ku dhex dhigay Beerta Cadan si uu u beero oo u ilaaliyo.
 
 ## Bilowgii 2:16
 
-Eebbe Eebbe wuxuu ninkii ku amray, “Waxaad si xor ah uga cuni kartaa geed kasta oo beerta ku yaal;
+Rabbiga Ilaaha ahu wuxuu ninkii ku amray, “Waxaad si xor ah uga cuni kartaa geed kasta oo beerta ku yaal;
 
 ## Bilowgii 2:17
 
@@ -70,11 +70,11 @@ laakiin waa inaadan ka cunin geedka aqoonta wanaagga iyo xumaanta, waayo markaad
 
 ## Bilowgii 2:18
 
-Eebbe Eebbe wuxuu yidhi, “Ma wanaagsana in ninku kaligiis ahaado. Waxaan u samayn doonaa wehel ku habboon.”
+Rabbiga Ilaaha ahu wuxuu yidhi, “Ma wanaagsana in ninku kaligiis ahaado. Waxaan u samayn doonaa wehel ku habboon.”
 
 ## Bilowgii 2:19
 
-Hadda Eebbe Eebbe wuxuu ka sameeyey dhulka dhammaan xayawaanka duurka iyo dhammaan shimbiraha cirka. Wuxuu u keenay ninkii si uu u arko waxa uu ugu yeeri doono; iyo wixii ninku ugu yeero noolaha kasta, magaciisa ayaa ahaa.
+Hadda Rabbiga Ilaaha ahu wuxuu ka sameeyey dhulka dhammaan xayawaanka duurka iyo dhammaan shimbiraha cirka. Wuxuu u keenay ninkii si uu u arko waxa uu ugu yeeri doono; iyo wixii ninku ugu yeero noolaha kasta, magaciisa ayaa ahaa.
 
 ## Bilowgii 2:20
 
@@ -82,11 +82,11 @@ Sidaas daraaddeed ninkii wuxuu magacyo u bixiyey dhammaan xoolaha, shimbiraha ci
 
 ## Bilowgii 2:21
 
-Sidaas daraaddeed Eebbe Eebbe wuxuu ninkii ku riday hurdo qoto dheer; intuu hurdayay, wuxuu ka qaaday mid ka mid ah feerihiisa oo wuxuu ku xidhay hilib.
+Sidaas daraaddeed Rabbiga Ilaaha ahu wuxuu ninkii ku riday hurdo qoto dheer; intuu hurdayay, wuxuu ka qaaday mid ka mid ah feerihiisa oo wuxuu ku xidhay hilib.
 
 ## Bilowgii 2:22
 
-Markaasaa Eebbe Eebbe wuxuu ka sameeyey haweeney feerihii uu ka qaaday ninkii, oo wuxuu u keenay ninkii.
+Markaasaa Rabbiga Ilaaha ahu wuxuu ka sameeyey haweeney feerihii uu ka qaaday ninkii, oo wuxuu u keenay ninkii.
 
 ## Bilowgii 2:23
 

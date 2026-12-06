@@ -4,13 +4,11 @@
 
 Kuwani waxay ahaayeen wiilashii Israa'iil:
 
-> Reuben, Simecoon, Laawi, Yahuudah, Isakaarka, Sebuluun,
-
-> Daan, Yooseef, Benyaamiin, Naftaali, Gaad, iyo Aashar
+> Ruubeen, Simecoon, Laawi, Yahuudah, Isakaar, Sebuluun,
 
 ## Taariikhdii Kowaad 2:2
 
-.
+Daan, Yooseef, Benyaamiin, Naftaali, Gaad, iyo Aashar.
 
 ## Taariikhdii Kowaad 2:3
 

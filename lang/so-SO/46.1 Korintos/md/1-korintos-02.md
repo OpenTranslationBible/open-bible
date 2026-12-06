@@ -66,8 +66,8 @@ Laakiin midka ruuxiga ah wuxuu qiimeeyaa wax walba, isaga laftiisana lama qiimee
 
 ## 1 Korintos 2:16
 
-Waayo,
+Waayo, yaa garan kara maskaxda Sayidka,
 
-> yaa garan kara maskaxda Sayidka, si uu u baro?
+> si uu wax u baro isaga?
 
-Haddana waxaan haysanaa maskaxda Masiixa.
+Haddana waxaan haysannaa maskaxda Masiixa.

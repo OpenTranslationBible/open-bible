@@ -46,7 +46,7 @@ oo markii dhammaan ay ka gudbeen, sanduuqii Eebbe iyo wadaaddadii waxay yimaadee
 
 ## Yashuuca 4:12
 
-Wiilashii Re'uuben, Gaad, iyo badhkii qabiilka Manaseh waxay ka gudbeen qaab dagaal hortii reer binu Israa'iil, sidii Muuse ugu amray.
+Wiilashii Ruubeen, Gaad, iyo badhkii qabiilka Manaseh waxay ka gudbeen qaab dagaal hortii reer binu Israa'iil, sidii Muuse ugu amray.
 
 ## Yashuuca 4:13
 

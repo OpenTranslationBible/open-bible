@@ -21,7 +21,7 @@ oo waxay u ahayd sidii gabadhiis oo kale.
 ## 2 Samu'eel 12:4
 
 Haddaba nin marti ah ayaa u yimid ninka hodanka ah,  
-oo isagu ma uu doonaynin inuu wax ka qaato adhijirkiisa ama xoolihiisa  
+oo isagu ma uu doonaynin inuu wax ka qaato adhigiisa ama lo'diisa  
 si uu ugu diyaariyo ninka martida u yimid;  
 sidaas daraaddeed ayuu u qaatay wankii ninka faqiirka ah oo u diyaariyey ninkii u yimid.”
 

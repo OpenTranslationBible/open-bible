@@ -22,7 +22,7 @@ Ma aydnaan cunin kibis ama cabbin khamri ama cabitaan kale oo la khamiiray, si a
 Markaad timaadeen meeshan, Siihoon boqorkii Xeshboon iyo Coog boqorkii Baashaan waxay u soo baxeen inay nala dagaallamaan, laakiin waan ka adkaanay.
 
 ## Sharciga Kunoqoshadiisa 29:8
-Waxaan hantinnay dhulkoodii oo waxaan u qoondeynay dhaxal ahaan Re'uubeen, Gaad, iyo badhka qabiilka Manaseh.
+Waxaan hantinnay dhulkoodii oo waxaan u qoondeynay dhaxal ahaan Ruubeen, Gaad, iyo badhka qabiilka Manaseh.
 
 ## Sharciga Kunoqoshadiisa 29:9
 Sidaas darteed, u fiirsada shuruudaha axdigan oo ku dhaqma, si aad ugu liibaanaysaan wax kasta oo aad samaysaan.

@@ -34,7 +34,7 @@ Waxaan qabsanay magaalooyinkii oo dhan ee dhulka sare, Gilecaad oo dhan, iyo Bas
 (Coog oo ahaa boqorkii Bashaan wuxuu ahaa kii ugu dambeeyey ee Refa'iim. Sariirtiisu waxay ka samaysnayd bir waxayna ahayd in ka badan sagaal dhudhun dheer iyo afar dhudhun ballaaran. Weli waxay ku taallaa Rabbah ee reer Ammon.)
 
 ## Sharciga Kunoqoshadiisa 3:12
-Dhulkii aan waqtigaas qabsanay, waxaan siiyey reer Re'uubeen iyo reer Gaad dhulka waqooyiga Aroceer oo ku yaal Dooxada Arnoon, oo ay ku jirto badhka buuraha Gilecaad, iyo magaalooyinkiisa.
+Dhulkii aan waqtigaas qabsanay, waxaan siiyey reer Ruubeen iyo reer Gaad dhulka waqooyiga Aroceer oo ku yaal Dooxada Arnoon, oo ay ku jirto badhka buuraha Gilecaad, iyo magaalooyinkiisa.
 
 ## Sharciga Kunoqoshadiisa 3:13
 Inta kale ee Gilecaad iyo Bashaan oo dhan, boqortooyada Coog, waxaan siiyey badhkii qabiilka Manaseh. (Gobolka oo dhan ee Argob ee Bashaan waxaa loo yaqaanay dhulka Refa'iim.)
@@ -46,7 +46,7 @@ Yaa'iir oo ahaa farcankii Manaseh, wuxuu qabsaday gobolka oo dhan ee Argob ilaa 
 Waxaan siiyey Gilecaad Makhiir.
 
 ## Sharciga Kunoqoshadiisa 3:16
-Reer Re'uubeen iyo reer Gaad waxaan siiyey dhulka laga bilaabo Gilecaad ilaa Dooxada Arnoon (badhka dooxada oo ah xuduudka) iyo ilaa Webiga Yabbooq, oo ah xuduudka reer Ammon.
+Reer Ruubeen iyo reer Gaad waxaan siiyey dhulka laga bilaabo Gilecaad ilaa Dooxada Arnoon (badhka dooxada oo ah xuduudka) iyo ilaa Webiga Yabbooq, oo ah xuduudka reer Ammon.
 
 ## Sharciga Kunoqoshadiisa 3:17
 Xuduudkeeda galbeed wuxuu ahaa Urdun ee Carabaah, laga bilaabo Kinneret ilaa Badda Carabaah (taas oo ah Badda Milixda), hoos u dhacda Buur Pisga.

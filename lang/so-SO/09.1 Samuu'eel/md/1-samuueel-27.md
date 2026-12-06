@@ -16,7 +16,7 @@ oo wuxuu u tegey Aakiish ina Maok oo ahaa boqorkii Gaad.
 ## 1 Samuu'eel 27:3
 
 Oo Daa'uud wuxuu la joogay Aakiish magaalada Gaad, isaga iyo nimankiisii, mid kasta iyo reerkiisii—  
-Daa'uudna wuxuu la joogay labadiisii naagood, Ahinoam oo reer Yisreel ahayd iyo Abiigayil oo ahayd naagtii Nabaal ee reer Karmel.
+Daa'uudna wuxuu la joogay labadiisii naagood, Ahinoam oo reer Yisreel ahayd iyo Abiigayil oo ahayd carmalkii Naabaal ee reer Karmel.
 
 ## 1 Samuu'eel 27:4
 

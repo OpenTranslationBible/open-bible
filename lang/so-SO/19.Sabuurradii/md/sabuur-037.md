@@ -172,10 +172,7 @@
 ## Sabuurka 37:28
 
 > Waayo, Eebbe wuxuu jecel yahay caddaaladda  
-> Mana dayaco kuwa daacadda ah;
-
----
-
+> Mana dayaco kuwa daacadda ah;  
 > Iyaga waxaa la ilaalin doonaa weligood,  
 > Laakiin farcanka kuwa sharka leh waa la goyn doonaa.
 

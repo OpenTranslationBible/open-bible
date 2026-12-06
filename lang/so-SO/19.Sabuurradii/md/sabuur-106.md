@@ -2,10 +2,7 @@
 
 ## Sabuurka 106:1
 
-> Ammaana Eebbe!
-
----
-
+> Ammaana Eebbe!  
 > Eebbe ku mahadiya, waayo, isagu waa wanaagsan yahay;  
 > Waayo, naxariistiisu waa weligeed.
 
@@ -211,7 +208,7 @@
 
 > Oo waxay daadiyeen dhiig aan waxba galabsan,  
 > Dhiiggii wiilashooda iyo gabdhahooda,  
-> Kuwaasoo ay u bixiyeen sanamyada Kana'aan;  
+> Kuwaasoo ay u bixiyeen sanamyada Kancaan;  
 > Dhulkuna wuxuu ku wasakhay dhiigga.
 
 ## Sabuurka 106:39

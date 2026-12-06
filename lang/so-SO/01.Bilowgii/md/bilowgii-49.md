@@ -10,7 +10,7 @@ Markaasaa Yacquub wuxuu u yeedhay wiilashiisii oo ku yidhi, “Isugu kaalaya si 
 
 ## Bilowgii 49:3
 
-“Re'ubeen, waxaad tahay curadkaygii, xooggeyga iyo bilowgii xooggeyga, oo ku wanaagsan sharaf iyo awood.
+“Ruubeen, waxaad tahay curadkaygii, xooggeyga iyo bilowgii xooggeyga, oo ku wanaagsan sharaf iyo awood.
 
 ## Bilowgii 49:4
 

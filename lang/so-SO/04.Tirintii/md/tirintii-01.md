@@ -18,7 +18,7 @@ Adiga waxaa kula jiri doona nin ka socda qabiil kasta, mid kasta oo madax u ah q
 
 ## Tirinta 1:5
 
-Halkan waxaa ku qoran magacyada ragga ku caawin doona: Re'uuben, Eliisuur ina Sheeduur;
+Halkan waxaa ku qoran magacyada ragga ku caawin doona: Ruubeen, Eliisuur ina Sheeduur;
 
 ## Tirinta 1:6
 
@@ -78,11 +78,11 @@ sida Rabbigu ku amray Muuse. Sidaas ayuu ku tiriyey iyaga cidlada Siinay.
 
 ## Tirinta 1:20
 
-Faraca Re'uuben, curadkii Israa'iil: Dhammaan ragga labaatan jir ama ka weyn oo u qalma inay ciidanka ku shaqeeyaan waxaa magac ahaan loo qoray, mid mid, iyadoo loo eegayo diiwaanka qabiilooyinkooda iyo qoysaskooda.
+Faraca Ruubeen, curadkii Israa'iil: Dhammaan ragga labaatan jir ama ka weyn oo u qalma inay ciidanka ku shaqeeyaan waxaa magac ahaan loo qoray, mid mid, iyadoo loo eegayo diiwaanka qabiilooyinkooda iyo qoysaskooda.
 
 ## Tirinta 1:21
 
-Tirada qabiilka Re'uuben waxay ahayd 46,500.
+Tirada qabiilka Ruubeen waxay ahayd 46,500.
 
 ## Tirinta 1:22
 

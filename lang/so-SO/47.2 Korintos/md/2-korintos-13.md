@@ -46,12 +46,8 @@ Ugu dambeyntii, walaalayaal iyo walaalo, farxa, ujeedada hagaajinta, dhiirigelin
 
 ## 2 Korintos 13:12
 
-Is salaama si diirran oo dhunkasho quduus ah.
+Is salaama si diirran oo dhunkasho quduus ah. Dhammaan rumaystayaasha waxay idiin soo dirayaan salaan.
 
 ## 2 Korintos 13:13
 
-Dhammaan rumaystayaasha waxay idiin soo dirayaan salaam.
-
-## 2 Korintos 13:14
-
-Khayrka Rabbigeenna Ciise Masiix, jacaylka Eebbe, iyo wadajirka Ruuxa Quduuska ah ha idinla jiro dhammaantiin, weligiinba.
+Nimcada Rabbigeenna Ciise Masiix, jacaylka Eebbe, iyo wadaagga Ruuxa Quduuska ah ha idinla jiraan dhammaantiin, weligiinba.

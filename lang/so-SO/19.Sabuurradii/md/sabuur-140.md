@@ -17,7 +17,7 @@
 > Carrabkooda waxay u afaystaan sida abeeso;  
 > Sunta masduulaaga waxay hoos taal bushimahooda.
 
-> Selaah
+> Selah
 
 ---
 
@@ -33,7 +33,7 @@
 > Waxay shabagga ku faafiyeen jidka agtiisa;  
 > Waxay ii dhigeen dabinno.
 
-> Selaah
+> Selah
 
 ---
 
@@ -52,7 +52,7 @@
 > Ha siin, Rabbiyow, damacyada kuwa sharka leh;  
 > Ha u oggolaan inay guuleystaan qorshayaashooda sharka leh, si aanay u kibrin.
 
-> Selaah
+> Selah
 
 ---
 

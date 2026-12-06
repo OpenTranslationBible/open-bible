@@ -54,7 +54,7 @@ Laaban waxay tidhi, “Farxad baan ku jiraa! Waayo, gabdhuhu waxay iigu yeedhi d
 
 ## Bilowgii 30:14
 
-Xilliga goosashada sarreenka, Reuben wuxuu tegey oo wuxuu duurka ka helay mandaraag, oo wuxuu u keenay hooyadiis Laaban. Markaasaa Raaxayl waxay ku tidhi Laaban, “Fadlan i sii mandaraagga wiilkaaga.”
+Xilliga goosashada sarreenka, Ruubeen wuxuu tegey oo wuxuu duurka ka helay mandaraag, oo wuxuu u keenay hooyadiis Laaban. Markaasaa Raaxayl waxay ku tidhi Laaban, “Fadlan i sii mandaraagga wiilkaaga.”
 
 ## Bilowgii 30:15
 

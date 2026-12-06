@@ -26,11 +26,11 @@ Kanu waa kan ku yimid biyo iyo dhiig, Ciise Masiix; ma aha oo keliya biyaha, laa
 
 ## 1 Yooxanaa 5:7
 
-Waayo, waxaa jira saddexdan kuwa markhaati fura:
+Waayo, waxaa jira saddexdan markhaati fura [samada: Aabbaha, Ereyga, iyo Ruuxa Quduuska ah; saddexdanuna waa mid.
 
 ## 1 Yooxanaa 5:8
 
-Ruuxa, biyaha, iyo dhiigga; saddexduna waa isku mid.
+Oo saddex baa markhaati fura dhulka]: Ruuxa, biyaha, iyo dhiigga; saddexduna waa isku raacsan yihiin.
 
 ## 1 Yooxanaa 5:9
 

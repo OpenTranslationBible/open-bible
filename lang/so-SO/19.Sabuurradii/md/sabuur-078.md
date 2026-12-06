@@ -94,10 +94,6 @@
 > Wuxuu ka soo saaray durdurro dhagaxa  
 > Oo wuxuu ka dhigay biyihii inay u qulqulaan sida webiyo.
 
----
-
-[Sabuurka 78 wuxuu sii socdaa ilaa aayadda 72; maadaama uu dheer yahay, ma jeclaan lahayd inaan sii wado **aayadaha 17–72** hadda oo ku jira Markdown, mise halkaan ayaan ku joojiyaa oo aan ka sii amba qaadaa aayadda 17 farriinta xigta?]
-
 ## Sabuurka 78:17
 
 > Haddana way sii dembaabeen isaga,  

@@ -22,11 +22,11 @@
 
 ## Xesekiel 48:6
 
-“Dhinaca dhulka Efrayim, laga bilaabo bari ilaa galbeed, Reuben wuxuu heli doonaa hal qaybood.
+“Dhinaca dhulka Efrayim, laga bilaabo bari ilaa galbeed, Ruubeen wuxuu heli doonaa hal qaybood.
 
 ## Xesekiel 48:7
 
-“Dhinaca dhulka Reuben, laga bilaabo bari ilaa galbeed, Yahuudah wuxuu heli doonaa hal qaybood.
+“Dhinaca dhulka Ruubeen, laga bilaabo bari ilaa galbeed, Yahuudah wuxuu heli doonaa hal qaybood.
 
 ## Xesekiel 48:8
 
@@ -122,7 +122,7 @@
 
 ## Xesekiel 48:31
 
-“iridaha magaalada waxaa loo bixin doonaa magacyada qabiilooyinka reer binu Israa'iil. Saddexda irid ee dhinaca woqooyi waxay ahaan doonaan iridda Reuben, iridda Yahuudah, iyo iridda Laawi.
+“iridaha magaalada waxaa loo bixin doonaa magacyada qabiilooyinka reer binu Israa'iil. Saddexda irid ee dhinaca woqooyi waxay ahaan doonaan iridda Ruubeen, iridda Yahuudah, iyo iridda Laawi.
 
 ## Xesekiel 48:32
 

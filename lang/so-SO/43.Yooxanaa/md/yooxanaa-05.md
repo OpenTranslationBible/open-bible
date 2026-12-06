@@ -14,7 +14,7 @@ Tiirarkan waxaa ku jiifay dad badan oo buka, indho la’, curyaan, ama naafo ah.
 
 ## Yooxanaa 5:4
 
-[4]
+[Mar mar malaa'ig baa barkadda u soo degi jirtay oo biyaha kicin jirtay, oo kii ugu horreeya ee gala biyaha markii la kiciyo kadib, waa ka bogsan jiray cudur kasta oo hayay.]
 
 ## Yooxanaa 5:5
 

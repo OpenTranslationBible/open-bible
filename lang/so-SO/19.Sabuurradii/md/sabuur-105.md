@@ -56,7 +56,7 @@
 
 ## Sabuurka 105:11
 
-> Isagoo leh, “Adiga waxaan ku siin doonaa dhulka Kana'an  
+> Isagoo leh, “Adiga waxaan ku siin doonaa dhulka Kancaan  
 > Sida dhaxalkaaga loo qoondeeyey.”
 
 ---

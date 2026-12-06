@@ -193,7 +193,7 @@ Haatan inta kale ee falalkii Axaab, iyo wixii uu sameeyey—saraynta foolkaantii
 
 ## 1 Boqorradii 22:40
 
-Axaab waxaa lagu aasay awowayaashiis, wiilkiisii Axasyaaahna wuxuu ku guuleystay inuu boqor noqdo.
+Axaab waxaa lagu aasay awowayaashiis, wiilkiisii Axasyaahna wuxuu ku guuleystay inuu boqor noqdo.
 
 ---
 
@@ -207,52 +207,55 @@ Yehoshaafaad wuxuu boqor noqday isagoo soddon iyo shan jir ah, wuxuuna Yeruusaal
 
 ## 1 Boqorradii 22:43
 
-Wuxuu ku socday jidadkii aabbihiis Aasaa, mana uu leexan; wuxuu sameeyey waxa saxda ah ee indhaha Eebbe.  
-Hase yeeshee meelihii sarsare lama qaadin, dadkuna waxay sii wadeen inay halkaas ku bixiyaan allabaryo oo foox ku gubaan.
+Wuxuu ku socday jidadkii aabbihiis Aasaa, mana uu leexan; wuxuu sameeyey waxa saxda ah ee indhaha Eebbe.
 
 ## 1 Boqorradii 22:44
+
+Hase yeeshee meelihii sarsare lama qaadin, dadkuna waxay sii wadeen inay halkaas ku bixiyaan allabaryo oo foox ku gubaan.
+
+## 1 Boqorradii 22:45
 
 Yehoshaafaad wuxuu ilaalin jiray xiriir nabadeed oo uu la lahaa boqorkii Israa'iil.
 
 ---
 
-## 1 Boqorradii 22:45
+## 1 Boqorradii 22:46
 
 Inta kale ee falalkii Yehoshaafaad, iyo xooggiisii iyo dagaalladii uu la galay—miyaanay ku qornayn Buugga Taariikhda Boqorradii Yahuudah?
 
-## 1 Boqorradii 22:46
+## 1 Boqorradii 22:47
 
 Wuxuu ka saaray dalka inta ka hartay dhillayaasha cibaadada ee ka haray maalintii aabbihiis Aasaa.
 
-## 1 Boqorradii 22:47
+## 1 Boqorradii 22:48
 
 Edom boqor ma lahayn; wakiil baa ka talin jiray halkii boqor.
 
-## 1 Boqorradii 22:48
+## 1 Boqorradii 22:49
 
 Yehoshaafaad wuxuu dhisay maraakiibta Tarshiish si ay ugu safraan Ofiir si ay dahab u soo qaadaan, laakiin marna ma ay bixin, waayo waxay ku burbureen Esiyoon-geber.
 
-## 1 Boqorradii 22:49
+## 1 Boqorradii 22:50
 
-Muddadan, Axasyaaah, ina Axaab, wuxuu Yehoshaafaad ku soo jeediyey, “Raggiina ha la socdaan kuwaaga,” laakiin Yehoshaafaad wuu diiday.
+Muddadan, Axasyaah, ina Axaab, wuxuu Yehoshaafaad ku soo jeediyey, “Raggayga ha la socdaan raggaaga,” laakiin Yehoshaafaad wuu diiday.
 
 ---
 
-## 1 Boqorradii 22:50
+## 1 Boqorradii 22:51
 
 Yehoshaafaad waxaa lagu aasay awowayaashiis, waxaana lagu aasay magaalada aabbihiis Daa'uud.  
 Wiilkiisii Yehooraam ayaa ku guuleystay inuu boqor noqdo.
 
 ---
 
-## 1 Boqorradii 22:51
-
-Axasyaaah, ina Axaab, wuxuu bilaabay inuu boqor ka noqdo Israa'iil Samaariya sannaddii toddoba iyo tobnaad ee Yehoshaafaad, boqorkii Yahuudah, wuxuuna boqor ka ahaa Israa'iil laba sannadood.
-
 ## 1 Boqorradii 22:52
+
+Axasyaah, ina Axaab, wuxuu bilaabay inuu boqor ka noqdo Israa'iil Samaariya sannaddii toddoba iyo tobnaad ee Yehoshaafaad, boqorkii Yahuudah, wuxuuna boqor ka ahaa Israa'iil laba sannadood.
+
+## 1 Boqorradii 22:53
 
 Wuxuu sameeyey waxa shar ah ee indhaha Eebbe, wuxuuna ku socday jidadkii aabbihiis iyo hooyadiis iyo jidkii Yerobcoom ina Nebaad, kaasoo Israa'iil dembi geliyey.
 
-## 1 Boqorradii 22:53
+## 1 Boqorradii 22:54
 
 Wuxuu u adeegay oo caabuday Baal, wuxuuna Eebbe, Ilaaha Israa'iil, u kiciyey cadhada, sida aabbihiis sameeyey.

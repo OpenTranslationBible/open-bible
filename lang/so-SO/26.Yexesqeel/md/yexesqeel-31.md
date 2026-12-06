@@ -43,9 +43,8 @@ Sannaddii kow iyo tobnaad, bishii saddexaad, maalintii ugu horraysay, farriintii
 ## Xesekiyaah 31:8
 
 > Kedarada beerta Eebbe ma aysan la tartami karin,
-> mana aysan la mid noqon karin juniperada laamaheeda,
-> mana aysan la tartami karin geedaha plane laamahaheeda—
-> geedna beerta Eebbe ma aysan la mid noqon karin quruxdeeda.
+> geedaha sanawbarkuna lama simmi karin laamaheeda,
+> geedaha armoonkuna lama eekaan karin laamaheeda—geedna beerta Eebbe kuma eekaan karin quruxdeeda.
 
 ## Xesekiyaah 31:9
 

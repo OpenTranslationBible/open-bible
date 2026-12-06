@@ -13,7 +13,7 @@ Yacquub wuxuu Yuusuf ku yidhi, “Eebbe Qaadirka ah ayaa isoo muujiyey markaan j
 oo wuxuu igu yidhi, ‘Waxaan kaa dhigi doonaa mid miro badan oo aan tarankaaga badiyo. Waxaan kaa dhigi doonaa dad badan oo quruumo ah, oo waxaan dhulkan siin doonaa farcankaaga si ay u lahaadaan weligood.’
 
 ## Bilowgii 48:5
-“Hadda labadiina wiil oo kuu dhashay intaanan halkan iman oo Masar ku dhashay, waxay ahaan doonaan sidii anigoo leh; Efrayim iyo Manaseh waxay ahaan doonaan sidii Reuben iyo Simecoon.
+“Hadda labadiina wiil oo kuu dhashay intaanan halkan iman oo Masar ku dhashay, waxay ahaan doonaan sidii anigoo leh; Efrayim iyo Manaseh waxay ahaan doonaan sidii Ruubeen iyo Simecoon.
 
 ## Bilowgii 48:6
 Carruurta kale ee kuu dhalata iyaga ka dib waxay ahaan doonaan adiga; waxaa lagu qori doonaa magacyada walaalahooda dhaxalkooda.

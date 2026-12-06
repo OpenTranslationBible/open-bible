@@ -44,7 +44,7 @@ oo ka samatabbixiyey dhammaan dhibaatadiisii, isaga oo siinaya nimco iyo xigmad 
 
 ## Falimaha Rasuullada 7:11
 
-“Markaasaa abaar ku dhacday Masar oo dhan iyo Kana'an, oo keentay dhib weyn, awowayaasheenna ma ay heli karin cunto.
+“Markaasaa abaar ku dhacday Masar oo dhan iyo Kancaan, oo keentay dhib weyn, awowayaasheenna ma ay heli karin cunto.
 
 ## Falimaha Rasuullada 7:12
 

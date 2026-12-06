@@ -35,7 +35,7 @@ Yeruusaalemna wuxuu boqor ku ahaa saddex iyo soddon sannadood oo dhan reer binu 
 Haatan boqorkii iyo nimankiisii waxay u tageen Yeruusaalem oo ku kacsanaa Yebuusiyiintii,  
 kuwaasoo degganaa dalka.  
 Oo waxay Daa'uud ku yidhaahdeen,  
-“Adigu halkan ma soo geli kartid, laakiin indho la'aanta iyo curyaannimada ayaa kaa celin doonta,”  
+“Adigu halkan ma soo geli kartid, laakiin indhoolayaasha iyo curyaannada ayaa kaa celin doona,”  
 iyagoo u malaynaya, “Daa'uud halkan ma soo geli karo.”
 
 ## 2 Samuu'eel 5:7
@@ -46,9 +46,9 @@ taasoo loo yaqaan magaalada Daa'uud.
 ## 2 Samuu'eel 5:8
 
 Oo Daa'uud wuxuu maalintaas yidhi,  
-“Kii weerara Yebuusiyiinta waa inuu ku dhuftee tuubada biyaha si uu u gaaro curyaanka iyo indho la'aanta,  
+“Kii weerara Yebuusiyiinta waa inuu dhex maraa marinka biyaha si uu u gaadho curyaannada iyo indhoolayaasha,  
 kuwaasoo ay neceb tahay nafta Daa'uud.”  
-Sidaas daraaddeed waxay yidhaahdaan, “Indho la'aanta iyo curyaanku ma geli doonaan guriga.”
+Sidaas daraaddeed waxay yidhaahdaan, “Indhoolayaasha iyo curyaannadu ma geli doonaan guriga.”
 
 ## 2 Samuu'eel 5:9
 

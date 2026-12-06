@@ -53,11 +53,10 @@ meeshii ay dumarku u tolayeen Asheraah.
 ## 2 Boqorradii 23:8
 
 Markaasuu wadaaddadii oo dhan ka keenay magaalooyinkii Yahuudah,  
-oo wuxuu nijaaseeyey meelihii sarsare ee ay wadaaddadu fooxa ku shidaan,  
+oo wuxuu nijaaseeyey meelihii sarsare ee ay wadaaddadu fooxa ku shideen,  
 laga bilaabo Gebac ilaa Bi'ir Shebac.  
-Oo wuxuu dumiyey meelihii sarsare ee iridda  
-ee ku yiil iridda Yashuuca oo ahaa guddoomiyihii magaalada,  
-oo ku yiil midigta iridda magaalada.
+Oo wuxuu dumiyey meelihii sarsare ee irdaha oo ku yiil afka iridda Yashuuca oo ahaa guddoomiyihii magaalada,  
+oo ku yiil bidixda qofka soo gelaya iridda magaalada.
 
 ## 2 Boqorradii 23:9
 

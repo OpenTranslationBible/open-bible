@@ -10,7 +10,7 @@ Waan doondoonay isaga laakiin ma aanan helin.
 
 Waa inaan hadda kaco oo aan magaalada dhex mushaaxo;  
 Waddooyinka iyo fagaarayaasha.  
-Waa inaan raadiyo kii naftaydu jeceshahay.”  
+Waa inaan raadiyo kii naftaydu jeceshahay.  
 Waan doondoonay isaga laakiin ma aanan helin.
 
 ## Heeskii Sulaymaan 3:3

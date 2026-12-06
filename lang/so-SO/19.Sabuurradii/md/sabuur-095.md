@@ -37,10 +37,7 @@
 ## Sabuurka 95:7
 
 > Waayo, isagu waa Ilaaheenna,  
-> Annaguna waxaan nahay dadkiisa, adhigiisa uu daajiyo.
-
----
-
+> Annaguna waxaan nahay dadkiisa, adhigiisa uu daajiyo.  
 > Maanta, haddii aad maqashaan codkiisa,
 
 ## Sabuurka 95:8

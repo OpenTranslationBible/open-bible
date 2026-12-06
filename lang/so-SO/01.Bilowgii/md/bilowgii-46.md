@@ -30,11 +30,11 @@ Wiilashiisii iyo wiilashii wiilashiisa, gabdhihiisii iyo gabdhihii wiilashiisaâ€
 
 ## Bilowgii 46:8
 
-Kuwanu waa magacyadii wiilashii Israa'iil ee u tegey Masar, Yacquub iyo wiilashiisii: Re'uuben, curadkii Yacquub.
+Kuwanu waa magacyadii wiilashii Israa'iil ee u tegey Masar, Yacquub iyo wiilashiisii: Ruubeen, curadkii Yacquub.
 
 ## Bilowgii 46:9
 
-Re'uuben wuxuu dhalay wiilal la odhan jiray Xanokh, Falluu, Xesroon, iyo Karmi.
+Ruubeen wuxuu dhalay wiilal la odhan jiray Xanokh, Falluu, Xesroon, iyo Karmi.
 
 ## Bilowgii 46:10
 

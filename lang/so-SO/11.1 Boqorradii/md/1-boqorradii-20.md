@@ -6,7 +6,7 @@ Haddaba Ben-hadad oo ahaa boqorkii Suuriya ayaa ururiyey ciidankiisii oo dhan. L
 
 ## 1 Boqorradii 20:2
 
-Wuxuu farriin u diray magaalada oo u diray Ahaab oo ahaa boqorkii reer binu Israa'iil, isagoo leh,
+Wuxuu farriin u diray magaalada oo u diray Axaab oo ahaa boqorkii reer binu Israa'iil, isagoo leh,
 
 ## 1 Boqorradii 20:3
 
@@ -59,18 +59,18 @@ Markaasay u diyaar garoobeen inay magaalada weeraraan.
 
 ## 1 Boqorradii 20:13
 
-Markaasaa nebi u yimid Ahaab oo ahaa boqorkii reer binu Israa'iil, wuxuuna yidhi, "Kanu waa waxa Eebbe leeyahay: Ma aragtay ciidankan ballaaran? Maanta gacantaada ayaan ku soo dhiibi doonaa, oo waxaad ogaan doontaa inaan anigu ahay Eebbe."
+Markaasaa nebi u yimid Axaab oo ahaa boqorkii reer binu Israa'iil, wuxuuna yidhi, "Kanu waa waxa Eebbe leeyahay: Ma aragtay ciidankan ballaaran? Maanta gacantaada ayaan ku soo dhiibi doonaa, oo waxaad ogaan doontaa inaan anigu ahay Eebbe."
 
 ## 1 Boqorradii 20:14
 
-Ahaab wuxuu weyddiiyey, "Yaa ku dagaallami doona?"  
+Axaab wuxuu weyddiiyey, "Yaa ku dagaallami doona?"  
 Kaasaa wuxuu yidhi, "Kanu waa waxa Eebbe leeyahay: Wiilasha saraakiisha gobollada."  
-Markaasaa Ahaab weyddiiyey, "Yaa dagaalka bilaabi doona?"  
+Markaasaa Axaab weyddiiyey, "Yaa dagaalka bilaabi doona?"  
 Kaasaa wuxuu ugu jawaabay, "Adiga."
 
 ## 1 Boqorradii 20:15
 
-Markaasaa Ahaab ururiyey wiilashii saraakiisha gobollada, oo tiradoodu ahayd 232.  
+Markaasaa Axaab ururiyey wiilashii saraakiisha gobollada, oo tiradoodu ahayd 232.  
 Markaasuu ururiyey ciidankii intiisii kale — reer binu Israa'iil oo dhan — oo tiradoodu ahayd toddoba kun.
 
 ## 1 Boqorradii 20:16
@@ -165,19 +165,19 @@ Malaha wuu kuu naxariisan doonaa."
 
 Markaasay xidheen dhar joonyad ah iyo xadhko, oo u tageen boqorkii reer binu Israa'iil oo ku yidhaahdeen,  
 "Addoonkaaga Ben-hadad wuxuu leeyahay: Fadlan ii oggolow inaan noolaado."  
-Ahaab wuxuu ku jawaabay, "Ma nool yahay weli? Walaalkay buu yahay."
+Axaab wuxuu ku jawaabay, "Ma nool yahay weli? Walaalkay buu yahay."
 
 ## 1 Boqorradii 20:33
 
 Raggu waxay u qaateen inay tahay calaamad wanaagsan oo si degdeg ah ugu jawaabeen, "Haa, Ben-hadad waa walaalkaaga."  
-Ahaab wuxuu yidhi, "Taga oo keena."  
-Markaasaa Ben-hadad soo baxay, oo Ahaab wuxuu ku casuumay inuu fuulo gaadhifardoodka.
+Axaab wuxuu yidhi, "Taga oo keena."  
+Markaasaa Ben-hadad soo baxay, oo Axaab wuxuu ku casuumay inuu fuulo gaadhifardoodka.
 
 ## 1 Boqorradii 20:34
 
-Ben-hadad wuxuu yidhi, "Waxaan soo celin doonaa magaalooyinkii aabbahay kaa qaatay.  
+Ben-hadad wuxuu yidhi, "Waxaan kuu soo celin doonaa magaalooyinkii aabbahay ka qaatay aabbahaa.  
 Waxaad ka dhisan kartaa suuqyo Dimishaq, sidii aabbahay Samaariya ka sameeyey."  
-Ahaab wuxuu yidhi, "Heshiiskan ku salaysan, waan ku sii dayn doonaa."  
+Axaab wuxuu yidhi, "Heshiiskan ku salaysan, waan ku sii dayn doonaa."  
 Markaasuu heshiis la galay oo sii daayay.
 
 ---

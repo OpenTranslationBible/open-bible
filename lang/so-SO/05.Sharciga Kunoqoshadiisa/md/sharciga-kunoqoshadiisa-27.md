@@ -37,7 +37,7 @@ Muuse wuxuu sidoo kale maalintaas dadka ku amray, isagoo leh:
 “Markaad ka gudubtaan Webiga Urdun, qabiilooyinkan waxay istaagi doonaan Buur Gerisiim si ay dadka ugu duceeyaan: Simecoon, Laawi, Yahuudah, Isakaarka, Yuusuf, iyo Benyaamiin.
 
 ## Sharciga Kunoqoshadiisa 27:13
-Oo habaaridda, qabiilooyinkan waxay istaagi doonaan Buur Eebaal: Re'uubeen, Gaad, Aashar, Sebuluun, Daan, iyo Naftaali.
+Oo habaaridda, qabiilooyinkan waxay istaagi doonaan Buur Eebaal: Ruubeen, Gaad, Aashar, Sebuluun, Daan, iyo Naftaali.
 
 ## Sharciga Kunoqoshadiisa 27:14
 Markaasaa reer Laawi waxay ku dhawaaqi doonaan dadka reer binu Israa'iil oo dhan cod dheer:

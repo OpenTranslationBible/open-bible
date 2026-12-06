@@ -4,7 +4,7 @@
 Halkan waxaa ku qoran magacyada wiilashii Israa'iil ee u haajiray Masar iyagoo la socda Yacquub, mid kastana waxaa la socday reerkiisa:
 
 ## Baxniintii 1:2
-Re'uuben, Simecoon, Laawi, iyo Yahuudah;
+Ruubeen, Simecoon, Laawi, iyo Yahuudah;
 
 ## Baxniintii 1:3
 Isakaarka, Sebulun, iyo Benyaamiin;

@@ -2,388 +2,354 @@
 
 ## Yeremyaah 51:1
 
-“Tani waa farriinta Rabbiga ee ku saabsan Baabuloon, iyo dhulka reer Baabuloon, oo uu soo dhiibay Yeremyaah nebi ahaan:
+Rabbigu wuxuu leeyahay: “Bal eega, waxaan Baabuloon iyo dadka Leb-Qamay ku kicin doonaa ruuxa baabbi'iye.
 
 ## Yeremyaah 51:2
 
-“‘Ku dhawaaq oo ku ogeysii quruumaha dhexdooda, kor u qaad calan; ku dhawaaq oo ha qarin, waxaad dhahdaa: “Baabuloon waa la qabsaday, Bel waa la ceebeeyey, Marduk waa la burburiyey; sanamyadeeda waa la ceebeeyey, sanamyadeedana waa la burburiyey.”
+Waxaan Baabuloon u diri doonaa shisheeyayaal haadiya oo dhulkeeda madhiya; waayo, dhinac kasta ayay kaga iman doonaan maalinta masiibadeeda.
 
 ## Yeremyaah 51:3
 
-Waayo, quruun ka timid waqooyi ayaa ku soo kacday; waxay dhulkeeda ka dhigi doontaa cidla, dad badan oo faanaya; dadka deggan waa la eryi doonaa, lab iyo dhedigba.
+Qaansoleyku yuusan qaansadiisa xarig gelin, yuusanna gashan hubkiisa difaaca. Ha u tudhina raggeeda dhallinyarada ah; ciidankeeda oo dhan gebi ahaanba baabbi'iya!
 
 ## Yeremyaah 51:4
 
-“‘Maalmahaas iyo wakhtigaas,’ ayaa Rabbigu leeyahay, ‘codka baalasha guuxaya ayaa laga maqli doonaa dhulka reer Baabuloon, waayo, waxaan ka keenayaa baabbi’in dhulka waqooyi.
+Waxay ku dhici doonaan iyagoo la laayay dalka Kaldaya, iyagoo la mudmuday jidadkeeda.
 
 ## Yeremyaah 51:5
 
-“Baabuloon dadka deggan, dhulka reer Kaldaya, oo sharaftoodii hore baa baaba’day—  
-Hadla, oo waxaad dhahdaan, “Ragga dhallinyarada ah waxaa lagu dilay jidadka, dharkoodana waxaa lagu reebay ceeb.
+Waayo, Israa'iil iyo Yahuudah kama uu tegin Eebbahood, Rabbiga Ciidammada,  
+in kastoo dalkoodu ka buuxo dembi Kan Quduuska ah ee Israa'iil hortiisa.”
 
 ## Yeremyaah 51:6
 
-“‘U diyaar garooba dagaal ka dhanka ah!  
-Dhammaan kuwa qoda ha noqdaan oo ha maraan iyagoo hubaysan.
+Ka carara Baabuloon! Naftiinna badbaadiya!  
+Ha ku baabbi'ina ciqaabteeda. Waayo, kanu waa wakhtiga aargudashada Rabbiga; wuxuu siin doonaa waxay mudan tahay.
 
 ## Yeremyaah 51:7
 
-“‘Maxaad ugu labisataan dhar fiican, adigoo doonaya inaad kala soocnaato?  
-Adiga oo qaata qaanso, gashan koofiyad!  
-Ha u naxin seef; ha celin fallaadhaha!  
-Quruun ka timid waqooyi,  
-Boqor weyn ayaa ka soo bixi doona meelaha fog ee dhulka.
+Baabuloon waxay ahayd koob dahab ah oo ku jira gacanta Rabbiga,  
+oo dhulka oo dhan sakhraamisay.  
+Quruumuhu khamradeeda way cabbeen;  
+sidaas darteed quruumuhu way waaleen.
 
 ## Yeremyaah 51:8
 
-Wuxuu teendhooyinkiisa amarka dhigay,  
-Wuxuu daboolay meelaha kulanka,  
-Wuxuu u kacay iyada, raggeeda dhallinyarada ahna waxay ku dhaceen jidadkeeda.
+Baabuloon si kedis ah ayay u dhacday oo u burburtay.  
+U barooroota;  
+dawo xanuunkeeda u keena; malaha way bogsan kartaa.
 
 ## Yeremyaah 51:9
 
-“‘O qaansada xoogga leh waa la jebin doonaa, kuwa cararayaana waxay ku socon doonaan dhaawac;  
-Waayo, Rabbigu wuxuu go’aamiyey xukun ka dhan ah Baabuloon,  
-Inuu burburiyo dhulka reer Kaldaya;  
-Dhulkaasna wuxuu noqon doonaa cidla, oo aan cidna degganayn.”
+“Waxaan isku daynay inaan Baabuloon bogsiinno, laakiin way bogsan weyday.  
+Ka taga, oo midkeen waliba ha u tago dalkiisa,  
+waayo, xukunkeedu wuxuu gaadhay samada, oo wuxuu kor u kacay ilaa daruuraha.”
 
 ## Yeremyaah 51:10
 
-Adiga oo deggan biyaha badan, hodan ku ah khasnadaha, dhammaadkaagu waa yimid,  
-Qiyaasta baabbi’intaada.
+“Rabbigu wuxuu muujiyey xaqnimadayada; kaalaya,  
+aan Siyoon ka sheegno wixii Rabbiga Eebbeheen ahu sameeyey.”
 
 ## Yeremyaah 51:11
 
-“‘Rabbiga ciidammadu wuxuu ku dhaartay Naftiisa:  
-“Dhab ahaan, waxaan kugu buuxin doonaa dad sida ayax,  
-Iyo dad aad u tiro badan oo codkooda kaa yaabin doona.
+Fallaadhaha afeeya! Kolayaasha fallaadhaha buuxiya!  
+Rabbigu wuxuu kiciyey ruuxa boqorrada reer Meed,  
+waayo, qorshihiisu wuxuu ku wajahan yahay Baabuloon si uu u baabbi'iyo; waayo, taasu waa aargudashada Rabbiga, aargudashada macbudkiisa.
 
 ## Yeremyaah 51:12
 
-Waxaad cuni doontaan, ka dhergi doontaan, oo waxaad ammaanaysaan Rabbiga Eebbe,  
-Waayo, wuxuu idin siiyey waxa qalbigiinnu doonayay.”  
-Wuxuu ballaariyey dhulkiinna,  
-Oo wuxuu idin siiyey xorriyad si aad u ammaantaan magacaaga.
+Calan kor uga taaga derbiyada Baabuloon; ilaalada xoojiya;  
+waardiyayaasha meel dhiga; gaadmada diyaariya.  
+Waayo, Rabbigu wuu qorsheeyey, wuuna sameeyey wixii uu ka sheegay dadka Baabuloon.
 
 ## Yeremyaah 51:13
 
-“‘Waayo, Rabbigu wuxuu leeyahay,  
-“Bal eeg, waxaan difaaci doonaa sababtaada  
-Oo aan aarsan doonaa adiga.  
-Waxaan engejin doonaa baddaheeda oo waxaan ka dhigi doonaa ilahaheeda kuwo qalalan.
+Adiga oo deggan biyo badan agtooda,  
+oo khasnado hodan ku ah,  
+dhammaadkaagii waa yimid;  
+dunta noloshaada waa la gooyey.
 
 ## Yeremyaah 51:14
 
-“‘Baabuloonna waxay noqon doontaa buuro, meel ay ciyayaashu ku nool yihiin, cidla.
+Rabbiga Ciidammadu wuxuu ku dhaartay naftiisa: “Hubaal waxaan kaa buuxin doonaa rag sida ayax oo kale, oo waxay kugu dul qaylin doonaan guul.”
 
 ## Yeremyaah 51:15
 
-Sida tuulooyin aan la degganayn, dhul qalalan iyo lamadegaan.
+Isagu waa kii dhulka ku sameeyey xooggiisa, oo dunida ku taagay xigmaddiisa, oo samooyinka ku kala bixiyey waxgarashadiisa.
 
 ## Yeremyaah 51:16
 
-“‘Waxaan ka eryi doonaa iyada kuwa ku faraxsan xooggeeda,  
-Dadkeeduna waxay ku cuslaan doonaan nacasnimo;  
-Saraakiisheeda iyo raggeeda caqliga leh waxay noqon doonaan nacasyo.
+Markuu hadlo, biyaha samooyinka ayaa guuxa,  
+oo wuxuu daruuraha ka soo kiciyaa darafyada dhulka.  
+Wuxuu roobka la soo diraa hillaac, oo dabaysha ayuu ka soo bixiyaa bakhaarradiisa.
 
 ## Yeremyaah 51:17
 
-Markaasaan shisheeye ka dul dhigi doonaa,  
-Oo kuwa sharka leh waxay ku dhex jiri doonaan;  
-Waxaan dhamayn doonaa xumaantooda,  
-Codkooda heesahoodana mar dambe lama maqli doono.
+Nin kastaa waa doqon,  
+aqoon la'aan ah; dahabtume kastaa sanamyadiisa ayaa ceebeeya,  
+waayo, sanamyadiisa la shubay waa been,  
+oo neef kuma jirto.
 
 ## Yeremyaah 51:18
 
-Waxaan ka dhigi doonaa Baabuloon mid ay qoolleydu leedahay,  
-Iyo balliyo biyo ah,  
-Waxaan ku xaaqi doonaa xaaqin baabbi’in ah,’  
-Ayaa Rabbiga ciidammadu leeyahay.
+Waa wax aan waxba tarin, oo lagu qoslo;  
+wakhtiga ciqaabtooda  
+way baabbi'i doonaan.
 
 ## Yeremyaah 51:19
 
-“‘Badda ayaa ku soo kacday Baabuloon;  
-Waxay ku daboolan tahay hirarkeeda guuxa leh.
+Qaybta Yacquub lama mid aha kuwan; waayo, isagu waa Abuuraha wax walba,  
+oo ay ku jirto qabiilka dhaxalkiisa; Rabbiga Ciidammada waa magiciisa.
 
 ## Yeremyaah 51:20
 
-“‘“Ka bax dhexdeeda, dadkayga!  
-Oo mid kasta ha badbaadiyo naftiisa cadhada daran ee Rabbiga.
+“Waxaad tahay budhkayga dagaalka, hubkayga dagaalka.  
+Adiga ayaan quruumaha ku burburiyaa; adiga ayaan boqortooyooyinka ku baabbi'iyaa.
 
 ## Yeremyaah 51:21
 
-“‘Kor u qaad calan derbiyada Baabuloon!  
-Adkee ilaalinta,  
-Meelaha korjoogtada,  
-Dir safiirada,  
-Ha joogsan!  
-Kordhi fardaha,  
-Fuul fardaha!  
-Ururi kuwa xoogga leh!
+Adiga ayaan ku burburiyaa faraska iyo kan fuushan;  
+adiga ayaan ku burburiyaa gaadhifardoodka iyo kan wada.
 
 ## Yeremyaah 51:22
 
-“‘Dir qaansoleyda!  
-Degdeg oo isku diyaari inaad ka hortagto iyada hareeraheeda;  
-Midna ha baxsan!  
-U abaalmari iyada sida ay u shaqaysay;  
-U samee iyada sida saxda ah sida ay u samaysay.
+Adiga ayaan ku burburiyaa nin iyo naag;  
+adiga ayaan ku burburiyaa oday iyo wiil yar;  
+adiga ayaan ku burburiyaa nin dhallinyaro ah iyo gabadh bikrad ah.
 
 ## Yeremyaah 51:23
 
-“‘Gooy neefta gacanteeda fidsan;  
-Rabbigu ha soo celiyo xumaanteeda iyada.
+Adiga ayaan ku burburiyaa adhijirka iyo adhigiisa; adiga ayaan ku burburiyaa beeraleyda iyo dibiyadiisa;  
+adiga ayaan ku burburiyaa taliyayaasha iyo saraakiisha.
 
 ## Yeremyaah 51:24
 
-“‘Waxaan kala firdhin doonaa wiilasheeda iyo gabdhaheeda  
-Dadka dhammaan afarta geesood;  
-Waxaan siin doonaa Baabuloon  
-Cudur qalbiga, murugo, iyo baroor.
+Indhihiinna hortooda ayaan Baabuloon iyo dadka Kaldaya deggan oo dhan uga abaalmarin doonaa sharkii ay ku sameeyeen Siyoon,”  
+ayaa Rabbigu leeyahay.
 
 ## Yeremyaah 51:25
 
-“‘Waxaan kaa soo horjeedaa, O buurta baabbi’isa,  
-Ka baabbi’isa dhulka oo dhan,” ayaa Rabbigu leeyahay;  
-“Waxaan gacantayda ku fidin doonaa adiga,  
-Oo waxaan kugu rogi doonaa buur gubanaysa.
+“Bal eeg, waan kaa soo horjeedaa, buurta baabbi'isayay,  
+adigoo baabbi'iya dhulka oo dhan,  
+ayaa Rabbigu leeyahay. Gacantayda ayaan kugu fidin doonaa;  
+waxaan kaa soo rogrogi doonaa dhagaxyada sare, oo waxaan kaa dhigi doonaa buur gubatay.
 
 ## Yeremyaah 51:26
 
-Markaas dhagax lagama qaadan doono  
-Adiga xusuus ahaan,  
-Mana lagu kicin doono mar kale,  
-Waayo, waxaan ka dhigi doonaa Baabuloon cidla weligeed ah.”
+Qofna kaama qaadan doono dhagax geeseed ama dhagax aasaaseed,  
+waayo, weligaa waxaad ahaan doontaa cidla,” ayaa Rabbigu leeyahay.
 
 ## Yeremyaah 51:27
 
-“Kor u qaad calan dhulka!  
-Ku afuuf buun quruumaha dhexdooda!  
-U diyaarso quruumaha dagaal ka dhan ah iyada!  
-U yeedha boqortooyooyinka, reer Aram, reer Gebal,  
-Reer Amoon, iyo reer Moo’aab, ka dhanka ah iyada,  
-Dadkii whobbeth iyo Thammuz,  
-Ka dhanka ah iyada, quruumaha dhammaan wejiga dhulka.
+“Calan kor uga taaga dhulka!  
+Buunka geeska wanka ku afuufa quruumaha dhexdooda! Quruumaha u diyaariya inay la dagaallamaan.  
+Boqortooyooyinka ugu yeedha inay ku kacaan—Ararat,  
+Minni, iyo Ashkenaz.  
+Madax ciidan u magacaaba inuu ku kaco;  
+fardo u soo kexeeya sida ayax raxan raxan ah.
 
 ## Yeremyaah 51:28
 
-“‘Haa, isu geeya boqortooyooyinka Ararat, Minni, iyo Ashkenaz ka dhanka ah iyada;  
-U magacaaba qaansoleyda ka dhanka ah iyada;  
-Bixi amarka in la burburiyo!  
-Dir fardaha, dhaqaaji!  
-Kaca, dagaalyahanno, oo isku duub ceebaheeda!
+Quruumaha u diyaariya inay la dagaallamaan—boqorrada reer Meed,  
+taliyayaashooda iyo saraakiishooda oo dhan,  
+iyo dalalka ay xukumaan oo dhan.
 
 ## Yeremyaah 51:29
 
-“‘Rabbigu wuxuu kiciyey ruuxa boqorrada reer Meed;  
-Dhul fog ayay ka yimaadeen, oo waxaan ka dhigi doonaa inay ku kacaan iyada;  
-Qofna ma tixgelin doono lacagta, mana ku farxi doonaan dahabka.
+Dhulku wuu gariiraa oo wuu xanuunsadaa, waayo, qorshayaasha Rabbigu ka leeyahay Baabuloon way taagan yihiin: in dalka Baabuloon laga dhigo cidla  
+aan cidi degganayn.
 
 ## Yeremyaah 51:30
 
-Qaansahooda waxay dili doonaan ragga dhallinyarada ah;  
-Waxay u naxariisan doonaan midhaha uurka;  
-Indhahoodu ma u naxariisan doonaan carruurta.
+Dagaalyahannadii Baabuloon dagaalkii way joojiyeen; waxay ku fadhiyaan qalcadahooda.  
+Xooggoodii waa dhammaaday; waxay noqdeen sida dumar. Guryaha Baabuloon dab baa la qabadsiiyey, oo qataarada albaabbadeedana waa la jebiyey.
 
 ## Yeremyaah 51:31
 
-“‘Baabuloonna waxay noqon doontaa buuro ku yaal dhulka cidla ah,  
-Dhul cidlo ah iyo dhibaato quruumaha.
+Orodyahan baa ka hor yimaada orodyahan kale, oo farriimiye baa farriimiye kale daba socda,  
+si ay boqorka Baabuloon ugu sheegaan in magaaladiisii laga qabsaday dhinac ilaa dhinac.
 
 ## Yeremyaah 51:32
 
-Badda ayaa ku soo kacday Baabuloon;  
-Waxay ku daboolan tahay hirarkeeda guuxa leh.
+Meelaha webiga laga gudbo waa la qabsaday,  
+dhulka dhiiqada leh dab baa la qabadsiiyey, askartiina way argagaxeen.”
 
 ## Yeremyaah 51:33
 
-“‘Magaalooyinkeeda waxay noqdeen cidla,  
-Dhul qalalan iyo lamadegaan, dhul aan qofna degganayn,  
-Mana jiro qof bani’aadam ah oo dhex mara.
+Waayo, Rabbiga Ciidammada, Eebbaha Israa'iil,  
+wuxuu leeyahay: “Gabadha Baabuloon waxay la mid tahay goob wax lagu tumo wakhtiga la tumanayo.  
+Wax yar dabadeed wakhtiga goosashadeeda ayaa iman doona.”
 
 ## Yeremyaah 51:34
 
-“‘Waxaan ciqaabi doonaa Bel ee Baabuloon,  
-Waxaan soo saari doonaa sanamka la xardhay ee Marduk, iyo wadaaddada sanamyada,  
-Iyo kuwa iyaga caabuda waqti isku mid ah,  
-Si ay u noqdaan nacasnimo iyo prey la qabsaday.
+“Nebukadnesar boqorka Baabuloon wuu i cunay;  
+wuu i burburiyey. Wuxuu iga dhigay weel madhan;  
+wuxuu ii liqay sida bahal badeed oo kale;  
+calooshiisa ayuu ka buuxiyey cuntooyinkayga macaan, dabadeedna wuu i soo mantagay.
 
 ## Yeremyaah 51:35
 
-“‘Adiga oo deggan biyaha badan, hodan ku ah khasnadaha,  
-Dhammaadkaagu waa yimid, qiyaasta baabbi’intaada.
+Dulmiga lagu sameeyey aniga iyo jidhkayga ha ku dhaco Baabuloon,” ayaa kan Siyoon deggan leeyahay.  
+“Dhiiggaygu ha ku dhaco dadka Kaldaya deggan,” ayaa Yeruusaalem leedahay.
 
 ## Yeremyaah 51:36
 
-“‘Rabbigu wuxuu hadlay:  
-“Dhab ahaan, waxaan kugu buuxin doonaa rag  
-Sida ayax, oo waxay kugu qaadi doonaan qaylo dagaal  
-Kaaga soo horjeeda.
+Sidaas darteed Rabbigu wuxuu leeyahay:  
+“Bal eeg,  
+dacwaddaada waan kuu doodi doonaa, oo adiga aawadaa ayaan u aarsan doonaa;  
+baddeeda waan engejin doonaa, ilaheedana waan qallajin doonaa.
 
 ## Yeremyaah 51:37
 
-“‘Waxay kugu qaadi doonaan qaylo kaaga soo horjeeda,  
-Sida mid kor u qaada qaylo dagaal oo hanjabaad ah buuraha;  
-Waayo, Rabbigu wuxuu ku qaaday  
-Oo wuxuu kugu dhibay codka fallaadhihiisa.
+Baabuloon waxay noqon doontaa raso burbur ah,  
+hoyga dawacooyinka,  
+wax laga argagaxo oo lagu jees jeeso,  
+oo aan cidi degganayn.
 
 ## Yeremyaah 51:38
 
-“‘Laakiin raggeeda dhallinyarada ah waxay ku dhici doonaan jidadkeeda,  
-Dhammaan dagaalyahannadeedana waa la baabbi’in doonaa maalintaas,’  
-Ayaa Rabbigu leeyahay.
+Waxay wada ciyi doonaan sida libaaxyo dhallinyaro ah;  
+waxay u guuxi doonaan sida ilmo libaax.
 
 ## Yeremyaah 51:39
 
-“‘Bal eeg, waxaan kaa soo horjeedaa, adiga oo kibirsan,’  
-Ayaa Rabbiga Eebbe ee ciidammadu leeyahay,  
-“Waayo, maalintaadu waa timid, wakhtiga aan kugu ciqaabi doono.
+Intay kulayl la ololayaan, ayaan diyaafad u dhigi doonaa,  
+waanan sakhraamin doonaa si ay u reyreeyaan;  
+markaas waxay seexan doonaan hurdo weligeed ah oo marnaba ma toosi doonaan, ayaa Rabbigu leeyahay.
 
 ## Yeremyaah 51:40
 
-Kibirsanuhu wuxuu ku turunturoon doonaa oo dhici doonaa  
-Iyadoo aan cidna kicin,  
-Oo waxaan dab qabadsiin doonaa magaalooyinkiisa,  
-Waxayna gubi doonaan.
+Waxaan u soo dejin doonaa sida wan yaryar oo la gowracayo,  
+sida wanan iyo orgiyo.
 
 ## Yeremyaah 51:41
 
-“‘“Waxaan keeni doonaa aarsasho;  
-Ma muujin doono naxariis;  
-Indhahooda ayaa leh iftiin shaydaani ah marka la fulinayo.’”
+Sidee Sheeshak loo qabsaday!  
+Ammaanta dhulka oo dhan waa la qabsaday.  
+Sidee Baabuloon uga noqotay wax laga argagaxo quruumaha dhexdooda!
 
 ## Yeremyaah 51:42
 
-“‘Isku diyaariya Baabuloon dhinac kasta,  
-Dhammaan kuwa qaata qaanso, ku toogta iyada;  
-Ha u naxin fallaadhihiinna!  
-Waayo, waxay ku dembaabtay Rabbiga.
+Baddu waxay ka soo kacday Baabuloon dusheeda;  
+waxaa daboolay hirar rabshad badan.
 
 ## Yeremyaah 51:43
 
-“‘Bal eeg, Rabbigu wuxuu ku soo dejinayaa iyada kuwa kacaya sida dabaysha waqooyi;  
-Waxayna ku eryi doonaan iyada sida duufaanta.
+Magaalooyinkeedu waxay noqdeen cidla, dhul qallalan oo oomane ah, dhul aan qofna degganayn,  
+oo aan bini-aadamna dhex marin.
 
 ## Yeremyaah 51:44
 
-Albaabada sare iyo baararka naxaasta ah waa la burburin doonaa!  
-Boqorka iyo amiirradu waxay fadhiisan doonaan halkaas iyagoo ceeboobay;  
-Way isku xiran doonaan oo derbiyada fuuli doonaan,  
-Laakiin waxaan dab qabadsiin doonaa gadhahooda,  
-Waxayna gubi doonaan.”
+Waxaan ciqaabi doonaa Bel ee Baabuloon.  
+Waxaan ka soo mantajin doonaa wixii uu liqay.  
+Quruumuhu mar dambe isaga uma soo qulquli doonaan;  
+xataa derbiga Baabuloon wuu dhici doonaa.
 
 ## Yeremyaah 51:45
 
-“‘“Ka bax dhexdeeda, dadkayga!  
-Mid kasta ha badbaadiyo naftiisa cadhada daran ee Rabbiga.
+Ka soo baxa dhexdeeda, dadkaygiiyow!  
+Midkiin waliba naftiisa ha ka badbaadiyo cadhada kulul ee Rabbiga.
 
 ## Yeremyaah 51:46
 
-“‘Dhegta u dhigo oo ii kaalay;  
-Dhagayso, oo noloshaada waa la badbaadin doonaa.
+Qalbigiinnu yuusan taag darnaan, hana cabsanina marka war xan ah dhulka laga maqlo;  
+waayo, xan baa sannad iman doonta—dabadeedna mid kale sannadka xiga—oo ku saabsan dulmi dhulka ka dhacaya iyo taliye taliye kale ku kacay.
 
 ## Yeremyaah 51:47
 
-Bal eeg, waxaan kicin doonaa oo ku soo dejin doonaa Baabuloon  
-Shir weyn oo quruumo ka timid dhulka waqooyi—
+Sidaas darteed, bal eeg, waxaa iman doona maalmo aan ciqaabi doono sanamyada Baabuloon.  
+Dalkeeda oo dhan waa ceeboobi doonaa, oo kuwa laga laayay oo dhammu waxay ku dhex dhici doonaan.
 
 ## Yeremyaah 51:48
 
-Waxay ka dhigi doonaan xeradooda iyada ka gees ah;  
-Waxay yeelan doonaan derbi iyo ramp, oo waxay ku toogan doonaan iyada fallaadhaha dhulka ka soo.
+Markaas samada iyo dhulka iyo waxa ku jira oo dhammu waxay farxad ugu qaylin doonaan Baabuloon, waayo, baabbi'iyayaal waqooyi ka yimid ayaa ku soo duuli doona,”  
+ayaa Rabbigu leeyahay.
 
 ## Yeremyaah 51:49
 
-Waxay kor u qaadi doonaan ramp,  
-Waxay dhisi doonaan derbi,  
-Waxay ku geli doonaan iyada albaabadeeda,  
-Sida rag ku soo duulaya magaalo.
+“Baabuloon waa inay dhacdaa kuwa Israa'iil laga laayay aawadood,  
+sida kuwa dhulka oo dhan laga laayay ay Baabuloon aawadeed u dhaceen.
 
 ## Yeremyaah 51:50
 
-Laakiin waa la qabsan doonaa, fallaadhahooda lama celin doono,  
-Xadhkaha qaansada waa la jebin doonaa,  
-Waayo, Rabbigu waa Eebbe ee abaalmarin;  
-Wuxuu ku abaalmarin doonaa si buuxda.
+Kuwiinna seefta ka baxsaday, taga oo ha raagina!  
+Meel fog ka xusuusta Rabbiga,  
+oo Yeruusaalem maskaxdiinna ha ku soo dhacdo.”
 
 ## Yeremyaah 51:51
 
-“‘Bal eeg, waxaan kicinayaa iyaga ka gees ah  
-Reer Meed, kuwa aan tixgelin lacagta;  
-Dahabka, kuma farxaan.
+“Waan ceeboobnay, waayo, cay baan maqallay;  
+fadeexo ayaa wejiyadayada daboolay,  
+waayo, shisheeyayaal ayaa galay meelaha quduuska ah ee guriga Rabbiga.”
 
 ## Yeremyaah 51:52
 
-Qaansahooda waxay dili doonaan ragga dhallinyarada ah;  
-Waxay u naxariisan doonaan midhaha uurka;  
-Indhahoodu ma u naxariisan doonaan carruurta.
+“Sidaas darteed, bal eeg, waxaa iman doona maalmo,”  
+ayaa Rabbigu leeyahay, “markaan ciqaabi doono sanamyadeeda,  
+oo dalkeeda oo dhan kuwa la dhaawacay way taahi doonaan.
 
 ## Yeremyaah 51:53
 
-“‘Baabuloonna waxay noqon doontaa buuro ku yaal lamadegaan,  
-Dhul qalalan iyo lamadegaan,  
-Dhul aan qofna ku noolayn ama dhex mara.
+Xataa haddii Baabuloon samada u fuusho oo ay xoojiso qalcaddeeda sare,  
+baabbi'iyayaasha aan diro ayaa ku soo duuli doona,” ayaa Rabbigu leeyahay.
 
 ## Yeremyaah 51:54
 
-“‘Waxaan abaalmarin doonaa Baabuloon iyo dhammaan dadka deggan Kaldaya  
-Dhammaan xumaantooda ay ku sameeyeen Siyoon hortiisa,’  
-Ayaa Rabbigu leeyahay.
+“Dhawaaqa qaylo ayaa ka imanaya Baabuloon,  
+dhawaaqa burbur weyn ayaa ka imanaya dalka Kaldaya!
 
 ## Yeremyaah 51:55
 
-Adiga oo ka baxsaday seefta reer Kaldaya,  
-U bax si aad u degto iyaga,  
-Oo ku aasi dhulka dharkaaga,  
-Ka qari wejiga dulmiga.
+Waayo, Rabbigu wuu baabbi'in doonaa Baabuloon;  
+codkeeda weyn ayuu aamusin doonaa.  
+Hirarku waxay u guuxi doonaan sida biyo badan;  
+sanqadha codadkoodu way dhawaaqi doontaa.
 
 ## Yeremyaah 51:56
 
-Waayo, Rabbigu wuxuu u magacaabay maalin  
-Aarsasho—Wuxuu u cadhooday Baabuloon;  
-Awoodda kuwa la dilayna waxay ku dhici doontaa dhexdeeda.
+Waayo, baabbi'iye ayaa ku soo socda iyada—Baabuloon.  
+Dagaalyahannadeeda waa la qabsan doonaa, qaansooyinkoodana waa la jejebin doonaa,  
+waayo, Rabbigu waa Eebbe abaalmariya; si buuxda ayuu u bixin doonaa.
 
 ## Yeremyaah 51:57
 
-Dhulka oo dhan ayaa gariiri doona codka dhicitaankeeda,  
-Codka qaylo, codka guux;  
-“Waayo, codkeedu wuxuu u dhawaaqay sida badda;  
-Waayo, waxay u hadashay sida masduulaag,  
-Iyadoo ku qaylinaysa Siyoon,  
-Hanjabaad ku tuuraysa, si daran u kicisa codkeeda.
+Amiirradeeda iyo raggeeda xigmadda leh waan sakhraamin doonaa,  
+iyo taliyayaasheeda, saraakiisheeda,  
+iyo dagaalyahannadeeda.  
+Markaas waxay seexan doonaan hurdo weligeed ah oo ma toosi doonaan,”  
+ayaa Boqorka leeyahay,  
+kan magiciisu yahay Rabbiga Ciidammada.
 
 ## Yeremyaah 51:58
 
-Sidaa darteed kuwa Rabbigu dilay waxay ku dhici doonaan maalintaas  
-Laga soo bilaabo dhamaadka dhulka ilaa dhamaadka kale;  
-Lama barooran doono,  
-Mana la ururin doono, Mana la aasi doono;  
-Waxay noqon doonaan saxaro dhulka.
+Rabbiga Ciidammadu wuxuu leeyahay: “Derbiyada waaweyn ee Baabuloon waa la simi doonaa dhulka,  
+albaabbadeeda dhaadheerna dab baa gubi doona.  
+Sidaas darteed hawsha dadku waxba ma noqon doonto;  
+quruumuhu waxay isku daalin doonaan inay ololka shidaal u noqdaan.”
 
 ## Yeremyaah 51:59
 
-“Intaa waxaa dheer, eraygii Yeremyaah nebigii ku amray Seraayaah ina Neriyaah, ina Mahseiyaah, markuu la socday Sedekiyaah boqorkii Yahuudah Baabuloon sannadkii afraad ee boqornimadiisa:
+Kanu waa erayga Yeremyaah nebigu siiyey Seraayaah ina Neriyaah, ina Maxseyaah, oo ahaa sarkaalka sahayda, markuu Boqor Sidqiyaah oo Yahuudah la tegay Baabuloon sannadkii afraad ee boqornimadii Sidqiyaah.
 
 ## Yeremyaah 51:60
 
-Waayo, sidaas ayaa Rabbigu ugu yidhi Yeremyaah: ‘Qaado duub weyn oo ku qor dhammaan erayadii aan ka hadlay Baabuloon iyo dhammaan quruumaha, laga bilaabo maalintii aan ugu horreysay ka hadlay iyaga, ilaa maanta.’
+Yeremyaah wuxuu duub keliya ku qoray masiibada oo dhan ee ku dhici doonta Baabuloon—erayadan oo dhan oo laga qoray Baabuloon.
 
 ## Yeremyaah 51:61
 
-Intaa waxaa dheer, ku xidh dhagax oo ku tuur Webiga Yuufraadis,
+Markaas Yeremyaah wuxuu Seraayaah ku yidhi, “Markaad Baabuloon gaadhid, hubi inaad erayadan oo dhan cod dheer ku akhrido,
 
 ## Yeremyaah 51:62
 
-oo waxaad dhahdaa, “Sidaas ayaa Baabuloon u degi doontaa oo aan mar kale u kici doonin, sababta masiibada aan ku keenayo iyada.  
-Haddii ay ku weydiiyaan, ‘Maxaad sidaas u samaysay?’ markaas waxaad ku tidhaahdaa iyaga, ‘Waayo, Rabbigu wuxuu hadlay oo ballan qaaday inuu sameeyo waxyaalahan.’
+oo waxaad tidhaahdaa, ‘Rabbiyow, waxaad ballan qaaday inaad meeshan baabbi'iso si aan waxba ku hadhin—dad iyo xoolo midna.  
+Hubaal weligeed cidla ayay ahaan doontaa.’
 
 ## Yeremyaah 51:63
 
-“Markaad dhammaysato akhrinta duubkan, ku xidh dhagax oo ku tuur Webiga Yuufraadis,
+Markaad dhammaysato akhrinta duubkan, dhagax ku xidh oo ku tuur Webiga Yuufraadis,
 
 ## Yeremyaah 51:64
 
-oo waxaad dhahdaa, ‘Sidaas ayaa Baabuloon u degi doontaa oo aan mar kale u kici doonin  
-Sababta masiibada aan ku keenayo iyada,’”
-
-Ayaa Rabbigu leeyahay.
+oo waxaad tidhaahdaa, ‘Sidaas oo kale ayaa Baabuloon u degi doontaa oo aanay mar dambe u kici doonin masiibada aan ku soo dejin doono aawadeed.  
+Dadkeeduna way daali doonaan.’”  
+Halkan waxay ku dhammaanayaan erayadii Yeremyaah.

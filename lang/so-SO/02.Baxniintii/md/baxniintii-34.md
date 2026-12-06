@@ -16,7 +16,7 @@ Sidaas daraaddeed Muuse wuxuu qoday laba loox oo dhagax ah sida kuwii hore, wuxu
 Eebbe wuxuu ku soo degay daruurta oo wuxuu la istaagay isaga, wuxuuna ku dhawaaqay magaca Eebbe.
 
 ## Baxniintii 34:6
-Eebbe wuxuu hortiisa maray oo ku dhawaaqay, “Eebbe, Eebbe Eebbe, naxariis iyo deeq leh, gaabis u ah xanaaqa, oo hodan ku ah jacaylka joogtada ah iyo runta,
+Eebbe wuxuu hortiisa maray oo ku dhawaaqay, “Rabbiga, Rabbiga Ilaaha ah, naxariis iyo deeq leh, gaabis u ah xanaaqa, oo hodan ku ah jacaylka joogtada ah iyo runta,
 
 ## Baxniintii 34:7
 oo jacaylka u hayaan kumanyaal, oo dembiga, xadgudubka, iyo dembiga cafiya. Si kastaba ha ahaatee, ma dhaafi doono kuwa dembi leh oo aan la ciqaabin, isagoo dembiga aabayaashood ku soo booqanaya carruurta iyo carruurta carruurtooda ilaa saddex iyo afar jiil.”

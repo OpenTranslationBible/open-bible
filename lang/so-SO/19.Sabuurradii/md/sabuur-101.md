@@ -10,18 +10,12 @@
 ## Sabuurka 101:2
 
 > Waxaan ku dadaali doonaa inaan raaco jidka daacadnimada.  
-> Goorma ayaad i soo booqan doontaa?
-
----
-
+> Goorma ayaad i soo booqan doontaa?  
 > Waxaan ku dhex socon doonaa hoolalka gurigayga qalbi daacad ah.
 
 ## Sabuurka 101:3
 
-> Wax aan qiimo lahayn ma hor dhigi doono indhahayga;
-
----
-
+> Wax aan qiimo lahayn ma hor dhigi doono indhahayga;  
 > Waxaan necbahay falalka kuwa leexda;  
 > Iima dhegi doonaan.
 

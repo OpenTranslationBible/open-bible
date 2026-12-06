@@ -194,10 +194,7 @@ Waayo, reer Laawi waxay ahaayeen kuwo ka taxaddar badan inay quduus yeeshaan naf
 
 ## 2 Taariikhdii 29:35
 
-Waxaa kale oo jiray qurbaanno badan oo la gubo oo leh baruurtii qurbaannadii nabadda iyo cabitaannadii qurbaannadii la gubo.
-
----
-
+Waxaa kale oo jiray qurbaanno badan oo la gubo oo leh baruurtii qurbaannadii nabadda iyo cabitaannadii qurbaannadii la gubo.  
 Sidaas daraaddeed, adeegii guriga Eebbe waa la soo celiyey.
 
 ## 2 Taariikhdii 29:36

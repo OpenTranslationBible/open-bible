@@ -11,7 +11,7 @@ Sidaas daraaddeed Axasyaah, wiilkii Yehooraam, boqorkii Yahuudah, ayaa boqor noq
 ## 2 Taariikhdii 22:2
 
 Axasyaah wuxuu jiray labaatan iyo laba sannadood markuu boqortooyada bilaabay, wuxuuna Yeruusaalem boqor ka ahaa hal sano.  
-Hooyadiis waxay ahayd Caṭalyaah, oo ka soo jeedda Omrii.
+Hooyadiis waxay ahayd Cataalyaah, oo ka soo jeedda Omrii.
 
 ---
 
@@ -72,7 +72,7 @@ Sidaas daraaddeed reer Axasyaah midkoodna ma hayn awoodda boqortooyada.
 
 ## 2 Taariikhdii 22:10
 
-Markii Caṭalyaah, hooyadii Axasyaah, ay ogaatey in wiilkeedii dhintay,  
+Markii Cataalyaah, hooyadii Axasyaah, ay ogaatey in wiilkeedii dhintay,  
 way kacday oo waxay baabi'isay dhammaan carruurtii boqortooyada reer Yahuudah.
 
 ---
@@ -83,11 +83,11 @@ Laakiin Yehooshaabeed, gabadhii boqorka, ayaa qaaday Yo'aash ina Axasyaah
 oo ka xaday wiilashii boqorka oo la dilayey,  
 oo isaga iyo naas-nuujiyihiisii waxay ku qariyeen qolka jiifka.  
 Sidaas daraaddeed Yehooshaabeed, oo ahayd gabadhii Boqor Yehooraam iyo naagtii Yehooyaada wadaadka (waayo, waxay ahayd walaashii Axasyaah),  
-ayaa isaga ka qarisay Caṭalyaah si aysan u dilin.
+ayaa isaga ka qarisay Cataalyaah si aysan u dilin.
 
 ---
 
 ## 2 Taariikhdii 22:12
 
 Isaguna wuxuu la qarsanaa iyaga guriga Eebbe lix sannadood,  
-intii Caṭalyaah ka talinaysay dalka.
+intii Cataalyaah ka talinaysay dalka.

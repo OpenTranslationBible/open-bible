@@ -133,7 +133,7 @@ Sidaas daraaddeed Fircoon boqorka Masar wuxuu u yahay dhammaan kuwa ku tiirsan i
 Laakiin haddaad igu tidhaahdaan, "Waxaan ku tiirsannahay Eebbe Ilaaheenna,"  
 ma aha isaga oo meelihii sarsare iyo meelihii allabariga Xisqiyaah ka qaaday,  
 oo ku yidhi Yahuudah iyo Yeruusaalem,  
-“Waxaad ku caabudaysaan allabari hortiisa oo ku yaal Yeruusaalem”?
+“Waa inaad ku caabuddaan meeshan allabariga hortiisa oo Yeruusaalem ku taal”?
 
 ## 2 Boqorradii 18:23
 

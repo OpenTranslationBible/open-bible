@@ -25,9 +25,6 @@ Adeegyadii boqorka ayaa ku jawaabay, “Haamaan ayaa taagan barxadda.” Boqorki
 ## Ester 6:6
 
 Markii Haamaan soo galay, boqorkii wuxuu weyddiiyey, “Maxaa loo qabanayaa ninka boqorku doonayo inuu sharfo?”
-
----
-
 Haamaan wuxuu isagii isku yidhi, “Boqorku yaa ka badan aniga oo uu doonayo inuu sharfo?”
 
 ## Ester 6:7
@@ -59,10 +56,7 @@ Kadibna, Mordecai wuxuu ku noqday albaabka boqorka, laakiin Haamaan wuxuu gurigi
 ## Ester 6:13
 
 Haamaan wuxuu u sheegay Zeresh naagtiisa iyo saaxiibbadiis oo dhan wax walba oo ku dhacay isaga.
-
----
-
-Raggiisii caqliga lahaa iyo naagtiisii Zeresh waxay ku yidhaahdeen isaga, “Haddii Mordecai, kaasoo aad horay ugu bilaabatay inaad hoos u dhacdo, uu yahay asal Yuhuudi ah, ma adkaan doontid isaga, laakiin hubaal waxaad ku dhici doontaa halaag.”
+Raggiisii caqliga lahaa iyo naagtiisii Zeresh waxay ku yidhaahdeen isaga, “Haddii Mordecai, kaasoo aad hortiisa ku bilowday inaad dhacdo, uu yahay asal Yuhuudi ah, ma adkaan doontid isaga, laakiin hubaal waxaad ku dhici doontaa halaag.”
 
 ## Ester 6:14
 
