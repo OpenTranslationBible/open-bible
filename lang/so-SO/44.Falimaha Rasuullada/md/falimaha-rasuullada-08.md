@@ -162,7 +162,7 @@ Markay jidka sii socdeen, waxay yimaadeen biyo, sarkaalkii wuxuu yidhi, “Eeg, 
 
 ## Falimaha Rasuullada 8:37
 
-[Aayaddan waxaa dhaqameed ahaan lagu daray qaar ka mid ah qoraallada: "Filibos wuxuu yidhi, 'Haddii aad qalbigaaga oo dhan rumaysato, waad samayn kartaa.' Isaguna wuxuu ku jawaabay, 'Waxaan rumaysanahay in Ciise Masiix uu yahay Wiilka Eebbe.'"]
+[Filibos wuxuu yidhi, “Haddii aad qalbigaaga oo dhan ku rumaysato, waad baabtiisan kartaa.” Isaguna wuxuu ugu jawaabay, “Waxaan rumaysanahay in Ciise Masiix yahay Wiilka Eebbe.”]
 
 ## Falimaha Rasuullada 8:38
 

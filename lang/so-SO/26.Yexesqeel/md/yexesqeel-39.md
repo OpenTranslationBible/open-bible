@@ -2,7 +2,7 @@
 
 ## Xeseki'eel 39:1
 
-“Adiga, inaadanaha ah, wax sii sheeg oo ka gees ah Goog oo dheh: ‘Kanu waa waxa Sayidka Eebbe leh: Bal eeg, waxaan kaa soo horjeedaa, Goog, amiirka madaxda ah ee Meshek iyo Tubal.
+“Adiga, wiilka aadanahow, wax sii sheeg oo ka gees ah Goog oo dheh: ‘Kanu waa waxa Sayidka Eebbe leeyahay: Bal eeg, waxaan kaa soo horjeedaa, Goog, amiirka sare ee Meshek iyo Tubal.
 
 ## Xeseki'eel 39:2
 

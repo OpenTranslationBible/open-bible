@@ -118,7 +118,7 @@ Waxay qaadeen dhammaan hantidoodii iyo carruurtoodii yaryar iyo naagahoodii, iya
 
 ## Bilowgii 34:30
 
-Markaasaa Yacquub wuxuu ku yidhi Simecoon iyo Laawi, “Waxaad igu keenteen dhibaato adigoo iga dhigtay mid nacayb leh dadka dalka deggan, Kana'aaniyiinta iyo Fereesiiyiinta. Waxaan nahay tiro yar, oo haddii ay isugu yimaadaan inay igu soo weeraraan oo i weeraraan, aniga iyo reerkeyga waa la baabbi'in doonaa.”
+Markaasaa Yacquub wuxuu ku yidhi Simecoon iyo Laawi, “Waxaad igu keenteen dhibaato adigoo iga dhigtay mid nacayb leh dadka dalka deggan, Kancaaniyiinta iyo Fereesiiyiinta. Waxaan nahay tiro yar, oo haddii ay isugu yimaadaan inay igu soo weeraraan oo i weeraraan, aniga iyo reerkeyga waa la baabbi'in doonaa.”
 
 ## Bilowgii 34:31
 

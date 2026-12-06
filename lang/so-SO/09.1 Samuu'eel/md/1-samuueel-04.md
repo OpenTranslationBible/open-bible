@@ -2,10 +2,7 @@
 
 ## 1 Samuu'eel 4:1
 
-Eraygii Samuu'eelna wuxuu ku faaftay reer binu Israa'iil oo dhan.
-
----
-
+Eraygii Samuu'eelna wuxuu ku faaftay reer binu Israa'iil oo dhan.  
 Haddaba reer binu Israa'iil waxay u baxeen inay la diriraan reer Falastiin. Waxay degeen Ebeenezer, reer Falastiinna waxay degeen Afiiq.
 
 ## 1 Samuu'eel 4:2

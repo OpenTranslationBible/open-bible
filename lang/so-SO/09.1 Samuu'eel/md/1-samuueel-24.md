@@ -26,8 +26,8 @@ Markaasaa Daa'uud kacay oo si dhuumasho ah gooyay geeska khamiiska Saa'uul.
 
 ## 1 Samuu'eel 24:5
 
-Laakiin ka dib, Daa'uud wax farxad ah ma dareemin  
-gooyntii geeska khamiiska Saa'uul.
+Laakiin dabadeed qalbigii Daa'uud ayaa ku canaantay,  
+maxaa yeelay, wuxuu gooyay geeskii khamiiska Saa'uul.
 
 ## 1 Samuu'eel 24:6
 

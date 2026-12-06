@@ -70,7 +70,7 @@ Markaasaa Serubaabel ina Shealti'eel, iyo Yashuuca ina Yosadaaq, wadaadka sare, 
 
 ## Xaggaay 1:13
 
-Markaasaa Xaggaay, farriintii Rabbiga, wuxuu dadka u gudbiyay farriintii Rabbiga, isagoo leh,
+Markaasaa Xaggay, ergadii Rabbiga, wuxuu dadka u gudbiyey farriintii Rabbiga, isagoo leh,
 
 > “‘Anigu waan idinla jiraa,’
 

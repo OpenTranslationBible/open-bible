@@ -29,8 +29,5 @@
 ## Sabuurka 15:5
 
 > Lacagtiisa si dulmi ah uma amaahiyo,  
-> Mana aqbalo laaluush ka dhan ah kuwa aan waxba galabsan.
-
----
-
+> Mana aqbalo laaluush ka dhan ah kuwa aan waxba galabsan.  
 > Kii sidan u noolow, wuu sii jiri doonaa.

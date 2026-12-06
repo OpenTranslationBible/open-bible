@@ -2,10 +2,7 @@
 
 ## Sabuurka 113:1
 
-> Ammaana Eebbe!
-
----
-
+> Ammaana Eebbe!  
 > Ammaana, addoommada Eebbe,  
 > Ammaana magaca Eebbe.
 

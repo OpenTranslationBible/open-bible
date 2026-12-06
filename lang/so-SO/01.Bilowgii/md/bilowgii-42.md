@@ -86,7 +86,7 @@ Waxay isku yidhaahdeen, “Dhab ahaan waxaa naloo ciqaabayaa walaalkeen. Waxaan 
 
 ## Bilowgii 42:22
 
-Re'uuben ayaa ku jawaabay, “Miyaan ku idhi ha ka dembaabina wiilka? Laakiin ma aad dhegaysan! Hadda waxaa loo baahan yahay caddaalad dhiiggiisa.”
+Ruubeen ayaa ku jawaabay, “Miyaan ku idhi ha ka dembaabina wiilka? Laakiin ma aad dhegaysan! Hadda waxaa loo baahan yahay caddaalad dhiiggiisa.”
 
 ## Bilowgii 42:23
 
@@ -146,7 +146,7 @@ Aabbahood Yacquub wuxuu ku yidhi, “Waxaad iga qaaddeen carruurtaydii. Yuusuf m
 
 ## Bilowgii 42:37
 
-Re'uuben wuxuu ku yidhi aabbihiis, “Waxaad dili kartaa labadayda wiil haddii aanan kuu soo celin isaga. I sii isaga, oo waan kuu soo celin doonaa.”
+Ruubeen wuxuu ku yidhi aabbihiis, “Waxaad dili kartaa labadayda wiil haddii aanan kuu soo celin isaga. I sii isaga, oo waan kuu soo celin doonaa.”
 
 ## Bilowgii 42:38
 

@@ -44,7 +44,7 @@ Faracii Yawaan waxaa ka mid ahaa:
 
 Wiilashii Xaam waxay ahaayeen:
 
-> Kuush, Misraayim, Fuud, iyo Kanaan.
+> Kuush, Misraayim, Fuud, iyo Kancaan.
 
 ## Taariikhdii Kowaad 1:9
 
@@ -71,7 +71,7 @@ Misraayim wuxuu ahaa aabbihii
 
 ## Taariikhdii Kowaad 1:13
 
-Kanaan wuxuu ahaa aabbihii
+Kancaan wuxuu ahaa aabbihii
 
 > Saydoon, curadkiisii, iyo Xeeth,
 

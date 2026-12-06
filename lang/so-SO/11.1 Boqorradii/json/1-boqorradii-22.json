@@ -300,7 +300,7 @@
         {
             "verse": 40,
             "text": [
-                "Axaab waxaa lagu aasay awowayaashiis, wiilkiisii Axasyaaahna wuxuu ku guuleystay inuu boqor noqdo."
+                "Axaab waxaa lagu aasay awowayaashiis, wiilkiisii Axasyaahna wuxuu ku guuleystay inuu boqor noqdo."
             ]
         },
         {
@@ -323,12 +323,17 @@
         {
             "verse": 43,
             "text": [
-                "Wuxuu ku socday jidadkii aabbihiis Aasaa, mana uu leexan; wuxuu sameeyey waxa saxda ah ee indhaha Eebbe.",
-                "Hase yeeshee meelihii sarsare lama qaadin, dadkuna waxay sii wadeen inay halkaas ku bixiyaan allabaryo oo foox ku gubaan."
+                "Wuxuu ku socday jidadkii aabbihiis Aasaa, mana uu leexan; wuxuu sameeyey waxa saxda ah ee indhaha Eebbe."
             ]
         },
         {
             "verse": 44,
+            "text": [
+                "Hase yeeshee meelihii sarsare lama qaadin, dadkuna waxay sii wadeen inay halkaas ku bixiyaan allabaryo oo foox ku gubaan."
+            ]
+        },
+        {
+            "verse": 45,
             "text": [
                 "Yehoshaafaad wuxuu ilaalin jiray xiriir nabadeed oo uu la lahaa boqorkii Israa'iil."
             ]
@@ -339,33 +344,33 @@
             ]
         },
         {
-            "verse": 45,
+            "verse": 46,
             "text": [
                 "Inta kale ee falalkii Yehoshaafaad, iyo xooggiisii iyo dagaalladii uu la galay—miyaanay ku qornayn Buugga Taariikhda Boqorradii Yahuudah?"
             ]
         },
         {
-            "verse": 46,
+            "verse": 47,
             "text": [
                 "Wuxuu ka saaray dalka inta ka hartay dhillayaasha cibaadada ee ka haray maalintii aabbihiis Aasaa."
             ]
         },
         {
-            "verse": 47,
+            "verse": 48,
             "text": [
                 "Edom boqor ma lahayn; wakiil baa ka talin jiray halkii boqor."
             ]
         },
         {
-            "verse": 48,
+            "verse": 49,
             "text": [
                 "Yehoshaafaad wuxuu dhisay maraakiibta Tarshiish si ay ugu safraan Ofiir si ay dahab u soo qaadaan, laakiin marna ma ay bixin, waayo waxay ku burbureen Esiyoon-geber."
             ]
         },
         {
-            "verse": 49,
+            "verse": 50,
             "text": [
-                "Muddadan, Axasyaaah, ina Axaab, wuxuu Yehoshaafaad ku soo jeediyey, “Raggiina ha la socdaan kuwaaga,” laakiin Yehoshaafaad wuu diiday."
+                "Muddadan, Axasyaah, ina Axaab, wuxuu Yehoshaafaad ku soo jeediyey, “Raggayga ha la socdaan raggaaga,” laakiin Yehoshaafaad wuu diiday."
             ]
         },
         {
@@ -374,7 +379,7 @@
             ]
         },
         {
-            "verse": 50,
+            "verse": 51,
             "text": [
                 "Yehoshaafaad waxaa lagu aasay awowayaashiis, waxaana lagu aasay magaalada aabbihiis Daa'uud.",
                 "Wiilkiisii Yehooraam ayaa ku guuleystay inuu boqor noqdo."
@@ -386,19 +391,19 @@
             ]
         },
         {
-            "verse": 51,
+            "verse": 52,
             "text": [
-                "Axasyaaah, ina Axaab, wuxuu bilaabay inuu boqor ka noqdo Israa'iil Samaariya sannaddii toddoba iyo tobnaad ee Yehoshaafaad, boqorkii Yahuudah, wuxuuna boqor ka ahaa Israa'iil laba sannadood."
+                "Axasyaah, ina Axaab, wuxuu bilaabay inuu boqor ka noqdo Israa'iil Samaariya sannaddii toddoba iyo tobnaad ee Yehoshaafaad, boqorkii Yahuudah, wuxuuna boqor ka ahaa Israa'iil laba sannadood."
             ]
         },
         {
-            "verse": 52,
+            "verse": 53,
             "text": [
                 "Wuxuu sameeyey waxa shar ah ee indhaha Eebbe, wuxuuna ku socday jidadkii aabbihiis iyo hooyadiis iyo jidkii Yerobcoom ina Nebaad, kaasoo Israa'iil dembi geliyey."
             ]
         },
         {
-            "verse": 53,
+            "verse": 54,
             "text": [
                 "Wuxuu u adeegay oo caabuday Baal, wuxuuna Eebbe, Ilaaha Israa'iil, u kiciyey cadhada, sida aabbihiis sameeyey."
             ]

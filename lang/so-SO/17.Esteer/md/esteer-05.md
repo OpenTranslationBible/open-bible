@@ -43,9 +43,6 @@ Haamaan maalintaas wuxuu ka tegey isagoo faraxsan oo qalbi wanaagsan leh. Laakii
 ## Ester 5:10
 
 Si kastaba ha ahaatee, Haamaan wuu isceliyey oo gurigiisii tegey.
-
----
-
 Wuxuu isu yeedhay saaxiibbadiis iyo Zeresh, naagtiisa,
 
 ## Ester 5:11

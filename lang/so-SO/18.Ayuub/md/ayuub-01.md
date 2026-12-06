@@ -31,9 +31,6 @@ Maalin maalmaha ka mid ah, wiilashii Eebbe ayaa isugu yimid inay is-hor dhigaan 
 ## Ayuub 1:7
 
 Eebbe wuxuu Shayddaan ku yidhi, “Xaggee ka timid?”
-
----
-
 Shayddaankii wuxuu Eebbe ugu jawaabay, “Dhulka dhex wareegistiisa iyo socodkiisa ayaan ka imid.”
 
 ## Ayuub 1:8

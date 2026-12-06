@@ -22,7 +22,7 @@
 > Waxaan adkayn doonaa farcankaaga weligiis,  
 > Oo carshigaaga waxaan ku hayn doonaa jiil kasta."
 
-> Selaah
+> Selah
 
 ---
 
@@ -200,7 +200,7 @@
 > Waxaa la aasaasi doonaa weligeed sida dayaxa,  
 > Oo marag daacad ah oo cirka ku jira."
 
-> Selaah
+> Selah
 
 ---
 
@@ -244,7 +244,7 @@
 > Waxaad gaabisay maalmaha dhallinyaranimadiisa;  
 > Waadna ku duudduubtay sharafdarro.
 
-> Selaah
+> Selah
 
 ---
 
@@ -263,7 +263,7 @@
 > Yaa nin ah oo noolaan kara oo aan arki karin dhimashada?  
 > Miyuu naftiisa ka badbaadin karaa xoogga She'ool?
 
-> Selaah
+> Selah
 
 ## Sabuurka 89:49
 

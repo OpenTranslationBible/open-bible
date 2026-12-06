@@ -2,10 +2,10 @@
 
 ## Miikaah 5:1
 
-> Haddaba isugu soo urura ciidamo, gabadh dagaalyahanno;  
+> Haddaba isugu soo urura ciidamo, gabadha dagaalyahannada;  
 > Way nagu hareereeyeen;  
 > Usha ayay ku dhufan doonaan xaakinka Israa'iil  
-> Dhagta.
+> Dhabanka.
 
 ## Miikaah 5:2
 

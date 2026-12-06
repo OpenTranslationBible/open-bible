@@ -152,11 +152,11 @@ Markay joogeen Albaabka Ilayska waxay si toos ah ugu kaceen jaranjarada Magaalad
 
 ## Nehemyaah 12:38
 
-Kooxdii labaad ee heesaha waxay u socdeen dhinaca bidix, anna waan raacay iyaga aniga iyo badhkii dadkii derbiga, kor u dhaafay Tower of the Ovens ilaa derbiga Ballaaran,
+Kooxdii labaad ee heesaha waxay u socdeen dhinaca bidix, anna waan raacay iyaga aniga iyo badhkii dadkii derbiga, kor u dhaafay Munaaradda Foornada ilaa derbiga Ballaaran,
 
 ## Nehemyaah 12:39
 
-kor u dhaafay Albaabka Efrayim, Albaabka Jeshanaah, Albaabka Kalluunka, Tower of Hananel, iyo Tower of the Hundred, ilaa Albaabka Idaha; waxayna istaageen Albaabka Ilaalada.
+kor u dhaafay Albaabka Efrayim, Albaabka Jeshanaah, Albaabka Kalluunka, Munaaradda Xanaaneel, iyo Munaaradda Boqolka, ilaa Albaabka Idaha; waxayna istaageen Albaabka Ilaalada.
 
 ## Nehemyaah 12:40
 

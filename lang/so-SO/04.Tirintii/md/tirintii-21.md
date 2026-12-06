@@ -1,13 +1,13 @@
 # Tirintii Cutubka 21
 
 ## Tirintii 21:1
-Markii boqorkii Kanaʾaan ee Carad, oo degganaa Negeeb, uu maqlay in reer binu Israa'iil ay ku soo socdaan jidka Atarim, ayuu dagaal la galay reer binu Israa'iil oo qaar ka mid ahna maxaabiis ahaan u qaatay.
+Markii boqorkii reer Kancaan ee Carad, oo degganaa Negeeb, uu maqlay in reer binu Israa'iil ay ku soo socdaan jidka Atarim, ayuu dagaal la galay reer binu Israa'iil oo qaar ka mid ahna maxaabiis ahaan u qaatay.
 
 ## Tirintii 21:2
 Markaasaa reer binu Israa'iil waxay u nidarreen Eebbe, iyagoo leh, “Haddii aad dadkan gacanta noo geliso, magaalooyinkooda waan wada baabbi'in doonnaa.”
 
 ## Tirintii 21:3
-Eebbena wuxuu maqlay baryadii reer binu Israa'iil, oo wuxuu Kanaʾaaniyiintii gacanta u geliyey iyaga. Wayna wada baabbi'iyeen iyaga iyo magaalooyinkoodii, meeshaasna waxaa loogu magac daray Xormah.
+Eebbena wuxuu maqlay baryadii reer binu Israa'iil, oo wuxuu Kancaaniyiintii gacanta u geliyey iyaga. Wayna wada baabbi'iyeen iyaga iyo magaalooyinkoodii, meeshaasna waxaa loogu magac daray Xormah.
 
 ## Tirintii 21:4
 Markaasay ka guureen Buur Xoor iyagoo maraya jidka Badda Cas, si ay dhulka Edom uga wareegaan; laakiin dadkii jidka ayay ku caajiseen.
@@ -55,7 +55,7 @@ Markaasaa reer binu Israa'iil farxad ku heeseen: “Biyo soo burqada, ceel! Aan 
 Ceelka, oo ay madaxdu qodeen, oo ay dadka sharafta leh ku qodeen ulaha iyo ulaha.” Markaasay ka dhaqaaqeen cidlada oo tageen Matanaah,
 
 ## Tirintii 21:19
-Matanaahna waxay u safreen Naaxaliʾeel, Naaxaliʾeelna waxay u tageen Baamoodh,
+Matanaahna waxay u safreen Naaxali'eel, Naaxali'eelna waxay u tageen Baamoodh,
 
 ## Tirintii 21:20
 Baamoodhna waxay u tageen dooxada dhulka Mo'aab, oo ku taal dusha Pisgaah, taasoo eegta cidlada.

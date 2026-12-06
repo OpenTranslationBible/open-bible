@@ -49,7 +49,7 @@ Tani waa habka aad u qaadan doontaan dhammaan magaalooyinka ka fog idinka oo aan
 Laakiin magaalooyinka quruumaha Rabbiga Eebbehaaga ah uu idin siinayo sidii dhaxal, waa inaadan ka tagin wax neefsanaya oo nool.
 
 ## Sharciga Kunoqoshadiisa 20:17
-Waa inaad si buuxda u baabbi'isaan—Xittiyiin, Amoriyiin, Kana'aaniyiin, Ferisiyiin, Xiwiyiin, iyo Yebuusiyiin—sida Rabbiga Eebbehaaga ah uu idinku amray.
+Waa inaad si buuxda u baabbi'isaan—Xittiyiin, Amoriyiin, Kancaaniyiin, Ferisiyiin, Xiwiyiin, iyo Yebuusiyiin—sida Rabbiga Eebbehaaga ah uu idinku amray.
 
 ## Sharciga Kunoqoshadiisa 20:18
 Haddii kale, waxay idin bari doonaan inaad raacdaan dhammaan dhaqammada karaahiyada ah ee ay u sameeyaan ilaahyadooda, oo waxaad ku dembaabi doontaan Rabbiga Eebbehaaga ah.

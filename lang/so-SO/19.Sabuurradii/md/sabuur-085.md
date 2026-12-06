@@ -12,7 +12,7 @@
 > Waad cafisay xumaantii dadkaaga;  
 > Waad qarisay dembigooda oo dhan.
 
-> Selaah
+> Selah
 
 ## Sabuurka 85:3
 

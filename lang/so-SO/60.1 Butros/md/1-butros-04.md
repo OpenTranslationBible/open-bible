@@ -70,10 +70,9 @@ Waayo, waa waqtigii xukunka ka bilaabmi lahaa guriga Eebbe; haddii ay nala bilaa
 
 ## 1 Butros 4:18
 
-Oo
+Oo haddii ay adag tahay in kan xaqa ah la badbaadiyo,
 
-> haddii ay adag tahay in xaqa la badbaadiyo,
-> maxaa ku dhici doona qofka aan Eebbe rumaysnayn iyo dembiilaha?
+> maxaa ku dhici doona qofka aan Eebbe ka cabsan iyo dembiilaha?
 
 ## 1 Butros 4:19
 

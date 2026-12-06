@@ -82,11 +82,11 @@ Kaalay, aynu dilno oo ku tuurno mid ka mid ah godadkan; waxaynu odhan karnaa bah
 
 ## Bilowgii 37:21
 
-Laakiinse Re'uuben wuu maqlay oo isku dayey inuu ka badbaadiyo gacantooda. Wuxuu yidhi, “Aynu naftiisa qaadin.”
+Laakiinse Ruubeen wuu maqlay oo isku dayey inuu ka badbaadiyo gacantooda. Wuxuu yidhi, “Aynu naftiisa qaadin.”
 
 ## Bilowgii 37:22
 
-“Ha daadinina dhiig. Ku tuura godkan halkan cidlada, laakiinse ha ku dhufan gacantiinna.” Re'uuben wuxuu sidaas u yidhi inuu isaga ka badbaadiyo oo ku soo celiyo aabbihiis.
+“Ha daadinina dhiig. Ku tuura godkan halkan cidlada, laakiinse ha ku dhufan gacantiinna.” Ruubeen wuxuu sidaas u yidhi inuu isaga ka badbaadiyo oo ku soo celiyo aabbihiis.
 
 ## Bilowgii 37:23
 
@@ -114,7 +114,7 @@ Markay ganacsatadii reer Midyaan soo mareen, waxay ka soo saareen Yuusuf godkii 
 
 ## Bilowgii 37:29
 
-Markuu Re'uuben ku noqday godkii oo arkay in Yuusuf meeshaas aanu joogin, ayuu dharkiisii jeexjeexay.
+Markuu Ruubeen ku noqday godkii oo arkay in Yuusuf meeshaas aanu joogin, ayuu dharkiisii jeexjeexay.
 
 ## Bilowgii 37:30
 

@@ -96,10 +96,7 @@
 ## Sabuurka 72:17
 
 > Magaciisu ha sii jiro weligiis;  
-> Magaciisu ha sii jiro intay qorraxdu sii iftiimayso;
-
----
-
+> Magaciisu ha sii jiro intay qorraxdu sii iftiimayso;  
 > Dadkuna ha isku barakeeyaan isaga;  
 > Dadyowga oo dhanna ha ugu yeeraan barakaysan.
 

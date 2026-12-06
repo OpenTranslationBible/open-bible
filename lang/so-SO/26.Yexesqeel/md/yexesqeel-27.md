@@ -73,7 +73,7 @@ U sheeg Tyros, oo ku fadhida albaabka badda, ganacsatada dadyowga xeebaha badan,
 
 ## Xeseki'eel 27:13
 
-“‘Yafaan, Tubal, iyo Meshekh waxay ahaayeen ganacsatadaada; waxay ku beddeleen nolosha aadanaha iyo weelal naxaas ah alaabtaada.
+“‘Yafaan, Tubal, iyo Meshek waxay ahaayeen ganacsatadaada; waxay ku beddeleen nolosha aadanaha iyo weelal naxaas ah alaabtaada.
 
 ## Xeseki'eel 27:14
 

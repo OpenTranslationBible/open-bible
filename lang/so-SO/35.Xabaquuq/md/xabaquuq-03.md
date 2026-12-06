@@ -14,7 +14,8 @@ Salaadda baryada ee Xabaquuq nebiga, oo loo dejiyey Shigionoth.
 ## Xabaquuq 3:3
 
 > Eebbe wuxuu ka yimid Teman,
-> iyo Kan Quduuska ah oo ka yimid Buur Paran. Selah
+> iyo Kan Quduuska ah oo ka yimid Buur Paran.
+> Selah
 > Ammaanadiisu waxay daboosheen samooyinka,
 > oo ammaantiisuna waxay buuxisay dhulka.
 
@@ -54,7 +55,8 @@ Salaadda baryada ee Xabaquuq nebiga, oo loo dejiyey Shigionoth.
 
 > Waxaad soo bandhigtay qaansooyinkaaga,
 > oo waxaad ugu yeedhay fallaadhihii badan.
-> Selah Waxaad dhulka ku kala qaybisay webiyo.
+> Selah
+> Waxaad dhulka ku kala qaybisay webiyo.
 
 ## Xabaquuq 3:10
 
@@ -79,7 +81,8 @@ Salaadda baryada ee Xabaquuq nebiga, oo loo dejiyey Shigionoth.
 > Waxaad u baxday badbaadinta dadkaaga,
 > inaad badbaadiso kan aad subagtay.
 > Waxaad burburisay madaxa guriga sharka,
-> adigoo ka qaawiyey cag ilaa qoorta. Selah
+> adigoo ka qaawiyey cag ilaa qoorta.
+> Selah
 
 ## Xabaquuq 3:14
 

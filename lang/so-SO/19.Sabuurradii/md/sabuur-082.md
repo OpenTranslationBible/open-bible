@@ -14,7 +14,7 @@
 > Ilaa goormaad xukumi doontaan si aan caddaalad ahayn  
 > Oo aad u eexan doontaan kuwa sharka leh?
 
-> Selaah
+> Selah
 
 ## Sabuurradii 82:3
 

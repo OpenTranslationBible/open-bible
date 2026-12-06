@@ -2,7 +2,7 @@
 
 ## Tirintii 16:1
 
-Qoraax ina Isxaar, ina Qohaad, ina Laawi, iyo Daatan iyo Abiiraam, wiilashii Eliyaab, iyo Oon ina Feleet oo ka yimid qabiilka Re'uubeen, ayaa rag kaxeeyey
+Qoraax ina Isxaar, ina Qohaad, ina Laawi, iyo Daatan iyo Abiiraam, wiilashii Eliyaab, iyo Oon ina Feleet oo ka yimid qabiilka Ruubeen, ayaa rag kaxeeyey
 
 ## Tirintii 16:2
 

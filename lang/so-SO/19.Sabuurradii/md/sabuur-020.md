@@ -17,7 +17,7 @@
 > Allabariyadaada oo dhan ha xusuusto  
 > Oo ha ku aqbalo allabariyadaada gubashada leh!
 
-> Selaah
+> Selah
 
 ## Sabuurka 20:4
 
@@ -29,10 +29,7 @@
 ## Sabuurka 20:5
 
 > Waxaan ku farxi doonaa guushaada,  
-> Magaca Ilaaheenna ayaannu calammadeenna ku taagi doonaa.
-
----
-
+> Magaca Ilaaheenna ayaannu calammadeenna ku taagi doonaa.  
 > Eebbe ha ka aqbalo codsiyadaada oo dhan.
 
 ---

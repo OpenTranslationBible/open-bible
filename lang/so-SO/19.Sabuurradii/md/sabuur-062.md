@@ -27,7 +27,7 @@
 > Afkooda ayay ku duceeyaan,  
 > Laakiin gudaha ayay ku habaarayaan.
 
-> Selaah
+> Selah
 
 ---
 
@@ -52,7 +52,7 @@
 > Quluubtiinna ku shub hortiisa;  
 > Eebbe waa hoygeena.
 
-> Selaah
+> Selah
 
 ---
 

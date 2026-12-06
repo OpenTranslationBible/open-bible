@@ -17,7 +17,7 @@
 > In kasta oo biyahaheedu ku qayliyaan oo xumboodaan,  
 > In kasta oo buuraha ku gariiraan kibirkaheeda soo kacaya.
 
-> Selaah
+> Selah
 
 ---
 
@@ -43,7 +43,7 @@
 > Rabbiga Ciidammadu waa nala jiraa;  
 > Eebbe Yacquub waa qalcaddayada.
 
-> Selaah
+> Selah
 
 ---
 
@@ -71,4 +71,4 @@
 > Rabbiga Ciidammadu waa nala jiraa;  
 > Eebbe Yacquub waa qalcaddayada.
 
-> Selaah
+> Selah

@@ -81,8 +81,7 @@ Sidaa darteed,
 
 ## 2 Korintos 6:18
 
-Oo
+Oo waxaan idiin ahaan doonaa aabbe,
 
-> waxaan ahaan doonaa aabbihiin,  
-> Idinkuna waxaad ahaan doontaan wiilashayda iyo gabdhahayga,”  
-> Ayuu Rabbiga Qaadirka ahu leeyahay.
+> idinkuna waxaad ii ahaan doontaan wiilal iyo gabdho,”  
+> ayuu leeyahay Rabbiga Qaadirka ahu.

@@ -6,7 +6,7 @@ Markaasaa Eebbe wuxuu Muuse ku amray, “Ka tag halkan, adiga iyo dadka aad Masa
 
 ## Baxniintii 33:2
 
-Waxaan hortiinna u diri doonaa malaa'ig oo waxaan eryi doonaa Kana'aaniyiinta, Amoriyiinta, Xitiiyiinta, Fereziyiinta, Xifiiyiinta, iyo Yebuusiiyiinta.
+Waxaan hortiinna u diri doonaa malaa'ig oo waxaan eryi doonaa Kancaaniyiinta, Amoriyiinta, Xitiiyiinta, Fereziyiinta, Xifiiyiinta, iyo Yebuusiiyiinta.
 
 ## Baxniintii 33:3
 

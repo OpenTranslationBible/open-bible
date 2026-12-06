@@ -28,7 +28,7 @@ Farcankii Geshroon waxay heleen saddex iyo toban magaalo oo ka tirsan qoysaska q
 
 ## Yashuuca 21:7
 
-Farcankii Merari, sida qoysaskooda, waxaa la siiyey laba iyo toban magaalo oo ka tirsan qabiilooyinka Reuben, Gaad, iyo Sebulun.
+Farcankii Merari, sida qoysaskooda, waxaa la siiyey laba iyo toban magaalo oo ka tirsan qabiilooyinka Ruubeen, Gaad, iyo Sebulun.
 
 ## Yashuuca 21:8
 
@@ -148,7 +148,7 @@ Dimnaah, iyo Nahalal, oo leh daaqsimeyaashooda—afar magaalo;
 
 ## Yashuuca 21:36
 
-Qabiilka Reuben, waxaa la siiyey Beeser, Yaahaz,
+Qabiilka Ruubeen, waxaa la siiyey Beeser, Yaahaz,
 
 ## Yashuuca 21:37
 

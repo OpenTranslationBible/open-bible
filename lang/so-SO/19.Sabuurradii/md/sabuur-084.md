@@ -24,7 +24,7 @@
 > Waxaa faraxsan kuwa deggan gurigaaga!  
 > Iyagu si joogto ah ayay ku ammaanaan.
 
-> Selaah
+> Selah
 
 ---
 
@@ -50,7 +50,7 @@
 > Sayidka Eebbe ciidammada, maqal baryadayda;  
 > Dhageyso, Eebbe Yacquub!
 
-> Selaah
+> Selah
 
 ## Sabuurradii 84:9
 

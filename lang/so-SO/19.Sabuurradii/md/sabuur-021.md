@@ -14,7 +14,7 @@
 > Waxaad siisay waxa qalbigiisu doonayay,  
 > Oo ma aadan diidin codsiga bushimihiisa.
 
-> Selaah
+> Selah
 
 ## Sabuurka 21:3
 

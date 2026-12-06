@@ -182,10 +182,9 @@ Haddaba Abishay oo ahaa walaalka Yo'aab, wuxuu ahaa madaxa soddonka.
 
 ## 1 Taariikhdii 11:21
 
-Wuxuu ahaa mid ka sarreeya soddonka,
+Wuxuu labanlaab uga sharaf badnaa saddexda, oo wuxuu noqday taliyahoodii,
 
-> laakiin ma uu gaadhin saddexda.  
-> Oo Daa'uudna wuxuu isaga ka dhigay madaxa ilaaladiisa.
+> in kastoo aanu ka mid ahayn saddexda.
 
 ---
 

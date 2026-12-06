@@ -70,7 +70,7 @@ Markaasaa Eebbe wuxuu ku yidhi Nuux, “Tani waa calaamadda axdiga aan dhisay an
 
 ## Bilowgii 9:18
 
-Wiilashii Nuux oo ka soo baxay doonnida waxay ahaayeen Sheem, Xaam, iyo Yaafed. (Xaam wuxuu ahaa aabbaha Kanaan.)
+Wiilashii Nuux oo ka soo baxay doonnida waxay ahaayeen Sheem, Xaam, iyo Yaafed. (Xaam wuxuu ahaa aabbaha Kancaan.)
 
 ## Bilowgii 9:19
 
@@ -86,7 +86,7 @@ Wuxuu cabbay khamri, sakhraamay, oo wuxuu qaawan ku jiifay teendhadiisa dhexdeed
 
 ## Bilowgii 9:22
 
-Xaam, aabbaha Kanaan, wuxuu arkay qaawanaanta aabbihiis oo wuxuu u sheegay labadiisii walaal ee dibadda joogay.
+Xaam, aabbaha Kancaan, wuxuu arkay qaawanaanta aabbihiis oo wuxuu u sheegay labadiisii walaal ee dibadda joogay.
 
 ## Bilowgii 9:23
 
@@ -98,15 +98,15 @@ Markii Nuux ka soo toosay khamrigiisii oo ogaaday wixii wiilkiisii ugu yaraa ku 
 
 ## Bilowgii 9:25
 
-wuxuu yidhi, “Kanaan ha la habaaray! Addoonka ugu hooseeya ha u ahaado walaalihiis.”
+wuxuu yidhi, “Kancaan ha la habaaray! Addoonka ugu hooseeya ha u ahaado walaalihiis.”
 
 ## Bilowgii 9:26
 
-Wuxuu kaloo yidhi, “Ha la barakeeyo Rabbiga, Eebbe ee Sheem! Kanaan ha ahaado addoonka Sheem.
+Wuxuu kaloo yidhi, “Ha la barakeeyo Rabbiga, Eebbe ee Sheem! Kancaan ha ahaado addoonka Sheem.
 
 ## Bilowgii 9:27
 
-Eebbe ha ballaariyo dhulka Yaafed, oo ha ku noolaado teendhooyinka Sheem; Kanaan ha ahaado addoonkiisa.”
+Eebbe ha ballaariyo dhulka Yaafed, oo ha ku noolaado teendhooyinka Sheem; Kancaan ha ahaado addoonkiisa.”
 
 ## Bilowgii 9:28
 

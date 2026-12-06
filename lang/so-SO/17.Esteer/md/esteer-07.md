@@ -39,9 +39,6 @@ Markii boqorkii ka soo noqday beertii qasriga oo uu yimid meesha qado sharafta, 
 ## Ester 7:9
 
 Markaasaa Xarboona, mid ka mid ah waardiyeyaasha boqorka, wuxuu yidhi, “Eeg, geed dhererkiisu yahay konton dhudhun ayaa taagan guriga Haamaan. Wuxuu u sameeyey Mordekay, kii boqorka caawiyey.”
-
----
-
 Boqorkii wuxuu yidhi, “Ku deldela isaga!”
 
 ## Ester 7:10

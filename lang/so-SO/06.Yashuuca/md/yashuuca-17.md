@@ -49,11 +49,11 @@ Gudaha Isaskaar iyo Aasher, Manaseh wuxuu kaloo lahaa Beyt Shaan, Iblecaam, iyo 
 
 ## Yashuuca 17:12
 
-Laakiin farcankii Manaseh ma awoodin inay ka saaraan dadka magaalooyinkaas, oo Kana'aaniyiintu waxay ku sii nagaadeen halkaas.
+Laakiin farcankii Manaseh ma awoodin inay ka saaraan dadka magaalooyinkaas, oo Kancaaniyiintu waxay ku sii nagaadeen halkaas.
 
 ## Yashuuca 17:13
 
-Si kastaba ha ahaatee, markii reer binu Israa'iil xoogaysteen, waxay Kana'aaniyiintii u dhiibeen shaqo qasab ah laakiin kama saarin gebi ahaanba.
+Si kastaba ha ahaatee, markii reer binu Israa'iil xoogaysteen, waxay Kancaaniyiintii u dhiibeen shaqo qasab ah laakiin kama saarin gebi ahaanba.
 
 ---
 
@@ -67,7 +67,7 @@ Yashuuca wuxuu ku jawaabay, “Haddii aad tihiin dad tiro badan, oo dhulka buura
 
 ## Yashuuca 17:16
 
-Farcankii Yuusuf waxay yidhaahdeen, “Dhulka buuraha naguma filna, oo Kana'aaniyiinta ku nool bannaanada waxay haystaan gaadiid dagaal oo bir ah—labadaba kuwa ku sugan Beyt Shaan iyo deegaannadeeda iyo kuwa ku sugan Dooxada Yisre'eel.”
+Farcankii Yuusuf waxay yidhaahdeen, “Dhulka buuraha naguma filna, oo Kancaaniyiinta ku nool bannaanada waxay haystaan gaadiid dagaal oo bir ah—labadaba kuwa ku sugan Beyt Shaan iyo deegaannadeeda iyo kuwa ku sugan Dooxada Yisre'eel.”
 
 ---
 
@@ -77,4 +77,4 @@ Laakiin Yashuuca wuxuu ku yidhi qabiilooyinkii Yuusuf—Efrayim iyo Manaseh—�
 
 ## Yashuuca 17:18
 
-Dhulka buuraha ee kaynta leh wuxuu kaloo noqon doonaa idinka. Ka nadiifiya, iyo xuduudihiisa ugu fog waxay noqon doonaan idinka. In kasta oo Kana'aaniyiintu haystaan gaadiid dagaal oo bir ah oo ay xoog leeyihiin, waad ka saari kartaan.”
+Dhulka buuraha ee kaynta leh wuxuu kaloo noqon doonaa idinka. Ka nadiifiya, iyo xuduudihiisa ugu fog waxay noqon doonaan idinka. In kasta oo Kancaaniyiintu haystaan gaadiid dagaal oo bir ah oo ay xoog leeyihiin, waad ka saari kartaan.”

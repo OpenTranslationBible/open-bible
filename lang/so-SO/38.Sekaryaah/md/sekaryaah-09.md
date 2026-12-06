@@ -2,10 +2,10 @@
 
 ## Sekarya 9:1
 
-Fariinta
+Farriinta erayga Rabbiga waxay ku socotaa dhulka Xadraakh,
 
-> Erayga Rabbiga waxaa loo jeediyey dhulka Xadraakh, oo Dimishaqna waa meeshiisii nasashada—  
-> Waayo, indhaha aadanaha, gaar ahaan qabiilooyinka reer binu Israa'iil oo dhan, waxay ku sugan yihiin Rabbiga—
+> oo Dimishaq waa meesheeda nasashada—waayo, indhaha aadanaha,  
+> gaar ahaan qabiilooyinka reer binu Israa'iil oo dhan, waxay ku eeg yihiin Rabbiga—
 
 ## Sekarya 9:2
 

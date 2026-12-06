@@ -209,5 +209,8 @@ oo saddex jeer ayuu sujuuday. Waxayna is dhunkadeen oo wada ooyeen, laakiin Daa'
 ## 1 Samuu'eel 20:42
 
 Yoonaataan wuxuu ku yidhi Daa'uud, “Nabad ku tag, maadaama aan ku dhaaranay magaca Eebbe, annagoo leh,  
-‘Eebbe ha ahaado inaga dhexeeya, iyo farcankayga iyo farcankaaga weligeed.’”  
+‘Eebbe ha ahaado inaga dhexeeya, iyo farcankayga iyo farcankaaga weligeed.’”
+
+## 1 Samuu'eel 20:43
+
 Sidaas darteed Daa'uud wuu baxay oo Yoonaataan wuxuu galay magaalada.

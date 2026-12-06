@@ -18,7 +18,7 @@ Markaasaa Muuse iyo Elecaasar wadaadkii waxay kula hadleen iyaga bannaanada Moo'
 
 ## Tirintii 26:5
 
-Dadka ka soo farcamay Re'uuben, oo ahaa curadka Israa'iil, waxay ahaayeen: Hanoog, qoyska Hanoogiyiin; Faluu, qoyska Faluuhiyiin;
+Dadka ka soo farcamay Ruubeen, oo ahaa curadka Israa'iil, waxay ahaayeen: Hanoog, qoyska Hanoogiyiin; Faluu, qoyska Faluuhiyiin;
 
 ## Tirintii 26:6
 
@@ -26,7 +26,7 @@ Xesroon, qoyska Xesrooniyiin; Karmi, qoyska Karmiyiin.
 
 ## Tirintii 26:7
 
-Kuwanu waxay ahaayeen qoysaska Re'uubeniyaadka, kuwaas oo la tiriyeyna waxay ahaayeen 43,730.
+Kuwanu waxay ahaayeen qoysaska Ruubeeniyaadka, kuwaas oo la tiriyeyna waxay ahaayeen 43,730.
 
 ## Tirintii 26:8
 

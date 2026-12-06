@@ -54,7 +54,7 @@ Rabbigu haddana wuxuu la hadlay Muuse iyo Haaruun oo wuxuu siiyey ammar ku saabs
 
 ## Baxniintii 6:14
 
-Kuwanu waxay ahaayeen madaxdii qoysaskooda: Wiilashii Re'uuben, curadkii Israa'iil, waxay ahaayeen Xanook iyo Faluu, Xesroon iyo Karmi. Kuwanu waxay ahaayeen qabiilooyinkii Re'uuben.
+Kuwanu waxay ahaayeen madaxdii qoysaskooda: Wiilashii Ruubeen, curadkii Israa'iil, waxay ahaayeen Xanook iyo Faluu, Xesroon iyo Karmi. Kuwanu waxay ahaayeen qabiilooyinkii Ruubeen.
 
 ## Baxniintii 6:15
 

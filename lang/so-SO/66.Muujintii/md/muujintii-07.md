@@ -19,7 +19,7 @@ Oo waxaan maqlay tirada kuwa la shaabadeeyey: 144,000, oo laga shaabadeeyey dham
 ## Muujintii 7:5
 
 > Laga shaabadeeyey qabiilka Yahuudah, 12,000,
-> qabiilka Re'uuben, 12,000,
+> qabiilka Ruubeen, 12,000,
 > qabiilka Gaad, 12,000,
 
 ## Muujintii 7:6

@@ -118,7 +118,7 @@ iyo allabariga nabadda, laba dibi, shan wan, shan orgi oo lab ah, iyo shan neef 
 
 ## Tirintii 7:30
 
-Maalintii afraad, Eliisuur ina Sheedeer, oo ahaa madaxda dadka Re'uubeen, ayaa keenay hadiyadiisii.
+Maalintii afraad, Eliisuur ina Sheedeer, oo ahaa madaxda dadka Ruubeen, ayaa keenay hadiyadiisii.
 
 ## Tirintii 7:31
 

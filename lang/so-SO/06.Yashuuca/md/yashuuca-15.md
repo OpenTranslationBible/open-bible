@@ -22,7 +22,7 @@ Xuduudka bari wuxuu ahaa Badda Milixda, ilaa afka Urdun. Xuduudka waqooyi wuxuu 
 
 ## Yashuuca 15:6
 
-wuxuuna u kacay Beyt Xoglaah, wuxuuna sii socday waqooyiga Beyt Carabaah ilaa dhagaxa Bohaan ina Re'uuben.
+wuxuuna u kacay Beyt Xoglaah, wuxuuna sii socday waqooyiga Beyt Carabaah ilaa dhagaxa Bohaan ina Ruubeen.
 
 ## Yashuuca 15:7
 

@@ -131,8 +131,8 @@ Markaasaa malaa'ig xoog leh qaaday dhagax weyn sida dhagaxshiid oo kale oo ku tu
 > mar dambe kuma ifi doono adiga.
 > Codka arooska iyo aroosadda
 > mar dambe laguma maqli doono adiga.
-> Ganacsatadaadu waxay ahaayeen dadka awoodda leh ee dunida.
-> Sixirkaaga quruumaha oo dhan waa lagu khiyaameeyey.
+> Waayo, ganacsatadaadu waxay ahaayeen dadka awoodda leh ee dunida.
+> Sixirkaaga ayaa quruumaha oo dhan lagu khiyaameeyey.
 
 ## Muujintii 18:24
 

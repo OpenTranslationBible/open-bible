@@ -8,8 +8,5 @@
 ## Sabuurka 117:2
 
 > Waayo, naxariistiisu waa weyn tahay,  
-> Daacadnimada Eebbe waxay sii jiraysaa weligeed.
-
----
-
-> Sharafta Eebbe!
+> Daacadnimada Eebbe waxay sii jiraysaa weligeed.  
+> Ammaana Eebbe!

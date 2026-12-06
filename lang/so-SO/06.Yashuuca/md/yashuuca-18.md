@@ -28,7 +28,7 @@ Markaad qortaan sharaxaadyada toddobada qaybood ee dhulka, ii keena halkan, oo w
 
 ## Yashuuca 18:7
 
-Laakiinse reer Laawi ma helayaan qayb idinka mid ah, waayo, adeegga wadaadnimo ee Eebbe waa dhaxalkooda. Gaad, Re'uubeen, iyo badhkii qabiilka Manaseh waxay hore u heleen dhaxalkooda dhinaca bari ee Webiga Urdun, taasoo Muuse, addoonkii Eebbe, u qoondeeyey.”
+Laakiinse reer Laawi ma helayaan qayb idinka mid ah, waayo, adeegga wadaadnimo ee Eebbe waa dhaxalkooda. Gaad, Ruubeen, iyo badhkii qabiilka Manaseh waxay hore u heleen dhaxalkooda dhinaca bari ee Webiga Urdun, taasoo Muuse, addoonkii Eebbe, u qoondeeyey.”
 
 ---
 
@@ -72,7 +72,7 @@ Xuduudku wuxuu u dhacay cagta buurta ka soo horjeedda Dooxada Ben Xinnom, woqooy
 
 ## Yashuuca 18:17
 
-Markaasuu u leexday dhinaca woqooyi, wuxuu u socday En Shemesh, wuxuu sii socday Gelilot, oo ka soo horjeedda koritaanka Adummim, oo wuxuu u dhacay Dhagaxa Bohan ina Re'uubeen.
+Markaasuu u leexday dhinaca woqooyi, wuxuu u socday En Shemesh, wuxuu sii socday Gelilot, oo ka soo horjeedda koritaanka Adummim, oo wuxuu u dhacay Dhagaxa Bohan ina Ruubeen.
 
 ## Yashuuca 18:18
 

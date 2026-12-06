@@ -25,10 +25,7 @@
 ## Sabuurka 81:5
 
 > Wuxuu u dejiyey marag Yuusuf,  
-> Markuu safarka ku maray dalka Masar;
-
----
-
+> Markuu safarka ku maray dalka Masar;  
 > Waxaan maqlay luuqad aanan aqoon:
 
 ---
@@ -44,7 +41,7 @@
 > Waxaan idinku jawaabay meel qarsoon oo onkodka;  
 > Waxaan idinku tijaabiyey biyaha Meriibaah.
 
-> Selaah
+> Selah
 
 ## Sabuurka 81:8
 

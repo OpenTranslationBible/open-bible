@@ -99,7 +99,7 @@ Xaasor, Megiddo, iyo Geser.
 
 Fircoon boqorkii Masar ayaa kacay oo qabsaday Geser,  
 oo gubay dab,  
-oo wuxuu dilay Kana'aaniyiintii magaalada degganaa,  
+oo wuxuu dilay Kancaaniyiintii magaalada degganaa,  
 oo wuxuu siiyey gabadhiisa, xaaska Sulaymaan, sidii meherkeedii.
 
 ## 1 Boqorradii 9:17

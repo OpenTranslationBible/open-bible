@@ -35,7 +35,7 @@
 > Waxaan kuu fidiyey gacmahayga;  
 > Naftaydu waxay kuu oomman tahay, sida dhul engegan.
 
-> Selaah
+> Selah
 
 ---
 

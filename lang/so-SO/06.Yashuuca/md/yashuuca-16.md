@@ -42,4 +42,4 @@ Intaa waxaa dheer, waxaa jiray magaalooyin iyo tuulooyinkooda oo loo qoondeeyey 
 
 ## Yashuuca 16:10
 
-Kanaaniga degganaa Geeser ma aysan eryin; sidaa darteed, Kanaaniga ayaa weli ku nool reer Efrayim ilaa maanta, waxayna noqdeen kuwo lagu khasbo inay shaqeeyaan.
+Kancaaniga degganaa Geeser ma aysan eryin; sidaa darteed, Kancaaniga ayaa weli ku nool reer Efrayim ilaa maanta, waxayna noqdeen kuwo lagu khasbo inay shaqeeyaan.

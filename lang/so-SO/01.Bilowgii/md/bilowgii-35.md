@@ -86,11 +86,11 @@ Israa’iil wuxuu sii waday safarkiisii oo wuxuu teendhadiisa ka dhigtay meel ka
 
 ## Bilowgii 35:22
 
-Markuu Israa’iil ku noolaa dhulkaas, Reuben wuxuu tegey oo la seexday saaxiibtii aabbihiis Bilhaah, Israa’iilna wuu maqlay. Hadda Yaquub wuxuu lahaa laba iyo toban wiil:
+Markuu Israa’iil ku noolaa dhulkaas, Ruubeen wuxuu tegey oo la seexday saaxiibtii aabbihiis Bilhaah, Israa’iilna wuu maqlay. Hadda Yaquub wuxuu lahaa laba iyo toban wiil:
 
 ## Bilowgii 35:23
 
-Wiilashii Leah waxay ahaayeen Reuben, curadkii Yaquub, iyo Simecoon, Lewi, Yahuudah, Issakaar, iyo Sebulun.
+Wiilashii Leah waxay ahaayeen Ruubeen, curadkii Yaquub, iyo Simecoon, Lewi, Yahuudah, Issakaar, iyo Sebulun.
 
 ## Bilowgii 35:24
 

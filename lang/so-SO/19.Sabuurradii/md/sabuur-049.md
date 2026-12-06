@@ -75,7 +75,7 @@
 > Sidaas ayaa ah jidka kuwa nacasnimada leh,  
 > Iyo kuwa raaca oo ansixiya hadalladooda.
 
-> Selaah
+> Selah
 
 ## Sabuurka 49:14
 
@@ -90,7 +90,7 @@
 > Laakiin Eebbe wuxuu ka furan doonaa naftayda gacanta Sheool,  
 > Waayo, Isagu wuxuu i qaadan doonaa.
 
-> Selaah
+> Selah
 
 ## Sabuurka 49:16
 

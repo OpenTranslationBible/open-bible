@@ -55,7 +55,7 @@ Waxay sidaas sameeyeen, oo markii Aaroon gacantiisa ku fidiyeey ulaha oo ku dhuf
 Saaxiriintii waxay isku dayeen inay kaneeco ku soo saaraan si qarsoodi ah, laakiin ma ay awoodin. Waxaa kaneeco ka buuxsantay dadka iyo xoolaha meel walba.
 
 ## Baxniintii 8:19
-Saaxiriintii waxay Fircoon ku yidhaahdeen, “Kanu waa shuqulkii Eebbe.” Laakiin qalbiga Fircoon wuxuu ahaa mid adadag, mana uu dhegaysan, sidii Rabbigu sheegay.
+Saaxiriintii waxay Fircoon ku yidhaahdeen, “Kanu waa farta Eebbe.” Laakiin qalbiga Fircoon wuxuu ahaa mid adadag, mana uu dhegaysan, sidii Rabbigu sheegay.
 
 ## Baxniintii 8:20
 Markaasaa Rabbigu Muuse ku yidhi, “Subaxdii hore kac oo Fircoon la kulma markuu u socdo webiga oo ku dheh, ‘Kanu waa waxa Rabbigu leeyahay: Dadkayga sii daa, si ay ii adeegaan.

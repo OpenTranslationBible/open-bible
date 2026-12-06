@@ -49,4 +49,4 @@ Waayo, waxay ka cararayaan seefo, seef la soo bixiyey, qaanso foorarsan, iyo kul
 Waayo, Eebbe ayaa sidan iigu sheegay: “Sanad gudihiis, sida shaqaale la kireystay uu u tiriyo, dhammaan quruxdii Qeedaar way dhammaan doontaa.
 
 ## Ishacyaah 21:17
-Tirada fallaadh-tuurayaasha, dagaalyahannada Qeedaar, way yaraan doonaan.” Eebbe, Eebbe reer binu Israa'iil, ayaa hadlay.
+Tirada fallaadh-tuurayaasha, dagaalyahannada Qeedaar, way yaraan doonaan.” Rabbiga, Ilaaha reer binu Israa'iil, ayaa hadlay.

@@ -81,9 +81,8 @@ Kanu waa waxa Sayidka Sarreeya uu leeyahay:
 
 ## Yexesqeel 32:13
 
-> Waxaan baabbi’in doonaa dhammaan xoolahaheeda agagaarka biyaha badan,
-> si aanay cagaha dadka
-> iyo qodxaha xayawaanku mar dambe u wasakheyn.
+> Waxaan baabbi’in doonaa dhammaan xoolaheeda agagaarka biyaha badan,
+> si aanay cagaha dadka iyo qoobabka xayawaanku mar dambe u wasakhayn.
 
 ## Yexesqeel 32:14
 
@@ -135,9 +134,9 @@ nool waxay ku dhaceen, seef baa lagu dilay.
 
 ## Yexesqeel 32:24
 
-“Ceylaam waa halkaas, oo iyada iyo ciidammadeeda oo dhan waxay ku hareeraysan yihiin xabaasheeda. Dhammaantood waa la dilay, seef baa lagu dhacay. Dhammaan kuwa argagaxa
-ku faafiyey dhulka nool waxay hoos ugu dhaadhaceen dhulka iyagoo aan gudnayn. Waxay la qaataan ceebtooda kuwa hoos ugu dhaadhaca
-godka.
+“Ceylaam waa halkaas, oo iyada iyo ciidammadeeda oo dhan waxay ku hareeraysan yihiin xabaasheeda. Dhammaantood waa la dilay, seef baa lagu dhacay.
+Dhammaan kuwii argagaxa ku faafiyey dhulka kuwa nool waxay hoos ugu dhaadhaceen dhulka iyagoo aan gudnayn.
+Waxay ceebtooda la qaadaan kuwa hoos ugu dhaadhaca godka.
 
 ## Yexesqeel 32:25
 
@@ -147,13 +146,13 @@ godka; waxay la seexdaan kuwa la dilay.
 
 ## Yexesqeel 32:26
 
-“Meshech iyo Tubal waa halkaas, iyaga iyo ciidammadooda oo dhan waxay ku hareeraysan yihiin xabaalahooda. Dhammaantood waa aan gudnayn, seef baa lagu dilay
-sababtoo ah waxay ku faafiyeen argagax dhulka nool.
+“Meshek iyo Tubal waa halkaas, iyaga iyo ciidammadooda oo dhan waxay ku hareeraysan yihiin xabaalahooda. Dhammaantood waa aan gudnayn,
+seef baa lagu dilay sababtoo ah waxay argagax ku faafiyeen dhulka kuwa nool.
 
 ## Yexesqeel 32:27
 
-Laakiin ma la seexdaan dagaalyahannadii hore ee dhintay, kuwaas oo hoos ugu dhaadhacay boqortooyada dhintay iyagoo wata hubkooda dagaal—seefahooda oo madaxa hoos loo dhigay iyo gaashaammadooda oo ku nasanaya lafahooda—inkastoo dagaalyahannadani ay sidoo kale argagax ku faafiyeen dhulka
-nool.
+Laakiin lama jiifaan dagaalyahannadii hore ee dhacay,
+kuwaas oo hoos ugu dhaadhacay boqortooyada kuwa dhintay iyagoo wata hubkooda dagaal—seefahooda oo madaxa hoostiisa la dhigay iyo gaashaammadooda oo saaran lafahooda—inkastoo dagaalyahannadani ay sidoo kale argagax ku faafiyeen dhulka kuwa nool.
 
 ## Yexesqeel 32:28
 
@@ -166,9 +165,8 @@ kuwa aan gudnayn, kuwa hoos ugu dhaadhaca godka.
 
 ## Yexesqeel 32:30
 
-“Amiirrada woqooyi oo dhan iyo dhammaan reer Sidon waa halkaas; waxay hoos ugu dhaadhaceen kuwa la dilay iyagoo ceebaysan inkastoo argagaxa
-ay ku faafiyeen awooddooda. Waxay ku nasanayaan iyagoo aan gudnayn kuwa seef la dilay waxayna la qaataan ceebtooda kuwa hoos ugu dhaadhaca
-godka.
+“Amiirrada woqooyi oo dhan iyo dhammaan reer Sidon waa halkaas; waxay hoos ugu dhaadhaceen kuwa la dilay iyagoo ceebaysan inkastoo argagax ay ku ridi jireen awooddooda.
+Waxay iyagoo aan gudnayn la jiifaan kuwa seef lagu dilay, waxayna ceebtooda la qaadaan kuwa hoos ugu dhaadhaca godka.
 
 ## Yexesqeel 32:31
 

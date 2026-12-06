@@ -73,10 +73,7 @@ Rabbigu wuxuu ku dhaartay kibirka Yacquub:
 
 ## Aamos 8:13
 
-Maalintaas
-
-> gabdhaha quruxda badan
-> iyo wiilasha xoogga leh ayaa harraad la suuxi doona.
+Maalintaas gabdhaha quruxda badan iyo wiilasha xoogga leh ayaa harraad la suuxi doona.
 
 ## Aamos 8:14
 

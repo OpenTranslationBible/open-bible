@@ -67,7 +67,7 @@ U fiirso oo dhegayso codkiisa; ha ku caasinnina isaga, waayo, ma cafin doono xad
 Haddii aad si dhab ah u addeecdo codkiisa oo aad samayso wax kasta oo aan idhaahdo, waxaan noqon doonaa cadowga cadowgaaga oo aan ka soo horjeedsan doonaa kuwa ku soo horjeeda.
 
 ## Baxniintii 23:23
-Malaa'igaygu wuxuu horay kuu soo mari doonaa oo wuxuu ku geyn doonaa dhulka Amoriga, Xittiga, Fereeziga, Kana'aniga, Xiwiga, iyo Yebuusiga, oo waan baabbi'in doonaa gebi ahaanba.
+Malaa'igaygu wuxuu horay kuu soo mari doonaa oo wuxuu ku geyn doonaa dhulka Amoriga, Xittiga, Fereeziga, Kancaaniga, Xiwiga, iyo Yebuusiga, oo waan baabbi'in doonaa gebi ahaanba.
 
 ## Baxniintii 23:24
 Ha u sujuudin ilaahyadooda ama ha u adeegina ama ha raacin dhaqankooda. Waa inaad burburisaa oo aad jajabisaan dhagaxyadooda quduuska ah.
@@ -82,7 +82,7 @@ mana jiri doonto mid dhicis ah ama madhalays ah dhulkiinna. Waxaan idin siin doo
 “Waxaan horay kuu soo diri doonaa argagaxayga oo waxaan ku dhex tuuri doonaa jahawareer quruun kasta oo aad la kulanto. Waxaan ka dhigi doonaa dhammaan cadowgaaga inay dhabarkaaga jeestaan oo ay cararaan.
 
 ## Baxniintii 23:28
-Waxaan horay kuu soo diri doonaa aboor si ay uga kaxeeyaan Xiwiga, Kana'aniga, iyo Xittiga jidkaaga.
+Waxaan horay kuu soo diri doonaa aboor si ay uga kaxeeyaan Xiwiga, Kancaaniga, iyo Xittiga jidkaaga.
 
 ## Baxniintii 23:29
 Kuma kaxeeyn doono hortiinna hal sano gudaheed, si dhulku uusan u noqon cidlo iyo xayawaanka duurjoogta ahna uusan u noqon kuwo aad u tiro badan.

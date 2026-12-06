@@ -17,7 +17,7 @@
 > Halkaas ayuu ku jejebiyey fallaadhihii ololayey,  
 > Gaashaankii, seefkii, iyo qalabkii dagaalka.
 
-> Selaah
+> Selah
 
 ---
 
@@ -54,7 +54,7 @@
 > Markii Eebbe kacay inuu xukumo,  
 > Si uu u badbaadiyo kuwa dhulka ku dulman oo dhan.
 
-> Selaah
+> Selah
 
 ## Sabuurradii 76:10
 

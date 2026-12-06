@@ -70,7 +70,7 @@ Markaasaa teendhadii la kala furfuray, oo reer Gershon iyo reer Merari, oo iyada
 
 ## Tirintii 10:18
 
-Calanka xerada Re'uuben ayaa xigtay, iyadoo loo kala qaybiyey, oo Eliisu'ur ina Shede'uur ayaa madax ka ahaa.
+Calanka xerada Ruubeen ayaa xigtay, iyadoo loo kala qaybiyey, oo Eliisu'ur ina Shede'uur ayaa madax ka ahaa.
 
 ## Tirintii 10:19
 

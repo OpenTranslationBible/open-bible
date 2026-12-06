@@ -16,7 +16,7 @@ iyo wixii uu ku sameeyey ciidankii Masar, faraskooda iyo gaadhifardoodkooda, mar
 iyo wixii uu idiin sameeyey cidlada ilaa aad meeshaan timaadeen;
 
 ## Sharciga Kunoqoshadiisa 11:6
-iyo wixii uu ku sameeyey Daataan iyo Abiiraam, wiilashii Eliyaab, wiilkii Re'uubeen, markii dhulku afkiisa furay oo liqay iyaga, reerahooda, teendhooyinkooda, iyo wax kasta oo nool oo iyaga ka mid ahaa, dhexda reer binu Israa'iil oo dhan—
+iyo wixii uu ku sameeyey Daataan iyo Abiiraam, wiilashii Eliyaab, wiilkii Ruubeen, markii dhulku afkiisa furay oo liqay iyaga, reerahooda, teendhooyinkooda, iyo wax kasta oo nool oo iyaga ka mid ahaa, dhexda reer binu Israa'iil oo dhan—
 
 ## Sharciga Kunoqoshadiisa 11:7
 laakiin indhihiinna ayaa arkay dhammaan shuqulladii waaweynaa ee Eebbe sameeyey.
@@ -88,7 +88,7 @@ iyo habaarka haddii aydnaan addeecin amarrada Eebbe Ilaahiinna ah, laakiin aad k
 Waxaana dhici doonta, marka Eebbe Ilaahiinna ah idin geliyo dhulka aad u gelaysaan inaad hantidaan, inaad ku dhawaaqdaan barakada Buur Gerisiim iyo habaarka Buur Ceebaal.
 
 ## Sharciga Kunoqoshadiisa 11:30
-Miyayna ku oolin Urdun ka gudubkeeda, dhinaca galbeed, dhanka qorrax dhaca, dhulka Kana'aaniyiinta ku nool Carabaax, ka soo horjeedka Gilgaal, agagaarka geedaha waaweyn ee Moreh?
+Miyayna ku oolin Urdun ka gudubkeeda, dhinaca galbeed, dhanka qorrax dhaca, dhulka Kancaaniyiinta ku nool Carabaax, ka soo horjeedka Gilgaal, agagaarka geedaha waaweyn ee Moreh?
 
 ## Sharciga Kunoqoshadiisa 11:31
 Waayo, waxaad ku dhowdihiin inaad Urdun ka gudubtaan si aad u gashaan oo aad u hantidaan dhulka Eebbe Ilaahiinna ah idin siinayo, oo waxaad ku hanti doontaan oo aad ku noolaataan,

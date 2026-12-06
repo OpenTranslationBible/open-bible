@@ -114,10 +114,10 @@ Markaasaa Bathsheba tidhi, “Si fiican; waxaan boqorka kuu hadli doonaa.”
 
 ## 1 Boqorradii 2:19
 
-Markaasaa Bathsheba u tagtay Boqor Sulaymaan inay u hadasho Adoniyaah.  
-Boqorkuna wuxuu u kacay inuu la kulmo oo u sujuudo,  
+Markaasaa Bathsheba u tagtay Boqor Sulaymaan inay ugala hadasho Adoniyaah.  
+Boqorkuna wuu u kacay inuu iyada ka hor tago, wuuna u sujuuday,  
 oo wuxuu ku fadhiistay carshigiisa  
-oo wuxuu carshiga u dhigay hooyadii boqorka,  
+oo wuxuu carshi u dhigay hooyadii boqorka,  
 oo waxay ku fadhiisatay gacantiisa midig.
 
 ## 1 Boqorradii 2:20

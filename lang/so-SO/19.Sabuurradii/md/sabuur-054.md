@@ -20,7 +20,7 @@
 > Oo niman aan naxariis lahayn ayaa naftayda doondoonay;  
 > Iyagu Eebbe hortooda ma dhigin.
 
-> Selaah
+> Selah
 
 ---
 

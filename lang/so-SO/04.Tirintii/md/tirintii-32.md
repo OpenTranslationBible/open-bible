@@ -118,7 +118,7 @@ Muuse wuxuu iyaga ku amray, “Haddii wiilashii Gaad iyo Ruubeen, nin kasta oo d
 
 ## Tirintii 32:30
 
-Laakiin haddii aysan idinla gudbin hubaysan, waa inay aqbalaan dhaxalkooda idinka dhexdiinna Kana'aan.”
+Laakiin haddii aysan idinla gudbin hubaysan, waa inay aqbalaan dhaxalkooda idinka dhexdiinna Kancaan.”
 
 ## Tirintii 32:31
 
@@ -126,7 +126,7 @@ Wiilashii Gaad iyo Ruubeen waxay ugu jawaabeen, “Sida Eebbe ugu hadlay addoomm
 
 ## Tirintii 32:32
 
-Waxaan Urdun ka gudbi doonnaa hubaysan hortiisa Eebbe Kana'aan, laakiin hantida dhaxalkayagu waxay nala sii ahaan doontaa dhinacan Urdun.”
+Waxaan Urdun ka gudbi doonnaa hubaysan hortiisa Eebbe Kancaan, laakiin hantida dhaxalkayagu waxay nala sii ahaan doontaa dhinacan Urdun.”
 
 ## Tirintii 32:33
 

@@ -32,7 +32,7 @@ Sidaas daraaddeed waxay gooni u dhigeen Qedesh oo ku taal Galili ee buuraha Naft
 
 ## Yashuuca 20:8
 
-Iyo dhanka bari ee Urdun ee Yerixoo, waxay doorteen Beeser oo ku taal cidlada ee dhulka sare ka tirsan qabiilka Reuben, Raamood oo ku taal Gilecaad ka tirsan qabiilka Gaad, iyo Goolaan oo ku taal Baashaan ka tirsan qabiilka Manaseh.
+Iyo dhanka bari ee Urdun ee Yerixoo, waxay doorteen Beeser oo ku taal cidlada ee dhulka sare ka tirsan qabiilka Ruubeen, Raamood oo ku taal Gilecaad ka tirsan qabiilka Gaad, iyo Goolaan oo ku taal Baashaan ka tirsan qabiilka Manaseh.
 
 ## Yashuuca 20:9
 

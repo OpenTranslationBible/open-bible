@@ -238,11 +238,11 @@ Markii xertiisa Yacquub iyo Yooxanaa arkeen taas, waxay weydiiyeen, “Rabbiyow,
 
 ## Luukos 9:55
 
-Laakiin Ciise wuxuu u jeestay oo canaantay iyaga.
+Laakiin Ciise wuu u jeestay oo canaantay iyaga [oo wuxuu yidhi, “Ma garanaysaan ruuxa aad ka timaadeen.”].
 
 ## Luukos 9:56
 
-Markaasuu isaga iyo xertiisa u dhaqaaqeen tuulo kale.
+[Waayo, Wiilka Aadanahu uma iman inuu naftaha dadka baabbi'iyo, laakiin inuu badbaadiyo.] Markaasuu isaga iyo xertiisa u dhaqaaqeen tuulo kale.
 
 ---
 

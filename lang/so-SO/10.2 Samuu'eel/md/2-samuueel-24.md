@@ -38,7 +38,7 @@ waxayna yimaadeen Daan-yaan oo ku wareegeen Saydoon.
 
 ## 2 Samuu'eel 24:7
 
-Waxayna yimaadeen qalcaddii Turos iyo dhammaan magaalooyinkii Xiwiga iyo Kan'aaniyiinta,  
+Waxayna yimaadeen qalcaddii Turos iyo dhammaan magaalooyinkii Xiwiga iyo Kancaaniyiinta,  
 waxayna u baxeen koonfurta Yahuudah, ilaa Bi'ir Shebac.
 
 ## 2 Samuu'eel 24:8

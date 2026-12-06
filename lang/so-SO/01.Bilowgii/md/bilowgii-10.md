@@ -22,7 +22,7 @@ Kuwani, dadka badda ayaa ku faafay dhulkooda qabiilooyinkooda iyo afafkooda, mid
 
 ## Bilowgii 10:6
 
-Farcankii Xaam waxaa ka mid ahaa Kuush, Masar, Fuud, iyo Kanaan.
+Farcankii Xaam waxaa ka mid ahaa Kuush, Masar, Fuud, iyo Kancaan.
 
 ## Bilowgii 10:7
 
@@ -58,7 +58,7 @@ Pathrusites, Kasluhites (oo Filistiiniyiinta ka soo farcameen), iyo Kaftorites.
 
 ## Bilowgii 10:15
 
-Kanaan curadkiisii wuxuu ahaa Saydoon, wuxuuna sidoo kale ahaa awoowgii Xittiyiin,
+Kancaan curadkiisii wuxuu ahaa Saydoon, wuxuuna sidoo kale ahaa awoowgii Xittiyiin,
 
 ## Bilowgii 10:16
 
