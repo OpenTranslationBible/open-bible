@@ -130,7 +130,7 @@ Nå til plyndringen, Moab!"
 ## 2 Kongebok 3:24
 
 Men da moabittene kom til Israels leir, reiste israelittene seg og slo dem ned.  
-De flyktet foran Israel, som forfulgte dem og slo dem ned.
+De flyktet foran Israel, som trengte inn i landet deres og slo dem ned.
 
 ## 2 Kongebok 3:25
 

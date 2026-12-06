@@ -151,7 +151,7 @@ Elkanas avkom var:
 
 Elkana:
 
-> Elkana som fikk sønnen, Sofai som fikk sønnen, Nahat,
+> Elkana som fikk sønnen, Sofai som fikk sønnen, Nahat som fikk sønnen,
 
 ## 1 Krønikebok 6:27
 
@@ -171,7 +171,7 @@ Samuels avkom var:
 
 Sønnene til Merari var:
 
-> Mahli, Libni som fikk sønnen, Sjimi som fikk sønnen, Ussa,
+> Mahli, Libni som fikk sønnen, Sjimi som fikk sønnen, Ussa som fikk sønnen,
 
 ## 1 Krønikebok 6:30
 

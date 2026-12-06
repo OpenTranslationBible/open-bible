@@ -10,7 +10,7 @@ Jeg søkte ham, men fant ham ikke.
 
 Jeg må stå opp nå og gå omkring i byen;  
 På gatene og på torgene.  
-Jeg må søke ham som min sjel elsker.”  
+Jeg må søke ham som min sjel elsker.  
 Jeg søkte ham, men fant ham ikke.
 
 ## Høysangen 3:3

@@ -37,10 +37,7 @@
 ## Salme 95:7
 
 > For Han er vår Gud,  
-> Og vi er Hans folk, flokken Han leder.
-
----
-
+> Og vi er Hans folk, flokken Han leder.  
 > I dag, om dere hører Hans røst,
 
 ## Salme 95:8

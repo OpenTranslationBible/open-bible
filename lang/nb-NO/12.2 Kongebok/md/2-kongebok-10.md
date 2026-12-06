@@ -2,9 +2,9 @@
 
 ## 2 Kongebok 10:1
 
-Ahab hadde nå sytti sønner i Samaria.  
+Akab hadde nå sytti sønner i Samaria.  
 Så Jehu skrev brev og sendte dem til Samaria,  
-til herskerne i Jisre’el, de eldste og vokterne for Ahabs sønner, og sa:
+til herskerne i Jisre’el, de eldste og vokterne for Akabs sønner, og sa:
 
 ## 2 Kongebok 10:2
 
@@ -60,12 +60,12 @@ Men hvem drepte alle disse?
 ## 2 Kongebok 10:10
 
 Vit da at ingenting skal falle til jorden av Herrens ord,  
-som Herren talte om Ahabs hus,  
+som Herren talte om Akabs hus,  
 for Herren har gjort det Han talte gjennom sin tjener Elia.”
 
 ## 2 Kongebok 10:11
 
-Så slo Jehu ned alle som var igjen av Ahabs hus i Jisre’el,  
+Så slo Jehu ned alle som var igjen av Akabs hus i Jisre’el,  
 og alle hans store menn, hans bekjente og hans prester,  
 til han ikke lot noen overlevende være igjen.
 
@@ -109,7 +109,7 @@ Så lot han ham kjøre i sin vogn.
 
 ## 2 Kongebok 10:17
 
-Da han kom til Samaria, slo han ned alle som var igjen av Ahab i Samaria,  
+Da han kom til Samaria, slo han ned alle som var igjen av Akab i Samaria,  
 til han hadde eliminert dem, i henhold til Herrens ord som Han talte til Elia.
 
 ---
@@ -117,7 +117,7 @@ til han hadde eliminert dem, i henhold til Herrens ord som Han talte til Elia.
 ## 2 Kongebok 10:18
 
 Så samlet Jehu alt folket og sa til dem,  
-“Ahab tjente Ba’al litt; Jehu vil tjene ham mye.
+“Akab tjente Ba’al litt; Jehu vil tjene ham mye.
 
 ## 2 Kongebok 10:19
 
@@ -187,7 +187,7 @@ som fikk Israel til å synde—spesielt gullkalvene som var i Betel og Dan.
 
 Og Herren sa til Jehu,  
 “Fordi du har gjort godt i å utføre det som er rett i Mine øyne,  
-og har gjort med Ahabs hus i samsvar med alt som var i Mitt hjerte,  
+og har gjort med Akabs hus i samsvar med alt som var i Mitt hjerte,  
 skal dine sønner til fjerde generasjon sitte på Israels trone.”
 
 ## 2 Kongebok 10:31

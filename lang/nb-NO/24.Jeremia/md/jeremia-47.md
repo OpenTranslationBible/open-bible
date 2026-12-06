@@ -4,33 +4,25 @@
 Herrens ord som kom til profeten Jeremia angående filisterne før farao angrep Gaza.
 
 ## Jeremia 47:2  
-Så sier Herren, hærskarenes Gud: “Se, vann stiger opp fra nord—  
-de vil bli en overstrømmende flom, og vil oversvømme landet og alt som fyller det;  
-Byen, og de som bor i den, vil gå ned; krigere vil rope ut den dagen.
+Så sier Herren: “Se, vann stiger opp fra nord;  
+det blir til en flom som går over sine bredder og oversvømmer landet og alt som fyller det,  
+byen og dem som bor i den. Folket skal skrike, og alle som bor i landet, skal jamre
 
 ## Jeremia 47:3  
-Lyden av skjoldet og sverdet,  
-Lyden av kampropet!  
-For Herren ødelegger filisternes land og utsletter innbyggerne på kystene.
+ved lyden av de galopperende hovene til hans hingster,  
+ved drønnet av hans vogner og skramlet av hjulene. Fedrene snur seg ikke for å hjelpe sønnene sine; hendene deres henger slapt ned.
 
 ## Jeremia 47:4  
-Skallethet har kommet over Gaza;  
-Ashkelon er fullstendig avskåret;  
-Orem og Gaza vil bli skamfulle;  
-De har forlatt sin selvtillit;  
-Kongen og hans fyrster har dratt sammen.
+For dagen er kommet da alle filisterne skal ødelegges  
+og hver eneste gjenværende forbundsfelle skal skjæres bort fra Tyrus og Sidon. Ja, Herren skal snart ødelegge filisterne, resten fra kystene ved Kaftor.
 
 ## Jeremia 47:5  
-Å rest av kystlandet,  
-Hvor lenge vil du skjære deg selv?  
-Herren har skapt deg;  
-Han vil straffe deg hardt, og gjenopprette deg til helse.
+Skallethet er kommet over Gaza; Asjkelon er brakt til taushet. Du rest av deres dal,  
+hvor lenge vil du skjære i deg selv?
 
 ## Jeremia 47:6  
-For Herren, hærskarenes Gud, sier: “Se, katastrofe kommer over kystlandet—  
-over filisterne—og stor ødeleggelse.
+‘Å, du Herrens sverd, hvor lenge før du får ro? Vend tilbake til sliren din; hold opp og vær stille!’
 
 ## Jeremia 47:7  
-Skallethet har kommet over Gaza; Ashkelon er fullstendig avskåret;  
-Orem og Gaza er skamfulle;  
-De har gått i fangenskap sammen.”
+Hvordan kan det få ro når Herren har gitt det befaling? Han har satt det mot Asjkelon  
+og mot kysten ved havet.”

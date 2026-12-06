@@ -2,7 +2,7 @@
 
 ## Esekiel 39:1
 
-"Og du, menneskesønn, profeter mot Gog og si: ‘Så sier Herren Gud: Se, jeg er imot deg, Gog, fyrste over Rosj, Mesjek og Tubal.
+"Og du, menneskesønn, profeter mot Gog og si: ‘Så sier Herren Gud: Se, jeg er imot deg, Gog, øverste fyrste over Mesjek og Tubal.
 
 ## Esekiel 39:2
 

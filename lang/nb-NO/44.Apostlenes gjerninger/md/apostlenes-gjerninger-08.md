@@ -162,7 +162,7 @@ Mens de reiste langs veien, kom de til noe vann, og evnukken sa: "Se, her er van
 
 ## Apostlenes gjerninger 8:37
 
-[Denne versen er tradisjonelt inkludert i noen manuskripter: "Filip sa: 'Hvis du tror av hele ditt hjerte, kan du.' Og han svarte: 'Jeg tror at Jesus Kristus er Guds Sønn.'"]
+[Filip sa: "Hvis du tror av hele ditt hjerte, kan du det." Og han svarte: "Jeg tror at Jesus Kristus er Guds Sønn."]
 
 ## Apostlenes gjerninger 8:38
 

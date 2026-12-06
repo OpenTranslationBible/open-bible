@@ -4,10 +4,10 @@
 Herrens ord kom til meg, og det lød:
 
 ## Esekiel 38:2
-«Menneskesønn, vend ditt ansikt mot Gog i landet Magog, fyrsten over Rosj, Mesjek og Tubal, og profetér mot ham.
+«Menneskesønn, vend ditt ansikt mot Gog i landet Magog, den øverste fyrsten over Mesjek og Tubal, og profetér mot ham.
 
 ## Esekiel 38:3
-Og si: ‘Så sier Herren Gud: Se, jeg er imot deg, Gog, fyrste over Rosj, Mesjek og Tubal.
+Og si: ‘Så sier Herren Gud: Se, jeg er imot deg, Gog, øverste fyrste over Mesjek og Tubal.
 
 ## Esekiel 38:4
 Jeg vil vende deg om, sette kroker i dine kjever og føre deg ut med hele din hær, hester og ryttere, alle praktfullt kledd, en stor skare med skjold og brynje, alle med sverd i hånd.

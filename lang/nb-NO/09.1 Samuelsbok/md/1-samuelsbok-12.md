@@ -37,7 +37,7 @@ Da Jakob dro inn i Egypt og deres fedre ropte til Herren, sendte Herren Moses og
 
 ## 1 Samuel 12:9
 
-Men de glemte Herren sin Gud, og derfor lot Han dem falle i Sisera, hærføreren i Hasors hær, og i filisternes hånd, og i Moabs konges hånd, og de kjempet mot dem.
+Men de glemte Herren sin Gud, og derfor lot Han dem falle i hånden på Sisera, hærføreren i Hasors hær, og i filisternes hånd, og i Moabs konges hånd, og de kjempet mot dem.
 
 ## 1 Samuel 12:10
 

@@ -55,7 +55,7 @@ De gjorde dette, og da Aron rakte ut sin hånd med staven og slo støvet på bak
 Trollmennene forsøkte å frembringe mygg med sine hemmelige kunster, men de kunne ikke. Det var mygg på mennesker og dyr overalt.
 
 ## 2. Mosebok 8:19
-Trollmennene sa til farao: «Dette er Guds verk.» Men faraos hjerte var hardt, og han ville ikke lytte, akkurat som Herren hadde sagt.
+Trollmennene sa til farao: «Dette er Guds finger.» Men faraos hjerte var hardt, og han ville ikke lytte, akkurat som Herren hadde sagt.
 
 ## 2. Mosebok 8:20
 Da sa Herren til Moses: «Stå opp tidlig om morgenen og konfronter farao når han går til elven og si til ham: ‘Dette er hva Herren sier: La mitt folk dra, så de kan tjene meg.

@@ -186,5 +186,5 @@ Og konflikt og krig vedvarte mellom Rehabeam og Jeroboam gjennom hele deres regj
 
 Og Rehabeam hvilte med sine forfedre  
 og ble begravet med dem i Davids by.  
-Og hans mors navn var Na’ama, ammonitten.  
+Og hans mors navn var Na’ama, ammonittkvinnen.  
 Og hans sønn Abiam etterfulgte ham som konge.

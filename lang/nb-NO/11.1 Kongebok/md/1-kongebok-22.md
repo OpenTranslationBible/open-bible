@@ -49,7 +49,7 @@ Nå satt kongen av Israel og Josjafat, kongen av Juda, på sine troner, kledd i 
 
 ## 1 Kongebok 22:11
 
-Sakarja, sønn av Kenaanah, hadde laget jernhorn, og han sa: "Dette sier Herren: Med disse skal du stange arameerne til de er ødelagt."
+Sidkia, sønn av Kenaana, hadde laget jernhorn, og han sa: "Dette sier Herren: Med disse skal du stange arameerne til de er ødelagt."
 
 ## 1 Kongebok 22:12
 
@@ -118,7 +118,7 @@ Herren har bestemt ulykke for deg."
 
 ## 1 Kongebok 22:24
 
-Da kom Sakarja, sønn av Kenaanah, fram til Mika og slo ham på kinnet.  
+Da kom Sidkia, sønn av Kenaana, fram til Mika og slo ham på kinnet.  
 Han sa: "Hvilken vei gikk Herrens ånd fra meg for å tale til deg?"
 
 ## 1 Kongebok 22:25
@@ -146,7 +146,7 @@ Derfor dro kongen av Israel og Josjafat, kongen av Juda, til Ramot i Gilead.
 
 ## 1 Kongebok 22:30
 
-Kongen av Israel sa til Josjafat: "Jeg vil forkledde meg når jeg går i kamp, men du ha på deg dine kongelige klær."  
+Kongen av Israel sa til Josjafat: "Jeg vil forkle meg når jeg går i kamp, men du ha på deg dine kongelige klær."  
 Så forkledde kongen av Israel seg og gikk i kamp.
 
 ## 1 Kongebok 22:31
@@ -207,52 +207,55 @@ Josjafat var trettifem år gammel da han begynte å regjere, og han regjerte i J
 
 ## 1 Kongebok 22:43
 
-Han fulgte i sin far Asas veier og vek ikke av fra dem; han gjorde det som var rett i Herrens øyne.  
-Likevel ble ikke offerhaugene fjernet, og folket fortsatte å ofre og brenne røkelse der.
+Han fulgte i sin far Asas veier og vek ikke av fra dem; han gjorde det som var rett i Herrens øyne.
 
 ## 1 Kongebok 22:44
+
+Likevel ble ikke offerhaugene fjernet, og folket fortsatte å ofre og brenne røkelse der.
+
+## 1 Kongebok 22:45
 
 Josjafat opprettholdt fredelige forhold med kongen av Israel.
 
 ---
 
-## 1 Kongebok 22:45
+## 1 Kongebok 22:46
 
 Når det gjelder resten av Josjafats gjerninger, de mektige gjerningene han utførte og kampene han kjempet—er de ikke skrevet i Krønikerboken til Judas konger?
 
-## 1 Kongebok 22:46
+## 1 Kongebok 22:47
 
 Han fjernet fra landet de gjenværende mannlige tempelprostituerte som var igjen fra hans far Asas dager.
 
-## 1 Kongebok 22:47
+## 1 Kongebok 22:48
 
 Det var ingen konge i Edom; en stedfortreder styrte i stedet for en konge.
 
-## 1 Kongebok 22:48
+## 1 Kongebok 22:49
 
 Josjafat bygde Tarsis-skip for å seile til Ofir etter gull, men de seilte aldri, for de ble vraket ved Esjon-Geber.
 
-## 1 Kongebok 22:49
+## 1 Kongebok 22:50
 
 I denne perioden foreslo Akasja, sønn av Akab, til Josjafat: "La mine menn seile med dine," men Josjafat avslo.
 
 ---
 
-## 1 Kongebok 22:50
+## 1 Kongebok 22:51
 
 Josjafat ble lagt til hvile med sine forfedre og ble begravet med dem i sin far Davids by.  
 Og hans sønn Joram etterfulgte ham som konge.
 
 ---
 
-## 1 Kongebok 22:51
+## 1 Kongebok 22:52
 
 Akasja, sønn av Akab, begynte å regjere over Israel i Samaria i det syttende året av Josjafat, kongen av Juda, og han regjerte over Israel i to år.
 
-## 1 Kongebok 22:52
+## 1 Kongebok 22:53
 
 Han gjorde det som var ondt i Herrens øyne og vandret i sin fars og mors veier og i Jeroboams vei, sønn av Nebat, som fikk Israel til å synde.
 
-## 1 Kongebok 22:53
+## 1 Kongebok 22:54
 
 Han tjente og tilba Baal og vakte Herrens, Israels Guds, vrede, akkurat som hans far hadde gjort.

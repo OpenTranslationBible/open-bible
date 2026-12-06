@@ -26,11 +26,11 @@ Dette er Han som kom ved vann og blod, Jesus Kristus; ikke med vannet alene, men
 
 ## 1 Johannes 5:7
 
-For det er disse tre som vitner:
+For det er disse tre som vitner [i himmelen: Faderen, Ordet og Den Hellige Ånd; og disse tre er ett.
 
 ## 1 Johannes 5:8
 
-Ånden, vannet og blodet; og de tre er i harmoni.
+Og tre vitner på jorden]: Ånden, vannet og blodet; og de tre er i harmoni.
 
 ## 1 Johannes 5:9
 

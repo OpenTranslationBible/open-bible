@@ -56,7 +56,7 @@ For den som opphøyer seg selv skal bli ydmyket, og den som ydmyker seg selv ska
 
 ## Matteus 23:14
 
-[14]
+[Ve dere, skriftlærde og fariseere, hyklere! Dere sluker enkers hus og ber lange bønner for syns skyld. Derfor skal dere få en mye strengere dom.]
 
 ## Matteus 23:15
 

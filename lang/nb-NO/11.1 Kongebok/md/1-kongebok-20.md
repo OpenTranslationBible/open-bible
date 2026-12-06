@@ -6,7 +6,7 @@ Nå samlet Ben-Hadad, kongen av Aram, hele sin hær. Trettito konger var med ham
 
 ## 1 Kongebok 20:2
 
-Han sendte budbringere inn i byen til Ahab, Israels konge, og sa,
+Han sendte budbringere inn i byen til Akab, Israels konge, og sa,
 
 ## 1 Kongebok 20:3
 
@@ -59,18 +59,18 @@ Så gjorde de seg klare til å angripe byen.
 
 ## 1 Kongebok 20:13
 
-Da kom en profet til Ahab, Israels konge, og sa: "Dette sier Herren: Har du sett denne store hæren? Jeg vil overgi den i din hånd i dag, og du skal vite at jeg er Herren."
+Da kom en profet til Akab, Israels konge, og sa: "Dette sier Herren: Har du sett denne store hæren? Jeg vil overgi den i din hånd i dag, og du skal vite at jeg er Herren."
 
 ## 1 Kongebok 20:14
 
-Ahab spurte: "Ved hvem?"  
+Akab spurte: "Ved hvem?"  
 Og han sa: "Dette sier Herren: Ved de unge offiserene til distriktsguvernørene."  
-Da spurte Ahab: "Hvem skal begynne slaget?"  
+Da spurte Akab: "Hvem skal begynne slaget?"  
 Og han svarte: "Du skal."
 
 ## 1 Kongebok 20:15
 
-Så samlet Ahab de unge offiserene til distriktsguvernørene, 232 i alt.  
+Så samlet Akab de unge offiserene til distriktsguvernørene, 232 i alt.  
 Deretter samlet han resten av hæren — alle israelittene — som talte syv tusen.
 
 ## 1 Kongebok 20:16
@@ -165,19 +165,19 @@ Kanskje han vil spare ditt liv."
 
 Så kledde de seg i sekkestrie og tau, og gikk til Israels konge og sa,  
 "Din tjener Ben-Hadad sier: Vær så snill, la meg leve."  
-Ahab svarte, "Er han fortsatt i live? Han er min bror."
+Akab svarte, "Er han fortsatt i live? Han er min bror."
 
 ## 1 Kongebok 20:33
 
 Mennene tok det som et godt tegn og svarte raskt, "Ja, Ben-Hadad er din bror."  
-Ahab sa, "Gå og hent ham."  
-Så kom Ben-Hadad ut, og Ahab lot ham komme opp i vognen.
+Akab sa, "Gå og hent ham."  
+Så kom Ben-Hadad ut, og Akab lot ham komme opp i vognen.
 
 ## 1 Kongebok 20:34
 
 Ben-Hadad sa, "Jeg vil gi tilbake byene min far tok fra din far.  
 Du kan sette opp markedsområder for deg selv i Damaskus, som min far gjorde i Samaria."  
-Ahab sa, "På grunnlag av denne avtalen vil jeg la deg gå."  
+Akab sa, "På grunnlag av denne avtalen vil jeg la deg gå."  
 Så inngikk han en traktat med ham og lot ham gå.
 
 ---
@@ -193,7 +193,7 @@ Men mannen nektet å slå ham.
 Så sa profeten til ham,  
 "Fordi du ikke har adlydt Herrens røst,  
 så snart du forlater meg, vil en løve drepe deg."  
-Og så snart han forlot, fant en løve ham og drepte ham.
+Og så snart han hadde gått, fant en løve ham og drepte ham.
 
 ## 1 Kongebok 20:37
 

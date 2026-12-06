@@ -29,10 +29,7 @@
 ## Salme 20:5
 
 > Vi vil juble over din seier,  
-> Og i vår Guds navn vil vi løfte våre bannere.
-
----
-
+> Og i vår Guds navn vil vi løfte våre bannere.  
 > Måtte Herren oppfylle alle dine bønner.
 
 ---

@@ -2,10 +2,7 @@
 
 ## Salme 106:1
 
-> Lov Herren!
-
----
-
+> Lov Herren!  
 > Takk Herren, for han er god;  
 > for hans miskunnhet varer evig.
 

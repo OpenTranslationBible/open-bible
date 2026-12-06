@@ -7,9 +7,6 @@ En annen dag kom Guds sønner for å fremstille seg for Herren, og Satan kom ogs
 ## Job 2:2
 
 Og Herren sa til Satan: «Hvor kommer du fra?»
-
----
-
 Satan svarte Herren: «Fra å streife omkring på jorden og vandre fram og tilbake på den.»
 
 ---

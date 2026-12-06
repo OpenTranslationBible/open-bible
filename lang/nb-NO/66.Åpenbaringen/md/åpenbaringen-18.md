@@ -131,7 +131,7 @@ Så tok en mektig engel en stein som en stor kvernstein og kastet den i havet, o
 > skal aldri skinne i deg igjen.
 > Brudgommens og brudens stemme
 > skal aldri høres i deg igjen.
-> Dine kjøpmenn var verdens mektige mennesker.
+> For dine kjøpmenn var verdens mektige mennesker.
 > Ved din trolldom ble alle nasjonene forført.
 
 ## Åpenbaringen 18:24

@@ -94,10 +94,6 @@
 > Han lot bekker strømme fra klippen  
 > Og fikk vann til å flyte ned som elver.
 
----
-
-[Salme 78 fortsetter til vers 72; på grunn av lengden, vil du at jeg skal fortsette med **versene 17–72** nå i Markdown, eller pause her og fortsette fra vers 17 i neste melding?]
-
 ## Salme 78:17
 
 > Likevel fortsatte de å synde mot Ham,  
