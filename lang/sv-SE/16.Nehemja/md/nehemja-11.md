@@ -15,9 +15,6 @@ Detta är provinsernas ledare som bosatte sig i Jerusalem. I Judas städer bodde
 ## Nehemja 11:4
 
 Några av Judas och Benjamins söner bodde i Jerusalem.
-
----
-
 Från Judas söner:
 
 > Ataja, son till Ussia, son till Sakarja, son till Amarja,

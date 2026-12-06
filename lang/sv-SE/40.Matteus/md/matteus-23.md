@@ -56,7 +56,7 @@ För den som upphöjer sig själv ska bli förödmjukad, och den som ödmjukar s
 
 ## Matteus 23:14
 
-[14]
+[”Ve er, skriftlärda och fariséer, hycklare! Ni slukar änkors hus och ber långa böner för syns skull. Därför ska ni få en mycket hårdare dom.”]
 
 ## Matteus 23:15
 

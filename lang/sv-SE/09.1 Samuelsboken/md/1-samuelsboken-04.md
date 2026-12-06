@@ -2,10 +2,7 @@
 
 ## 1 Samuelsboken 4:1
 
-Och Samuels ord spreds över hela Israel.
-
----
-
+Och Samuels ord spreds över hela Israel.  
 Nu drog israeliterna ut för att strida mot filistéerna. De slog läger vid Eben-Haeser, och filistéerna slog läger vid Afek.
 
 ## 1 Samuelsboken 4:2

@@ -62,8 +62,7 @@ Kungen kallade då på Siba, Sauls tjänare, och sade till honom,
 ## 2 Samuelsboken 9:10
 
 Du, dina söner och dina tjänare ska arbeta på jorden för honom,  
-och ta in skörden  
-så att din herres sonson kan ha mat;  
+och ta in skörden så att din herres sonson kan ha mat;  
 dock ska Mefiboset, din herres sonson, äta vid mitt bord regelbundet."  
 Siba hade femton söner och tjugo tjänare.
 

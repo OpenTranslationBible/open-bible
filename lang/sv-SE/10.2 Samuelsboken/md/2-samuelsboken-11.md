@@ -20,9 +20,7 @@ Och någon sade,
 
 ## 2 Samuelsboken 11:4
 
-Då sände David budbärare och tog henne, och när hon kom till honom, låg han med henne  
-—nu hade hon renat sig från sin orenhet—  
-sedan återvände hon till sitt hus.
+Då sände David budbärare och tog henne, och när hon kom till honom, låg han med henne—nu hade hon renat sig från sin orenhet—sedan återvände hon till sitt hus.
 
 ## 2 Samuelsboken 11:5
 
@@ -116,8 +114,7 @@ Visste ni inte att de skulle skjuta från muren?
 
 Vem slog Abimelek, Jerubbeshets son?  
 Var det inte en kvinna som kastade en övre kvarnsten på honom från muren så att han dog vid Tebes?  
-Varför gick ni så nära muren?'  
-—då ska du säga,  
+Varför gick ni så nära muren?'—då ska du säga,  
 'Din tjänare Uria, hettiten, är också död.'"
 
 ---

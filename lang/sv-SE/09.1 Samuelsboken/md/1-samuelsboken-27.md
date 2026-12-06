@@ -15,8 +15,7 @@ till Akish, Maoks son, kungen i Gat.
 
 ## 1 Samuelsboken 27:3
 
-Och David bodde hos Akish i Gat, han och hans män, var och en med sin familj—  
-David med sina två hustrur, Ahinoam från Jisreel och Abigail, änkan efter Nabal från Karmel.
+Och David bodde hos Akish i Gat, han och hans män, var och en med sin familj—David med sina två hustrur, Ahinoam från Jisreel och Abigail, änkan efter Nabal från Karmel.
 
 ## 1 Samuelsboken 27:4
 

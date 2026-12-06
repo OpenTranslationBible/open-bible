@@ -182,10 +182,9 @@ Vad gäller Abshai, Joabs bror, var han hövding över de trettio.
 
 ## 1 Krönikeboken 11:21
 
-Han var ärad bland de trettio,
+Han var dubbelt så ärad som de tre och blev deras anförare,
 
-> men han nådde inte upp till de tre.  
-> Och David utsåg honom över sin vakt.
+> fast han inte räknades till de tre.
 
 ---
 

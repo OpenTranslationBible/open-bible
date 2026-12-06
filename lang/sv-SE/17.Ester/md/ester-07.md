@@ -39,9 +39,6 @@ När kungen återvände från palatsets trädgård till platsen för banketten, 
 ## Ester 7:9
 
 Då sade Harbona, en av de eunucker som tjänade kungen: "Se, en galge femtio alnar hög står vid Hamans hus. Han lät göra den för Mordokai, som talade för att hjälpa kungen."
-
----
-
 Kungen sade: "Häng honom på den!"
 
 ## Ester 7:10

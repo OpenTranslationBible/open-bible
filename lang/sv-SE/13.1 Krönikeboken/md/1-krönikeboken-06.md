@@ -151,7 +151,7 @@ Elkanas avkomlingar var:
 
 Elkana:
 
-> Elkana som blev far till, Sofai som blev far till, Nahat,
+> Elkana som blev far till, Sofai som blev far till, Nahat som blev far till,
 
 ## 1 Krönikeboken 6:27
 
@@ -171,7 +171,7 @@ Samuels avkomlingar var:
 
 Meraris söner var:
 
-> Mahli, Libni som blev far till, Shimei som blev far till, Ussa,
+> Mahli, Libni som blev far till, Shimei som blev far till, Ussa som blev far till,
 
 ## 1 Krönikeboken 6:30
 

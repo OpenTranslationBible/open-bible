@@ -14,7 +14,7 @@ I dessa pelargångar låg en mängd sjuka, blinda, lama eller förlamade.
 
 ## Johannes 5:4
 
-[4]
+[Då och då steg en ängel ner i dammen och rörde upp vattnet, och den som först steg i efter att vattnet hade rörts upp blev frisk från vilken sjukdom han än hade.]
 
 ## Johannes 5:5
 

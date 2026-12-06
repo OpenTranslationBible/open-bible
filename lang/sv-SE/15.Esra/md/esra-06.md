@@ -22,8 +22,6 @@ Dessutom ska de guld- och silverföremål från Guds hus, som Nebukadnessar tog 
 
 ---
 
----
-
 ## Esra 6:6
 
 Nu, Tattenai, guvernör över provinsen bortom floden, Shetar-Bosenai, och era kollegor, tjänstemännen i den regionen, håll er borta därifrån.

@@ -138,8 +138,7 @@ och kom mot dem framför balsamträden.
 ## 2 Samuelsboken 5:24
 
 Och det skall vara så, när du hör ljudet av marsch i toppen av balsamträden,  
-då skall du agera snabbt, för Herren har gått ut framför dig  
-för att slå filistéernas armé."
+då skall du agera snabbt, för Herren har gått ut framför dig för att slå filistéernas armé."
 
 ## 2 Samuelsboken 5:25
 

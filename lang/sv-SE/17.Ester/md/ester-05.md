@@ -43,9 +43,6 @@ Haman lämnade den dagen glad och med ett glatt hjärta. Men när han såg Mordo
 ## Ester 5:10
 
 Icke desto mindre behärskade Haman sig och gick hem.
-
----
-
 Han kallade samman sina vänner och Seresh, sin hustru,
 
 ## Ester 5:11

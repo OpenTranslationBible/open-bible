@@ -54,8 +54,8 @@ För både den som helgar och de som helgas är alla från en Fader. Av denna an
 
 och säger,
 
-> ”Jag ska förkunna Ditt namn för Mina bröder
-> och systrar; mitt i församlingen
+> ”Jag ska förkunna Ditt namn för Mina bröder och systrar;
+> mitt i församlingen
 > ska jag sjunga Ditt lov.”
 
 ## Hebreerbrevet 2:13

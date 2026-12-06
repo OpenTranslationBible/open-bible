@@ -131,7 +131,7 @@ Sedan tog en mäktig ängel upp en sten som en stor kvarnsten och kastade den i 
 > ska aldrig mer lysa i dig.
 > Rösten av brudgum och brud
 > ska aldrig mer höras i dig.
-> Dina köpmän var världens mäktiga människor.
+> För dina köpmän var världens mäktiga människor.
 > Genom din trolldom blev alla nationer vilseledda.
 
 ## Uppenbarelseboken 18:24

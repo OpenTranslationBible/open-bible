@@ -29,8 +29,5 @@
 ## Psalm 15:5
 
 > Han lånar inte ut sina pengar orättvist,  
-> Och han tar inte emot mutor mot den oskyldige.
-
----
-
+> Och han tar inte emot mutor mot den oskyldige.  
 > Den som lever på detta sätt kommer att förbli stadig.

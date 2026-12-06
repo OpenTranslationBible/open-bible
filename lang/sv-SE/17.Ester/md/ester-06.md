@@ -25,9 +25,6 @@ Kungens tjänare svarade, "Haman står i gården." Kungen sa, "Ta in honom."
 ## Ester 6:6
 
 När Haman kom in, frågade kungen honom, "Vad bör göras för den man som kungen önskar hedra?"
-
----
-
 Haman tänkte för sig själv, "Vem skulle kungen önska hedra mer än mig?"
 
 ## Ester 6:7
@@ -58,11 +55,8 @@ Efteråt återvände Mordokai till kungens port, men Haman skyndade hem, sörjan
 
 ## Ester 6:13
 
-Haman berättade för Zeresh, sin hustru, och alla sina vänner allt som hade hänt honom.
-
----
-
-Hans visa män och hans hustru Zeresh sa till honom, "Om Mordokai, inför vilken du har börjat falla, är av judisk härkomst, kommer du inte att segra mot honom, utan kommer säkert att gå under."
+Haman berättade för Seresh, sin hustru, och alla sina vänner allt som hade hänt honom.
+Hans visa män och hans hustru Seresh sa till honom, "Om Mordokai, inför vilken du har börjat falla, är av judisk härkomst, kommer du inte att segra mot honom, utan kommer säkert att gå under."
 
 ## Ester 6:14
 

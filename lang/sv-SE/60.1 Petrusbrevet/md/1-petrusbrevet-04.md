@@ -70,9 +70,8 @@ För det är dags för domen att börja med Guds hus; och om det börjar med oss
 
 ## 1 Petrus 4:18
 
-Och
+Och om det är med svårighet som den rättfärdige blir frälst,
 
-> om det är med svårighet som den rättfärdige blir frälst,
 > vad ska då bli av den gudlöse och syndaren?
 
 ## 1 Petrus 4:19

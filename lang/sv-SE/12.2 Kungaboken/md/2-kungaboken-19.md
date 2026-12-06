@@ -67,7 +67,7 @@ Så kommer du att bli räddad?
 
 ## 2 Kungaboken 19:12
 
-Räddade gudarna från de nationer som mina fäder förstörde dem—  
+Räddade gudarna hos de folk som mina fäder förgjorde dem—  
 Gosan, Haran, Resef och Edens söner som var i Telassar?
 
 ## 2 Kungaboken 19:13

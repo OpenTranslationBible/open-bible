@@ -2,10 +2,7 @@
 
 ## Psalm 106:1
 
-> Prisa Herren!
-
----
-
+> Prisa Herren!  
 > Tacka Herren, ty han är god;  
 > Ty hans nåd varar för evigt.
 

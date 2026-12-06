@@ -55,10 +55,7 @@
 
 ## Psalm 79:10
 
-> Varför ska folken säga: "Var är deras Gud?"
-
----
-
+> Varför ska folken säga: "Var är deras Gud?"  
 > Låt vedergällningen för dina tjänares blod som har utgjutits  
 > Bli känd bland folken inför våra ögon.
 

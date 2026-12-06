@@ -172,10 +172,7 @@
 ## Psalm 37:28
 
 > För Herren älskar rättvisa  
-> Och ska inte överge sina trogna;
-
----
-
+> Och ska inte överge sina trogna;  
 > De ska skyddas för evigt,  
 > Men de ondas avkomma ska utrotas.
 

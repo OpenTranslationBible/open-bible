@@ -55,7 +55,7 @@ De gjorde detta, och när Aron räckte ut sin hand med staven och slog markens s
 Trollkarlarna försökte frambringa myggor med sina hemliga konster, men de kunde inte. Det fanns myggor överallt på människor och djur.
 
 ## Andra Mosebok 8:19
-Trollkarlarna sade till farao: "Detta är Guds verk." Men faraos hjärta var hårt, och han ville inte lyssna, precis som Herren hade sagt.
+Trollkarlarna sade till farao: "Detta är Guds finger." Men faraos hjärta var hårt, och han ville inte lyssna, precis som Herren hade sagt.
 
 ## Andra Mosebok 8:20
 Sedan sade Herren till Mose: "Stig upp tidigt på morgonen och möt farao när han går till floden och säg till honom: 'Så säger Herren: Släpp mitt folk, så att de kan tjäna mig.

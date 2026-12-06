@@ -207,52 +207,55 @@ Joshafat var trettiofem år gammal när han började sitt styre, och han regerad
 
 ## 1 Kungaboken 22:43
 
-Han följde i sin fars Asas vägar och avvek inte från dem; han gjorde vad som var rätt i Herrens ögon.  
-Ändå togs inte offerhöjderna bort, och folket fortsatte att offra och bränna rökelse där.
+Han följde i sin fars Asas vägar och avvek inte från dem; han gjorde vad som var rätt i Herrens ögon.
 
 ## 1 Kungaboken 22:44
+
+Ändå togs inte offerhöjderna bort, och folket fortsatte att offra och bränna rökelse där.
+
+## 1 Kungaboken 22:45
 
 Joshafat upprätthöll fredliga relationer med Israels kung.
 
 ---
 
-## 1 Kungaboken 22:45
+## 1 Kungaboken 22:46
 
 Vad gäller resten av Joshafats gärningar, de mäktiga dåd han utförde och de strider han utkämpade—är de inte skrivna i Judas kungars krönikebok?
 
-## 1 Kungaboken 22:46
+## 1 Kungaboken 22:47
 
 Han avlägsnade från landet de återstående manliga kultprostituerade som fanns kvar från hans fars Asas dagar.
 
-## 1 Kungaboken 22:47
+## 1 Kungaboken 22:48
 
 Det fanns ingen kung i Edom; en ställföreträdare styrde i stället för en kung.
 
-## 1 Kungaboken 22:48
+## 1 Kungaboken 22:49
 
 Joshafat byggde Tarshish-skepp för att segla till Ofir för guld, men de seglade aldrig, för de förliste vid Esjon-Geber.
 
-## 1 Kungaboken 22:49
+## 1 Kungaboken 22:50
 
 Under denna period föreslog Ahaziah, Ahabs son, till Joshafat, "Låt mina män segla med dina," men Joshafat avböjde.
 
 ---
 
-## 1 Kungaboken 22:50
+## 1 Kungaboken 22:51
 
 Joshafat lades till vila med sina förfäder och begravdes med dem i sin fader Davids stad.  
 Och hans son Joram efterträdde honom som kung.
 
 ---
 
-## 1 Kungaboken 22:51
+## 1 Kungaboken 22:52
 
 Ahaziah, Ahabs son, började sitt styre över Israel i Samaria under det sjuttonde året av Joshafat, Juda kung, och han regerade över Israel i två år.
 
-## 1 Kungaboken 22:52
+## 1 Kungaboken 22:53
 
 Han gjorde vad som var ont i Herrens ögon och vandrade i sin fars och mors vägar och i Jerobeam, Nebats sons, väg, som fick Israel att synda.
 
-## 1 Kungaboken 22:53
+## 1 Kungaboken 22:54
 
 Han tjänade och tillbad Baal och provocerade Herren, Israels Gud, till vrede, precis som hans far hade gjort.

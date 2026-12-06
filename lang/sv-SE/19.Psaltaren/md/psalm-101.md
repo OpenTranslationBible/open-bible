@@ -10,18 +10,12 @@
 ## Psalm 101:2
 
 > Jag vill sträva efter att följa rättfärdighetens väg.  
-> När ska du besöka mig?
-
----
-
+> När ska du besöka mig?  
 > Jag vill vandra i mitt hus med ett uppriktigt hjärta.
 
 ## Psalm 101:3
 
-> Jag ska inte sätta något värdelöst framför mina ögon;
-
----
-
+> Jag ska inte sätta något värdelöst framför mina ögon;  
 > Jag föraktar de gärningar som de som avviker gör;  
 > Det ska inte fästa sig vid mig.
 

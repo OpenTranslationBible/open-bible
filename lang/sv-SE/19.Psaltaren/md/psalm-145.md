@@ -71,12 +71,9 @@
 ## Psalm 145:13
 
 > Ditt rike är ett evigt rike,  
-> Och ditt herravälde varar genom alla generationer.
-
----
-
+> Och ditt herravälde varar genom alla generationer.  
 > Herren är pålitlig i alla sina löften  
-> och trofast i allt han gör
+> och trofast i allt han gör.
 
 ## Psalm 145:14
 

@@ -29,10 +29,7 @@
 ## Psalm 20:5
 
 > Vi ska jubla över din seger,  
-> Och i vår Guds namn ska vi resa våra baner.
-
----
-
+> Och i vår Guds namn ska vi resa våra baner.  
 > Må Herren uppfylla alla dina önskningar.
 
 ---
