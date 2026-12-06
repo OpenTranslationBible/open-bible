@@ -53,10 +53,7 @@
 
 ## Psalm 88:9
 
-> Mijn oog is vergaan van ellende;
-
----
-
+> Mijn oog is vergaan van ellende;  
 > Ik heb elke dag tot U geroepen, Heer;  
 > Ik heb mijn handen naar U uitgestrekt.
 

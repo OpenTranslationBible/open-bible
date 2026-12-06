@@ -7,9 +7,6 @@ Op een andere dag kwamen de zonen van God om zich voor de Heer te presenteren, e
 ## Job 2:2
 
 En de Heer zei tegen Satan: "Waar kom je vandaan?"
-
----
-
 Satan antwoordde de Heer: "Van het rondzwerven over de aarde en het heen en weer lopen daarop."
 
 ---

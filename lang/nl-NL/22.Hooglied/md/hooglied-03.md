@@ -10,7 +10,7 @@ Ik zocht hem maar vond hem niet.
 
 Ik moet nu opstaan en door de stad gaan;  
 In de straten en op de pleinen.  
-Ik moet hem zoeken die mijn ziel liefheeft.”  
+Ik moet hem zoeken die mijn ziel liefheeft.  
 Ik zocht hem maar vond hem niet.
 
 ## Hooglied 3:3

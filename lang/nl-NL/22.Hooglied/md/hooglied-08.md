@@ -33,9 +33,8 @@ Totdat het haar behaagt.
 ## Hooglied 8:5
 
 Wie is dit die opkomt uit de wildernis  
-Leunend op haar geliefde?”
-
-“Onder de appelboom wekte ik je;  
+Leunend op haar geliefde?  
+Onder de appelboom wekte ik je;  
 Daar ging je moeder in barensnood met jou,  
 Daar was zij in barensnood en baarde jou.
 

@@ -81,8 +81,7 @@ Daarom,
 
 ## 2 Korintiërs 6:18
 
-En
+En Ik zal een vader voor u zijn,
 
-> Ik zal een vader voor u zijn,  
-> En u zult Mijn zonen en dochters zijn,”  
-> Verklaart de Heer Almachtig.
+> en u zult Mijn zonen en dochters zijn,”  
+> verklaart de Heer Almachtig.

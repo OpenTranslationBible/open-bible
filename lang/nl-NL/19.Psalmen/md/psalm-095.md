@@ -37,10 +37,7 @@
 ## Psalm 95:7
 
 > Want Hij is onze God,  
-> En wij zijn Zijn volk, de kudde die Hij hoedt.
-
----
-
+> En wij zijn Zijn volk, de kudde die Hij hoedt.  
 > Heden, als u Zijn stem hoort,
 
 ## Psalm 95:8

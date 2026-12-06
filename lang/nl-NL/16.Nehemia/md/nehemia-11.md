@@ -15,9 +15,6 @@ Dit zijn de hoofden van de provincies die zich in Jeruzalem vestigden. In de ste
 ## Nehemia 11:4
 
 Enkele van de zonen van Juda en Benjamin woonden in Jeruzalem.
-
----
-
 Van de zonen van Juda:
 
 > Athaïa, zoon van Uzzia, zoon van Zecharja, zoon van Amarja,

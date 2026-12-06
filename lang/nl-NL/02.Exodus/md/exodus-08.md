@@ -55,7 +55,7 @@ Ze deden dit, en toen Aäron zijn hand met de staf uitstak en het stof van de gr
 De magiërs probeerden met hun geheime kunsten muggen te maken, maar ze konden het niet. Er waren overal muggen op mensen en dieren.
 
 ## Exodus 8:19
-De magiërs zeiden tegen de farao: “Dit is het werk van God.” Maar het hart van de farao was koppig, en hij wilde niet luisteren, zoals de Heer had gezegd.
+De magiërs zeiden tegen de farao: “Dit is de vinger van God.” Maar het hart van de farao was koppig, en hij wilde niet luisteren, zoals de Heer had gezegd.
 
 ## Exodus 8:20
 Toen zei de Heer tegen Mozes: “Sta vroeg in de ochtend op en confronteer de farao als hij naar de rivier gaat en zeg tegen hem: ‘Dit zegt de Heer: Laat mijn volk gaan, zodat zij mij kunnen dienen.

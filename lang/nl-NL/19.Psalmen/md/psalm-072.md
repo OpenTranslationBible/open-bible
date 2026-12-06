@@ -96,10 +96,7 @@
 ## Psalm 72:17
 
 > Moge zijn naam voor eeuwig voortbestaan;  
-> Moge zijn naam voortduren zolang de zon schijnt;
-
----
-
+> Moge zijn naam voortduren zolang de zon schijnt;  
 > En mogen mensen zich door hem zegenen;  
 > Mogen alle naties hem gezegend noemen.
 

@@ -61,8 +61,8 @@ Dit zegt de Soevereine Heer:
 > Ik zal vele volken van je doen schrikken,
 > en hun koningen zullen beven van angst vanwege jou
 > wanneer ik mijn zwaard voor hen zwaai.
-> Op de dag van je ondergang,
-> zal ieder van hen beven > elk moment voor zijn leven.'
+> Op de dag van je ondergang
+> zal ieder van hen elk moment beven voor zijn leven.'
 
 ## Ezechiël 32:11
 
@@ -93,7 +93,8 @@ Dit verklaart de Soevereine Heer:
 ## Ezechiël 32:15
 
 > 'Wanneer ik het land Egypte verwoest
-> en het beroof van alles wat het vult, > wanneer ik allen die daar wonen neersla,
+> en het beroof van alles wat het vult,
+> wanneer ik allen die daar wonen neersla,
 > dan zullen zij weten dat ik de Heer ben.'
 
 ## Ezechiël 32:16

@@ -162,7 +162,7 @@ Terwijl zij langs de weg reisden, kwamen zij bij wat water, en de eunuch zei: �
 
 ## Handelingen 8:37
 
-[Dit vers is traditioneel opgenomen in sommige manuscripten: "Filippus zei: 'Als u met heel uw hart gelooft, mag het.' En hij antwoordde: 'Ik geloof dat Jezus Christus de Zoon van God is.'"]
+[Filippus zei: “Als u met heel uw hart gelooft, mag het.” En hij antwoordde: “Ik geloof dat Jezus Christus de Zoon van God is.”]
 
 ## Handelingen 8:38
 

@@ -207,52 +207,55 @@ Josafat was vijfendertig jaar oud toen hij begon te regeren, en hij regeerde vij
 
 ## 1 Koningen 22:43
 
-Hij volgde de wegen van zijn vader Asa en week daar niet van af; hij deed wat juist was in de ogen van de Heer.  
-Toch werden de offerhoogten niet verwijderd, en het volk bleef daar offers brengen en wierook branden.
+Hij volgde de wegen van zijn vader Asa en week daar niet van af; hij deed wat juist was in de ogen van de Heer.
 
 ## 1 Koningen 22:44
+
+Toch werden de offerhoogten niet verwijderd, en het volk bleef daar offers brengen en wierook branden.
+
+## 1 Koningen 22:45
 
 Josafat onderhield vreedzame betrekkingen met de koning van Israël.
 
 ---
 
-## 1 Koningen 22:45
+## 1 Koningen 22:46
 
 Wat betreft de rest van de daden van Josafat, de machtige daden die hij verrichtte en de oorlogen die hij voerde—zijn die niet geschreven in het Boek van de Kronieken van de Koningen van Juda?
 
-## 1 Koningen 22:46
+## 1 Koningen 22:47
 
 Hij verwijderde uit het land de rest van de mannelijke tempelprostituees die overgebleven waren uit de dagen van zijn vader Asa.
 
-## 1 Koningen 22:47
+## 1 Koningen 22:48
 
 Er was geen koning in Edom; een plaatsvervanger regeerde in plaats van een koning.
 
-## 1 Koningen 22:48
+## 1 Koningen 22:49
 
 Josafat bouwde schepen van Tarsis om naar Ofir te varen voor goud, maar ze gingen nooit op weg, want ze vergingen bij Ezeon-Geber.
 
-## 1 Koningen 22:49
+## 1 Koningen 22:50
 
 In deze periode stelde Ahazia, de zoon van Achab, aan Josafat voor: "Laat mijn mannen met de uwe meevaren," maar Josafat weigerde.
 
 ---
 
-## 1 Koningen 22:50
+## 1 Koningen 22:51
 
 Josafat werd te ruste gelegd bij zijn voorouders en werd met hen begraven in de stad van zijn vader David.  
 En zijn zoon Joram volgde hem op als koning.
 
 ---
 
-## 1 Koningen 22:51
+## 1 Koningen 22:52
 
 Ahazia, de zoon van Achab, begon zijn regering over Israël in Samaria in het zeventiende jaar van Josafat, koning van Juda, en hij regeerde twee jaar over Israël.
 
-## 1 Koningen 22:52
+## 1 Koningen 22:53
 
 Hij deed wat kwaad was in de ogen van de Heer en volgde de wegen van zijn vader en moeder en de weg van Jerobeam, de zoon van Nebat, die Israël tot zonde had gebracht.
 
-## 1 Koningen 22:53
+## 1 Koningen 22:54
 
 Hij diende en aanbad Baäl en wekte de toorn van de Heer, de God van Israël, op, net zoals zijn vader had gedaan.

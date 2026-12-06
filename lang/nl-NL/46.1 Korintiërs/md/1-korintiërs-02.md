@@ -66,8 +66,8 @@ Maar degene die geestelijk is, beoordeelt alle dingen, maar hijzelf wordt door n
 
 ## 1 Korintiërs 2:16
 
-Want
+Want wie kan de geest van de Heer kennen,
 
-> wie kan de geest van de Heer kennen, om Hem te onderwijzen?
+> om Hem te onderwijzen?
 
 Toch bezitten wij de geest van Christus.

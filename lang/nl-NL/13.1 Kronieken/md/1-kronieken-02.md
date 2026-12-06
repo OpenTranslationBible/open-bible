@@ -6,11 +6,9 @@ Dit waren de zonen van Israël:
 
 > Ruben, Simeon, Levi, Juda, Issaschar, Zebulon,
 
-> Dan, Jozef, Benjamin, Naftali, Gad en Aser
-
 ## 1 Kronieken 2:2
 
-.
+> Dan, Jozef, Benjamin, Naftali, Gad en Aser.
 
 ## 1 Kronieken 2:3
 

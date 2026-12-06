@@ -29,10 +29,7 @@
 ## Psalm 20:5
 
 > Wij zullen juichen over uw overwinning,  
-> En in de naam van onze God zullen wij onze vaandels opheffen.
-
----
-
+> En in de naam van onze God zullen wij onze vaandels opheffen.  
 > Moge de Heer al uw verzoeken vervullen.
 
 ---

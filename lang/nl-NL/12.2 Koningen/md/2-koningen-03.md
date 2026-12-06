@@ -130,7 +130,7 @@ Nu naar de buit, Moab!"
 ## 2 Koningen 3:24
 
 Maar toen de Moabieten het kamp van Israël bereikten, stonden de Israëlieten op en sloegen hen neer.  
-Ze vluchtten voor Israël, die hen achtervolgde en hen neersloeg.
+Ze vluchtten voor Israël, dat hun land binnentrok en hen neersloeg.
 
 ## 2 Koningen 3:25
 

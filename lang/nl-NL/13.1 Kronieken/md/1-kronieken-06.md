@@ -151,7 +151,7 @@ De nakomelingen van Elkana waren:
 
 Elkana:
 
-> Elkana die verwekte, Zofai die verwekte, Nahath,
+> Elkana die verwekte, Zofai die verwekte, Nahath die verwekte,
 
 ## 1 Kronieken 6:27
 
@@ -171,7 +171,7 @@ De nakomelingen van Samuel waren:
 
 De zonen van Merari waren:
 
-> Machli, Libni die verwekte, Simeï die verwekte, Uzza,
+> Machli, Libni die verwekte, Simeï die verwekte, Uzza die verwekte,
 
 ## 1 Kronieken 6:30
 

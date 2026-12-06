@@ -26,8 +26,8 @@ Toen stond David op en sneed in het geheim de slip van Sauls mantel af.
 
 ## 1 Samuël 24:5
 
-Maar daarna voelde David geen vreugde  
-over het afsnijden van de slip van Sauls mantel.
+Maar daarna sloeg Davids geweten hem,  
+omdat hij de slip van Sauls mantel had afgesneden.
 
 ## 1 Samuël 24:6
 

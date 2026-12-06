@@ -94,10 +94,6 @@
 > Hij liet stromen uit de rots komen  
 > En maakte wateren als rivieren neerstromen.
 
----
-
-[Psalm 78 gaat verder tot vers 72; vanwege de lengte, wilt u dat ik nu doorga met **verzen 17–72** in Markdown, of hier pauzeer en vanaf vers 17 in het volgende bericht verder ga?]
-
 ## Psalm 78:17
 
 > Toch bleven zij tegen Hem zondigen,  

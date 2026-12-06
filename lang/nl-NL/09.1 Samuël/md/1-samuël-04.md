@@ -2,10 +2,7 @@
 
 ## 1 Samuël 4:1
 
-En het woord van Samuël werd verspreid door heel Israël.
-
----
-
+En het woord van Samuël werd verspreid door heel Israël.  
 Nu trokken de Israëlieten uit om te vechten tegen de Filistijnen. Ze sloegen hun kamp op bij Eben-Haëzer, en de Filistijnen sloegen hun kamp op bij Afek.
 
 ## 1 Samuël 4:2

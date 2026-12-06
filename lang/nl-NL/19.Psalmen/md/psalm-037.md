@@ -172,10 +172,7 @@
 ## Psalm 37:28
 
 > Want de Heer houdt van gerechtigheid  
-> En zal Zijn getrouwen niet verlaten;
-
----
-
+> En zal Zijn getrouwen niet verlaten;  
 > Zij zullen voor altijd worden beschermd,  
 > Maar het nageslacht van de goddelozen zal worden afgesneden.
 

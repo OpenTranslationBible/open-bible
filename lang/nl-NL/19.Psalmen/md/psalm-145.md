@@ -71,10 +71,7 @@
 ## Psalm 145:13
 
 > Uw koninkrijk is een eeuwig koninkrijk,  
-> En Uw heerschappij duurt voort door alle generaties heen.
-
----
-
+> En Uw heerschappij duurt voort door alle generaties heen.  
 > De Heer is betrouwbaar in al zijn beloften  
 > en trouw in al zijn daden
 

@@ -43,9 +43,6 @@ Haman vertrok die dag vrolijk en met een blij hart. Maar toen hij Mordechai bij 
 ## Esther 5:10
 
 Toch bedwong Haman zich en ging naar huis.
-
----
-
 Hij riep zijn vrienden en Zeresh, zijn vrouw, bijeen,
 
 ## Esther 5:11

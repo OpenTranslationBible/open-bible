@@ -194,10 +194,7 @@ Want de Levieten waren nauwgezetter in het heiligen van zichzelf dan de priester
 
 ## 2 Kronieken 29:35
 
-Er waren ook veel brandoffers met het vet van de vredeoffers en met de drankoffers voor de brandoffers.
-
----
-
+Er waren ook veel brandoffers met het vet van de vredeoffers en met de drankoffers voor de brandoffers.  
 Zo werd de dienst van het huis van de Heer hersteld.
 
 ## 2 Kronieken 29:36

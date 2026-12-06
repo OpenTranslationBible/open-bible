@@ -20,9 +20,8 @@
 ## Psalm 89:4
 
 > Ik zal uw nakomelingen voor altijd veiligstellen,  
-> En uw troon ondersteunen door elke generatie heen.”
-
-> Selah
+> En uw troon ondersteunen door elke generatie heen.”  
+> Sela
 
 ---
 
@@ -198,9 +197,8 @@
 ## Psalm 89:37
 
 > Het zal voor altijd worden gevestigd als de maan,  
-> En een trouwe getuige in de lucht.”
-
-> Selah
+> En een trouwe getuige in de lucht.”  
+> Sela
 
 ---
 
@@ -242,9 +240,8 @@
 ## Psalm 89:45
 
 > U hebt de dagen van zijn jeugd verkort;  
-> U hebt hem in schande gehuld.
-
-> Selah
+> U hebt hem in schande gehuld.  
+> Sela
 
 ---
 
@@ -261,9 +258,8 @@
 ## Psalm 89:48
 
 > Welke mens kan leven en de dood niet zien?  
-> Kan hij zijn ziel redden van de macht van het dodenrijk?
-
-> Selah
+> Kan hij zijn ziel redden van de macht van het dodenrijk?  
+> Sela
 
 ## Psalm 89:49
 
