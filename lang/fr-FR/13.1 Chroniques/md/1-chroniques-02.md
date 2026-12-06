@@ -6,11 +6,9 @@ Voici les fils d'Israël :
 
 > Ruben, Siméon, Lévi, Juda, Issacar, Zabulon,
 
-> Dan, Joseph, Benjamin, Nephtali, Gad et Asher
-
 ## 1 Chroniques 2:2
 
-.
+> Dan, Joseph, Benjamin, Nephtali, Gad et Asher.
 
 ## 1 Chroniques 2:3
 

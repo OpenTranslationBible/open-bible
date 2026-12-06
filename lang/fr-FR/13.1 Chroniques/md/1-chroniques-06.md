@@ -151,7 +151,7 @@ Les enfants d'Elkana étaient :
 
 Elkana :
 
-> Elkana qui engendra, Tsophaï qui engendra, Nachath,
+> Elkana qui engendra, Tsophaï qui engendra, Nachath qui engendra,
 
 ## 1 Chroniques 6:27
 
@@ -171,7 +171,7 @@ Les enfants de Samuel étaient :
 
 Les fils de Merari étaient :
 
-> Machli, Libni qui engendra, Shimeï qui engendra, Uzza,
+> Machli, Libni qui engendra, Shimeï qui engendra, Uzza qui engendra,
 
 ## 1 Chroniques 6:30
 

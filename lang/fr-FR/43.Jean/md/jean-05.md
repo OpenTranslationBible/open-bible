@@ -14,7 +14,7 @@ Dans ces portiques gisait une multitude de malades, d'aveugles, de boiteux ou de
 
 ## Jean 5:4
 
-[4]
+[De temps en temps, un ange descendait dans la piscine et agitait l'eau, et le premier qui y entrait après que l'eau avait été agitée était guéri de quelque maladie qu'il eût.]
 
 ## Jean 5:5
 

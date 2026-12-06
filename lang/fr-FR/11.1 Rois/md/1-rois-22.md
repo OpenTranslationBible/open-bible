@@ -207,52 +207,55 @@ Josaphat avait trente-cinq ans lorsqu'il commença à régner, et il régna à J
 
 ## 1 Rois 22:43
 
-Il suivit les voies de son père Asa et ne s'en détourna pas ; il fit ce qui était droit aux yeux du Seigneur.  
-Cependant, les hauts lieux ne furent pas enlevés, et le peuple continua d'offrir des sacrifices et de brûler de l'encens là-bas.
+Il suivit les voies de son père Asa et ne s'en détourna pas ; il fit ce qui était droit aux yeux du Seigneur.
 
 ## 1 Rois 22:44
+
+Cependant, les hauts lieux ne furent pas enlevés, et le peuple continua d'offrir des sacrifices et de brûler de l'encens là-bas.
+
+## 1 Rois 22:45
 
 Josaphat maintint des relations pacifiques avec le roi d'Israël.
 
 ---
 
-## 1 Rois 22:45
+## 1 Rois 22:46
 
 Quant au reste des actes de Josaphat, les actes puissants qu'il accomplit et les batailles qu'il livra — ne sont-ils pas écrits dans le Livre des Chroniques des Rois de Juda ?
 
-## 1 Rois 22:46
+## 1 Rois 22:47
 
 Il ôta du pays le reste des prostitués cultuels mâles qui restaient des jours de son père Asa.
 
-## 1 Rois 22:47
+## 1 Rois 22:48
 
 Il n'y avait pas de roi en Édom ; un intendant gouvernait à la place d'un roi.
 
-## 1 Rois 22:48
+## 1 Rois 22:49
 
 Josaphat construisit des navires de Tarsis pour aller à Ophir chercher de l'or, mais ils ne partirent jamais, car ils furent détruits à Etsion-Guéber.
 
-## 1 Rois 22:49
+## 1 Rois 22:50
 
 Durant cette période, Achazia, fils d'Achab, proposa à Josaphat : « Que mes hommes naviguent avec les tiens, » mais Josaphat déclina.
 
 ---
 
-## 1 Rois 22:50
+## 1 Rois 22:51
 
 Josaphat fut mis au repos avec ses ancêtres et fut enterré avec eux dans la ville de son père David.  
 Et son fils Joram lui succéda comme roi.
 
 ---
 
-## 1 Rois 22:51
+## 1 Rois 22:52
 
 Achazia, fils d'Achab, commença à régner sur Israël à Samarie durant la dix-septième année de Josaphat, roi de Juda, et il régna sur Israël pendant deux ans.
 
-## 1 Rois 22:52
+## 1 Rois 22:53
 
 Il fit ce qui était mal aux yeux du Seigneur et marcha dans les voies de son père et de sa mère et dans la voie de Jéroboam, fils de Nebath, qui fit pécher Israël.
 
-## 1 Rois 22:53
+## 1 Rois 22:54
 
 Il servit et adora Baal et provoqua la colère du Seigneur, le Dieu d'Israël, tout comme son père l'avait fait.

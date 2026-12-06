@@ -37,7 +37,7 @@ Quand Jacob est allé en Égypte et que vos pères ont crié au Seigneur, alors 
 
 ## 1 Samuel 12:9
 
-Mais ils ont oublié le Seigneur leur Dieu, et il les a donc laissés tomber entre les mains de Sisera, chef de l'armée de Hatsor, et entre les mains des Philistins, et entre les mains du roi de Moab, et ils ont combattu contre eux.
+Mais ils ont oublié le Seigneur leur Dieu, et il les a donc vendus entre les mains de Sisera, chef de l'armée de Hatsor, et entre les mains des Philistins, et entre les mains du roi de Moab, et ils ont combattu contre eux.
 
 ## 1 Samuel 12:10
 

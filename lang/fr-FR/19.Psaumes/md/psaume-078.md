@@ -94,10 +94,6 @@
 > Il a fait jaillir des ruisseaux du rocher  
 > Et a fait couler les eaux comme des rivières.
 
----
-
-[Le Psaume 78 continue jusqu'au verset 72 ; en raison de sa longueur, souhaitez-vous que je continue avec **les versets 17–72** maintenant en Markdown, ou que je m'arrête ici et reprenne au verset 17 dans le prochain message ?]
-
 ## Psaume 78:17
 
 > Pourtant, ils ont continué à pécher contre lui,  

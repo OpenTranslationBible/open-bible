@@ -45,12 +45,12 @@ Voici ce que dit le Seigneur Dieu au sujet d'Édom—
 
 ## Abdias 1:7
 
-> Tous les gens alliés avec toi  
-> Te conduiront à la frontière,  
-> Et les gens en paix avec toi  
-> Te tromperont et te domineront.  
-> Ceux qui mangent ton pain  
-> Tendreont une embuscade contre toi.  
+> Tous les gens alliés avec toi
+> Te conduiront à la frontière,
+> Et les gens en paix avec toi
+> Te tromperont et te domineront.
+> Ceux qui mangent ton pain
+> Tendront une embuscade contre toi.
 > (Il n'y a pas de compréhension en lui.)
 
 ## Abdias 1:8

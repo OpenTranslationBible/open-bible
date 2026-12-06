@@ -115,8 +115,8 @@ La parole du Seigneur qui fut adressée à Sophonie, fils de Cuschi, fils de Gue
 > Ni leur argent ni leur or
 > ne pourront les sauver
 > au jour de la colère du Seigneur.
-> Dans le feu de sa jalousie,
+> Dans le feu de Sa jalousie,
 > toute la terre sera consumée,
-> car il fera une fin complète,
+> car Il fera une fin complète,
 > en effet une fin terrifiante,
 > de tous les habitants de la terre.

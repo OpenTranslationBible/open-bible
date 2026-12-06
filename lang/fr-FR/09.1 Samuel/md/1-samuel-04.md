@@ -14,7 +14,7 @@ Les Philistins disposèrent leurs forces pour affronter Israël, et au fur et à
 
 ## 1 Samuel 4:3
 
-Quand les soldats retournèrent au camp, les anciens d'Israël dirent : « Pourquoi le Seigneur nous a-t-il permis d'être vaincus aujourd'hui par les Philistins ? Allons chercher l'arche de l'alliance du Seigneur de Silo, afin qu'il vienne avec nous et nous sauve de nos ennemis. »
+Quand les soldats retournèrent au camp, les anciens d'Israël dirent : « Pourquoi le Seigneur nous a-t-il battus aujourd'hui devant les Philistins ? Allons chercher l'arche de l'alliance du Seigneur de Silo, afin qu'il vienne avec nous et nous sauve de nos ennemis. »
 
 ## 1 Samuel 4:4
 

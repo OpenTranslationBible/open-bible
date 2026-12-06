@@ -76,7 +76,7 @@
 ---
 
 > Le Seigneur est digne de confiance dans toutes ses promesses  
-> et fidèle dans tout ce qu'il fait
+> et fidèle dans tout ce qu'il fait.
 
 ## Psaume 145:14
 

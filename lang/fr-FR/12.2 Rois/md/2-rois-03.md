@@ -130,7 +130,7 @@ Maintenant, au pillage, Moab ! »
 ## 2 Rois 3:24
 
 Mais quand les Moabites arrivèrent au camp d'Israël, les Israélites se levèrent et les frappèrent.  
-Ils s'enfuirent devant Israël, qui les poursuivit et les frappa.
+Ils s'enfuirent devant Israël, qui pénétra dans leur pays et les frappa.
 
 ## 2 Rois 3:25
 

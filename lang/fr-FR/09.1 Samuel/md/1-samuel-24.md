@@ -26,8 +26,7 @@ Alors David se leva et coupa secrètement le bord du manteau de Saül.
 
 ## 1 Samuel 24:5
 
-Mais après cela, David ne ressentit aucune joie  
-d'avoir coupé le bord du manteau de Saül.
+Mais ensuite, le cœur de David le tourmenta parce qu'il avait coupé le bord du manteau de Saül.
 
 ## 1 Samuel 24:6
 

@@ -22,8 +22,6 @@ De plus, les objets d'or et d'argent de la maison de Dieu, que Nebucadnetsar a p
 
 ---
 
----
-
 ## Esdras 6:6
 
 Maintenant, Tattenaï, gouverneur de la province au-delà du fleuve, Shethar-Boznaï, et vos collègues, les fonctionnaires de cette région, éloignez-vous de là.

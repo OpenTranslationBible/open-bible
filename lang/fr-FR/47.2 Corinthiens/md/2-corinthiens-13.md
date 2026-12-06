@@ -46,12 +46,8 @@ Au reste, frères et sœurs, réjouissez-vous, travaillez à votre perfectionnem
 
 ## 2 Corinthiens 13:12
 
-Saluez-vous les uns les autres par un saint baiser.
+Saluez-vous chaleureusement les uns les autres par un saint baiser. Tous les croyants vous saluent.
 
 ## 2 Corinthiens 13:13
 
-Tous les croyants vous saluent.
-
-## 2 Corinthiens 13:14
-
-Que la grâce du Seigneur Jésus-Christ, l'amour de Dieu, et la communion du Saint-Esprit soient avec vous tous, à jamais.
+Que la grâce de notre Seigneur Jésus-Christ, l'amour de Dieu et la communion du Saint-Esprit soient avec vous tous, à jamais.

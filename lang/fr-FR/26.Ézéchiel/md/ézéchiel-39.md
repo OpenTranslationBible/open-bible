@@ -2,7 +2,7 @@
 
 ## Ézéchiel 39:1
 
-« Et toi, fils de l'homme, prophétise contre Gog et dis : ‘Voici ce que dit le Seigneur Souverain : Voici, je suis contre toi, Gog, prince suprême de Méchek et de Tubal.
+« Et toi, fils de l'homme, prophétise contre Gog et dis : ‘Voici ce que dit le Seigneur Souverain : Voici, je suis contre toi, Gog, prince suprême de Méshek et de Tubal.
 
 ## Ézéchiel 39:2
 
