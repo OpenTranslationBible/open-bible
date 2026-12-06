@@ -28,7 +28,7 @@ Men låt mig gå, så att jag kan gömma mig på fältet till den tredje kvälle
 ## 1 Samuelsboken 20:6
 
 Om din far alls saknar mig, så säg, 'David bad mig enträget om tillåtelse att springa till Betlehem, hans stad,  
-eftersom det är den årliga offret där för hela familjen.'
+eftersom det är det årliga offret där för hela familjen.'
 
 ## 1 Samuelsboken 20:7
 
@@ -209,5 +209,8 @@ och bugade sig tre gånger. Och de kysste varandra och grät tillsammans, men Da
 ## 1 Samuelsboken 20:42
 
 Jonatan sade till David, "Gå i säkerhet, eftersom vi har svurit i Herrens namn och sagt,  
-'Herren skall vara mellan mig och dig, och mellan mina efterkommande och dina efterkommande för alltid.'"  
+'Herren skall vara mellan mig och dig, och mellan mina efterkommande och dina efterkommande för alltid.'"
+
+## 1 Samuelsboken 20:43
+
 Så David gav sig iväg och Jonatan gick in i staden.

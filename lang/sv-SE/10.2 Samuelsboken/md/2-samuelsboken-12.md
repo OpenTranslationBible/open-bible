@@ -21,8 +21,7 @@ och var som en dotter för honom.
 ## 2 Samuelsboken 12:4
 
 Nu kom en besökare till den rike mannen,  
-och han kunde inte förmå sig att ta något djur från sin egen hjord eller boskap  
-för att tillreda åt resenären som hade kommit till honom;  
+och han kunde inte förmå sig att ta något djur från sin egen hjord eller boskap för att tillreda åt resenären som hade kommit till honom;  
 så han tog den fattige mannens lamm och tillredde det för mannen som hade kommit till honom.”
 
 ## 2 Samuelsboken 12:5

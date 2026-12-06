@@ -96,8 +96,7 @@ och stötte dem i Absaloms hjärta medan han fortfarande levde mitt i eken.
 
 ## 2 Samuelsboken 18:15
 
-Och tio unga män som bar Joabs rustning omringade Absalom  
-och slog honom och dödade honom.
+Och tio unga män som bar Joabs rustning omringade Absalom och slog honom och dödade honom.
 
 ## 2 Samuelsboken 18:16
 

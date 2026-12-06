@@ -26,11 +26,11 @@ Detta är den som kom genom vatten och blod, Jesus Kristus; inte bara med vattne
 
 ## 1 Johannes 5:7
 
-För det finns tre som vittnar:
+För det finns tre som vittnar [i himlen: Fadern, Ordet och den Helige Ande; och dessa tre är ett.
 
 ## 1 Johannes 5:8
 
-Anden, vattnet och blodet; och de tre är i samklang.
+Och tre vittnar på jorden]: Anden, vattnet och blodet; och de tre är i samklang.
 
 ## 1 Johannes 5:9
 

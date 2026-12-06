@@ -37,10 +37,7 @@
 ## Psalm 95:7
 
 > Ty Han är vår Gud,  
-> Och vi är Hans folk, flocken Han vårdar.
-
----
-
+> Och vi är Hans folk, flocken Han vårdar.  
 > Idag, om ni hör Hans röst,
 
 ## Psalm 95:8

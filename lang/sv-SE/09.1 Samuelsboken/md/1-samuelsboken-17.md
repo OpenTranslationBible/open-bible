@@ -213,8 +213,7 @@ Då sade David till filistén,
 
 ## 1 Samuelsboken 17:47
 
-> och att hela denna församling ska veta  
-> att Herren inte räddar med svärd eller spjut;  
+> och att hela denna församling ska veta att Herren inte räddar med svärd eller spjut;  
 > för striden är Herrens,  
 > och Han ska överlämna dig till oss!"
 

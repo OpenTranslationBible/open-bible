@@ -2,389 +2,356 @@
 
 ## Jeremia 51:1
 
-"Detta är Herrens budskap angående Babylon, om babyloniernas land, genom profeten Jeremia:
+Så säger Herren: "Se, jag ska väcka en förgörares ande mot Babylon och mot folket i Leb-Kamai.
 
 ## Jeremia 51:2
 
-"'Förkunna och proklamera bland nationerna, res en fana; proklamera det och dölj det inte, säg: "Babylon har blivit intaget, Bel har blivit skamfylld, Marduk har blivit krossad; hennes bilder har blivit skamfyllda, hennes avgudar har blivit krossade."
+Jag ska sända främlingar till Babylon som ska kasta henne som säd och tömma hennes land; från alla håll ska de komma mot henne på hennes olyckas dag.
 
 ## Jeremia 51:3
 
-För ett folk från norr har kommit upp mot henne; det ska göra hennes land till en ödemark, en skrytsam skara; hennes invånare ska drivas bort, både människa och djur.
+Låt inte bågskytten spänna sin båge eller ta på sig sin rustning. Skona inte hennes unga män; vig hela hennes här åt förintelse!
 
 ## Jeremia 51:4
 
-"'I de dagarna och vid den tiden,' förklarar Herren, 'ska ljudet av prasslande vingar höras i babyloniernas land, för jag för med mig förstörelse över dem från landets norr.
+De ska falla slagna i kaldéernas land och genomborrade på hennes gator.
 
 ## Jeremia 51:5
 
-"Till Babylon invånaren, till kaldéernas land, vars forna ära har förgåtts—  
-Tala och säg, "De unga männen är slagna ner på gatorna, och deras kläder är lämnade i skam.
+För Israel och Juda har inte blivit övergivna av sin Gud, Herren Sebaot,  
+fast deras land är fullt av skuld inför Israels Helige."
 
 ## Jeremia 51:6
 
-"'Förbered för krig mot henne!  
-Låt alla som hanterar plogen vända tillbaka och passera förbi i full rustning.
+Fly ut ur Babylon! Rädda era liv!  
+Gå inte under i hennes straff. För detta är tiden för Herrens hämnd; han ska ge henne vad hon förtjänar.
 
 ## Jeremia 51:7
 
-"'Varför ta på de finaste kläderna, i strävan att bli särskild?  
-Ni som hanterar bågen, sätt på er hjälmen!  
-Skona inte svärdet; håll inte tillbaka några pilar!  
-Ett folk kommer från norr,  
-Och en stor kung ska resa sig från jordens avlägsna delar.
+Babylon var en gyllene bägare i Herrens hand,  
+som gjorde hela jorden berusad.  
+Folken drack av hennes vin;  
+därför har folken blivit galna.
 
 ## Jeremia 51:8
 
-Han har slagit upp sina befälstält,  
-Täckte sina samlingsplatser,  
-Han har gått upp till henne, och hennes unga män har fallit på hennes gator.
+Plötsligt har Babylon fallit och krossats.  
+Klaga över henne;  
+hämta balsam för hennes smärta; kanske kan hon bli helad.
 
 ## Jeremia 51:9
 
-"'O båge av de mäktiga ska brytas, och de som flyr ska gå sårade;  
-För Herren "har utformat en dom mot Babylon,  
-För att förstöra kaldéernas land;  
-Och landet ska bli ett föremål för ödeläggelse, utan invånare."
+"Vi försökte hela Babylon, men hon kunde inte helas.  
+Lämna henne! Låt var och en av oss gå till sitt eget land,  
+för hennes dom når upp till himlen och sträcker sig ända till molnen."
 
 ## Jeremia 51:10
 
-O ni som bor vid många vatten, rik på skatter, er ände har kommit,  
-Måttet av er förstörelse.
+"Herren har låtit vår rätt komma fram; kom,  
+låt oss berätta i Sion vad Herren, vår Gud, har gjort."
 
 ## Jeremia 51:11
 
-"'Herren av härskaror har svurit vid sig själv:  
-"Sannerligen, jag ska fylla dig med män som gräshoppor,  
-Och med en sådan mängd människor att deras ljud ska förvåna dig.
+Vässa pilarna! Fyll kograrna!  
+Herren har väckt medernas kungars ande,  
+för hans plan är riktad mot Babylon för att förgöra henne. Det är Herrens hämnd, hämnd för hans tempel.
 
 ## Jeremia 51:12
 
-Ni ska äta, bli mätta och prisa Herren er Gud,  
-För han har gett er ert hjärtas önskan."  
-Han utvidgar ert område,  
-Och ger er frihet till ert namns ära.
+Res ett baner mot Babylons murar; förstärk vakten;  
+ställ ut väktarna; gör i ordning bakhållet.  
+För Herren har både planerat och fullbordat det han har sagt mot Babylons folk.
 
 ## Jeremia 51:13
 
-"'För Herren säger,  
-"Se, jag ska försvara din sak  
-Och ta hämnd för dig.  
-Jag ska torka upp hennes hav och göra hennes källor torra.
+Du som bor vid många vatten,  
+rik på skatter,  
+ditt slut har kommit;  
+din livstråd är avskuren.
 
 ## Jeremia 51:14
 
-"'Och Babylon ska bli en hög, en boning för schakaler, en ödeläggelse.
+Herren Sebaot har svurit vid sig själv: "Jag ska helt visst fylla dig med män som med gräshoppor, och de ska höja segerrop över dig."
 
 ## Jeremia 51:15
 
-Som byar som inte är bebodda, ett torrt land och öken.
+Det är han som med sin kraft har gjort jorden. Han grundade världen med sin vishet och spände ut himlen med sitt förstånd.
 
 ## Jeremia 51:16
 
-"'Jag ska driva ut från henne de som gläds åt hennes styrka,  
-Och hennes folk ska tyngas ner av dårskap;  
-Hennes tjänstemän och hennes visa män ska bli dårar.
+När han talar dånar vattnen i himlen,  
+och han låter molnen stiga upp från jordens ändar.  
+Han sänder blixtar med regnet och för fram vinden ur sina förrådshus.
 
 ## Jeremia 51:17
 
-Sedan ska jag sätta främlingar över henne,  
-Och de onda ska vara i hennes mitt;  
-Jag ska få deras ondska att upphöra,  
-Och ljudet av deras sånger ska inte höras mer.
+Varje människa är oförnuftig,  
+utan kunskap; varje guldsmed får skämmas för sina avgudar,  
+för hans bilder är bedrägeri,  
+och det finns ingen ande i dem.
 
 ## Jeremia 51:18
 
-Jag ska göra Babylon till en egendom för igelkotten,  
-Och vattenpölar,  
-Jag ska sopa henne med förstörelsens kvast,'  
-Säger Herren av härskaror.
+De är värdelösa, föremål för förakt;  
+när tiden för deras straff kommer  
+ska de gå under.
 
 ## Jeremia 51:19
 
-"'Havet har kommit upp över Babylon;  
-Hon har blivit täckt av dess dånande vågor.
+Han som är Jakobs del är inte som dessa; för han har skapat allting,  
+också den stam som är hans arvedel; Herren Sebaot är hans namn.
 
 ## Jeremia 51:20
 
-"'Gå ut från hennes mitt, mitt folk!  
-Och var och en rädda sitt liv från Herrens vreda vrede.
+"Du är min stridsklubba, mitt vapen i kriget.  
+Med dig krossar jag folk; med dig lägger jag kungariken i ruiner.
 
 ## Jeremia 51:21
 
-"'Res en fana på Babylons murar!  
-Förstärk vakten,  
-Placera utkiken,  
-Skicka ambassadörerna,  
-Stanna inte!  
-Framåt hästarna,  
-Sätt er upp på hästarna!  
-Samla de mäktiga!
+Med dig krossar jag häst och ryttare;  
+med dig krossar jag vagn och kusk.
 
 ## Jeremia 51:22
 
-"'Skicka ut bågskyttarna!  
-Skynda och ställ er mot henne runtomkring;  
-Låt ingen undkomma!  
-Återgälda henne i enlighet med hennes gärningar;  
-Gör mot henne precis som hon har gjort.
+Med dig krossar jag man och kvinna;  
+med dig krossar jag gammal och ung;  
+med dig krossar jag ynglingen och den unga kvinnan.
 
 ## Jeremia 51:23
 
-"'Skär av andan från hennes utsträckta arm;  
-Låt Herren återföra hennes missgärning till henne.
+Med dig krossar jag herden och hans hjord; med dig krossar jag bonden och hans oxar;  
+med dig krossar jag ståthållare och ämbetsmän.
 
 ## Jeremia 51:24
 
-"'Jag ska sprida hennes söner och döttrar  
-Till folket i varje hörn;  
-Jag ska ge Babylon  
-En plåga av hjärtat, av sorger och av klagorop.
+Inför era egna ögon ska jag vedergälla Babylon och alla som bor i Kaldeen för allt det onda de har gjort i Sion,"  
+säger Herren.
 
 ## Jeremia 51:25
 
-"'Jag är emot dig, du förödande berg,  
-Som förstör hela jorden," säger Herren;  
-"Och jag ska sträcka ut min hand mot dig,  
-Och rulla dig ner från klipporna,  
-Och ska göra dig till ett bränt berg.
+"Se, jag är emot dig, du fördärvets berg,  
+du som ödelägger hela jorden,  
+säger Herren. Jag ska räcka ut min hand mot dig;  
+jag ska välta dig ner från klipporna och göra dig till ett utbränt berg.
 
 ## Jeremia 51:26
 
-Sedan ska ingen sten tas  
-Från dig för ett minnesmärke,  
-Inte heller ska du återuppbyggas,  
-För jag ska göra Babylon till en ödeläggelse för alltid."
+Ingen ska hämta ur dig en hörnsten eller en grundsten,  
+för du ska ligga öde för alltid,"  
+säger Herren.
 
 ## Jeremia 51:27
 
-"Res en fana i landet!  
-Blås i trumpeten bland folken!  
-Förbered nationerna för strid mot henne!  
-Kalla mot henne kungarikena, araméerna, gebaliterna,  
-Ammoniterna och moabiterna, mot henne,  
-Folket av whobbeth och Thammuz,  
-Mot henne, nationerna av hela landets ansikte.
+"Res ett baner i landet!  
+Blås i hornet bland folken! Gör folken redo mot henne.  
+Kalla samman kungarikena mot henne: Ararat,  
+Minni och Ashkenaz.  
+Sätt en befälhavare mot henne;  
+låt hästar dra fram som svärmande gräshoppor.
 
 ## Jeremia 51:28
 
-"'Ja, samla tillsammans mot henne kungarikena av Ararat, Minni och Ashkenaz;  
-Utnämn bågskyttar mot henne;  
-Ge befallningen att förstöra henne!  
-Skicka hästarna, sätt dem i rörelse!  
-Gå upp, krigare, och svep er med er skam!
+Gör folken redo för strid mot henne: medernas kungar,  
+deras ståthållare och alla deras ämbetsmän  
+och alla de länder de härskar över.
 
 ## Jeremia 51:29
 
-"'Herren har uppväckt en ande av medernas kungar;  
-Från ett avlägset land har de kommit, och jag ska få dem att röra sig mot henne;  
-Ingen ska bry sig om silver, inte heller glädjas åt guld.
+Jorden skakar och vrider sig, för Herrens avsikter mot Babylon står fast: att göra Babylons land till en ödemark  
+utan invånare.
 
 ## Jeremia 51:30
 
-Deras bågar ska slakta de unga männen;  
-De ska inte ha någon nåd med livets frukt;  
-Deras öga ska inte skona barn.
+Babylons krigare har slutat strida; de sitter kvar i sina fästen.  
+Deras kraft är slut; de har blivit som kvinnor. Babylons hus har satts i brand, bommarna för hennes portar är brutna.
 
 ## Jeremia 51:31
 
-"'Och Babylon ska bli en hög i det öde landet,  
-Ett byte och ett dilemma för nationerna.
+Den ene löparen springer för att möta den andre, och budbärare följer på budbärare,  
+för att meddela Babylons kung att hans stad är intagen från ände till ände.
 
 ## Jeremia 51:32
 
-Havet har kommit upp över Babylon;  
-Hon är täckt av dess dånande vågor.
+Vadställena har tagits,  
+kärren har satts i brand, och soldaterna är skräckslagna."
 
 ## Jeremia 51:33
 
-"'Hennes städer har blivit en ödeläggelse,  
-Ett torrt land och öken, ett land där ingen bor,  
-Inte heller passerar någon av mänskligheten förbi.
+För så säger Herren Sebaot, Israels Gud:  
+"Dotter Babylon är som en tröskplats när den trampas till.  
+Om en liten stund ska hennes skördetid komma."
 
 ## Jeremia 51:34
 
-"'Och jag ska straffa Bel i Babylon,  
-Och jag ska föra ut den snidade bilden av Marduk, och de avgudadyrkande prästerna,  
-Tillsammans med dem som tillber dem samtidigt,  
-Så att de blir dårskap och ett fångat byte.
+"Nebukadnessar, Babylons kung, har slukat mig;  
+han har krossat mig. Han har ställt undan mig som ett tomt kärl;  
+han har svalt mig som ett vidunder;  
+han fyllde sin buk med mina läckerheter och spydde ut mig.
 
 ## Jeremia 51:35
 
-"'O ni som bor vid många vatten, rik på skatter,  
-Er ände har kommit, måttet av er förstörelse.
+Må det våld som gjorts mot mig och mitt kött komma över Babylon", säger den som bor i Sion.  
+"Må mitt blod komma över dem som bor i Kaldeen", säger Jerusalem.
 
 ## Jeremia 51:36
 
-"'Herren har talat:  
-"Sannerligen, jag ska fylla dig med män  
-Som gräshoppor, och de ska höja ett stridsrop  
-Mot dig.
+Därför säger Herren så:  
+"Se,  
+jag ska föra din sak och ta hämnd för din räkning;  
+jag ska torka ut hennes hav och få hennes källor att sina.
 
 ## Jeremia 51:37
 
-"'De ska höja ett rop mot dig,  
-Som en som höjer ett hotfullt stridsrop på bergen;  
-För Herren har tagit dig  
-Och plågat dig med ljudet av din pil.
+Babylon ska bli en stenhög,  
+ett tillhåll för schakaler,  
+något som väcker fasa och hån,  
+utan invånare.
 
 ## Jeremia 51:38
 
-"'Men hennes unga män ska falla på hennes gator,  
-Och alla hennes krigare ska förstöras på den dagen,'  
-Förklarar Herren.
+De ska ryta tillsammans som unga lejon;  
+de ska morra som lejonungar.
 
 ## Jeremia 51:39
 
-"'Se, jag är emot dig, du arroganta,'  
-Förklarar Herren Gud av härskaror,  
-"För din dag har kommit, tiden då jag ska straffa dig.
+Medan de är upphettade ska jag duka fram en fest åt dem,  
+och jag ska göra dem berusade så att de jublar;  
+sedan ska de somna in för alltid och aldrig vakna, säger Herren.
 
 ## Jeremia 51:40
 
-Den arroganta ska snubbla och falla  
-Utan någon att resa honom upp,  
-Och jag ska sätta eld på hans städer,  
-Och de ska brännas.
+Jag ska föra ner dem som lamm till slakt,  
+som baggar tillsammans med bockar.
 
 ## Jeremia 51:41
 
-"'Jag ska hämnas;  
-Jag ska inte visa nåd;  
-Och deras egna ögon ska ha satanisk glans vid avrättningen.'"
+Hur har inte Sheshak blivit intaget!  
+Hela jordens stolthet har blivit tagen.  
+Vilken fasa Babylon har blivit bland folken!
 
 ## Jeremia 51:42
 
-"'Ställ er i ordning mot Babylon på alla sidor,  
-Alla som böjer bågen, skjut mot henne;  
-Skona inte era pilar!  
-För hon har syndat mot Herren.
+Havet har stigit upp över Babylon;  
+hon är täckt av dess brusande vågor.
 
 ## Jeremia 51:43
 
-"'Se, Herren för med sig dem som reser sig som nordanvinden;  
-Och de ska driva bort henne som stormen.
+Hennes städer har blivit en ödemark, ett torrt och förtorkat land, ett land där ingen bor,  
+där ingen människa färdas fram.
 
 ## Jeremia 51:44
 
-Höga portar och bronsstänger ska krossas!  
-Kungen och furstarna ska sitta där i skam;  
-De ska stänga in sig och klättra på murarna,  
-Men jag ska tända en eld i deras hakor,  
-Och den ska förtära dem."
+Jag ska straffa Bel i Babylon.  
+Jag ska få honom att spy ut det han har slukat.  
+Folken ska inte längre strömma till honom;  
+också Babylons mur ska falla.
 
 ## Jeremia 51:45
 
-"'Gå ut från hennes mitt, mitt folk!  
-Låt alla rädda sitt liv från Herrens vreda vrede.
+Gå ut ur henne, mitt folk!  
+Rädda vart och ett sitt liv undan Herrens brinnande vrede.
 
 ## Jeremia 51:46
 
-"'Böj ert öra och kom till mig;  
-Lyssna, och ert liv ska bevaras.
+Låt inte ert hjärta bli modlöst, och var inte rädda när ryktet hörs i landet;  
+för ett rykte kommer ett år, och sedan ett annat nästa år, om våld i landet och härskare mot härskare.
 
 ## Jeremia 51:47
 
-Se, jag ska uppväcka och föra mot Babylon  
-En samling av stora nationer från landets norr—
+Se, därför kommer dagar då jag ska straffa Babylons avgudar.  
+Hela hennes land ska drabbas av skam, och alla hennes slagna ska ligga fallna mitt i henne.
 
 ## Jeremia 51:48
 
-De ska slå läger mot henne;  
-De ska ha mur och ramp, och skjuta mot henne med pilar från marken.
+Då ska himmel och jord och allt som finns i dem jubla över Babylon, för förgörarna från norr ska komma mot henne,"  
+säger Herren.
 
 ## Jeremia 51:49
 
-De ska resa en belägringsramp,  
-De ska bygga en mur,  
-De ska gå in genom hennes portar,  
-Som män som bryter in i en stad.
+"Babylon måste falla för Israels slagnas skull,  
+liksom de slagna på hela jorden har fallit för Babylons skull.
 
 ## Jeremia 51:50
 
-Men de ska bli fångade, deras pil ska inte vända tillbaka,  
-Och bågsträngen ska brytas,  
-För Herren är en Gud av vedergällning;  
-Han ska återgälda i fulla mått.
+Ni som har undkommit svärdet, gå i väg och dröj inte!  
+Kom ihåg Herren i fjärran land,  
+och låt Jerusalem komma i era tankar."
 
 ## Jeremia 51:51
 
-"'Se, jag uppväcker mot dem  
-Medernas folk, som inte har någon respekt för silver;  
-Vad gäller guld, de har ingen glädje i det.
+"Vi skäms, för vi har fått höra smädelse;  
+vanära har täckt våra ansikten,  
+för främlingar har trängt in i de heliga platserna i Herrens hus."
 
 ## Jeremia 51:52
 
-Deras bågar ska slakta de unga männen;  
-De ska inte ha någon nåd med livets frukt;  
-Deras öga ska inte skona barn.
+"Se, därför kommer dagar",  
+säger Herren, "då jag ska straffa hennes avgudar,  
+och i hela hennes land ska de sårade stöna.
 
 ## Jeremia 51:53
 
-"'Och Babylon ska bli en hög i öknen,  
-Ett torrt land och en ödemark,  
-Ett land där ingen människa bor eller passerar igenom.
+Även om Babylon stiger upp till himlen och befäster sin höga borg,  
+ska de förgörare som jag sänder komma över henne,"  
+säger Herren.
 
 ## Jeremia 51:54
 
-"'Jag ska ge vedergällning till Babylon och till alla invånare i Kaldéen  
-För all deras ondska som de har gjort i Sion inför era ögon,'  
-Förklarar Herren.
+"Hör ropet från Babylon,  
+ljudet av stor förödelse från kaldéernas land!
 
 ## Jeremia 51:55
 
-Ni som har undkommit kaldéernas svärd,  
-Segla iväg för att bebo dem,  
-Och begrav i jorden era kläder,  
-Göm dem från förtryckarens ansikte.
+För Herren ska förgöra Babylon;  
+han ska tysta hennes mäktiga röst.  
+Vågorna ska brusa som stora vatten;  
+larmet av deras röster ska dåna.
 
 ## Jeremia 51:56
 
-För Herren har utsett en dag  
-Av hämnd—Han har indignation mot Babylon;  
-Och kraften av hennes slagna ska falla i hennes mitt.
+För en förgörare kommer mot henne, mot Babylon.  
+Hennes krigare ska tas till fånga, och deras bågar ska brytas,  
+för Herren är en vedergällningens Gud; han ska löna fullt ut.
 
 ## Jeremia 51:57
 
-Och hela jorden ska skaka vid ljudet av hennes fall,  
-Vid ljudet av ett rop, vid ljudet av ett rytande;  
-"För hennes röst har ljudit som havet;  
-För hon har talat som draken,  
-Ropar mot Sion,  
-Kastar hot, höjer sin röst våldsamt.
+Jag ska göra hennes furstar och visa män berusade,  
+tillsammans med hennes ståthållare, ämbetsmän  
+och krigare.  
+Sedan ska de somna in för alltid och inte vakna,"  
+säger Konungen,  
+han vars namn är Herren Sebaot.
 
 ## Jeremia 51:58
 
-Därför ska Herrens slagna falla på den dagen  
-Från ena änden av jorden till den andra;  
-De ska inte begråtas,  
-Inte samlas, Inte begravas;  
-De ska bli gödsel på marken.
+Så säger Herren Sebaot: "Babylons tjocka murar ska raseras,  
+och hennes höga portar ska förtäras av eld.  
+Så ska folkens möda vara förgäves;  
+nationerna ska slita ut sig för att mata lågorna."
 
 ## Jeremia 51:59
 
-"Vidare, det ord som profeten Jeremia befallde Seraja, son till Neriah, son till Mahseiah, när han gick med Sidkia, Juda kung, till Babylon under hans fjärde regeringsår var:
+Detta är budskapet som profeten Jeremia gav kvartermästaren Seraja, son till Neria, son till Mahseia, när han for till Babylon med Juda kung Sidkia i Sidkias fjärde regeringsår.
 
 ## Jeremia 51:60
 
-För så sade Herren till Jeremia: 'Ta en stor rulle och skriv på den alla de ord som jag har talat mot Babylon och mot alla nationerna, från den dag jag först talade om dem, ända till denna dag.'
+Jeremia hade skrivit i en enda bokrulle om all den olycka som skulle komma över Babylon, alla dessa ord som var skrivna om Babylon.
 
 ## Jeremia 51:61
 
-Dessutom, bind en sten till den och kasta den i Eufratfloden,
+Och Jeremia sade till Seraja: "När du kommer till Babylon, se till att du läser upp alla dessa ord högt,
 
 ## Jeremia 51:62
 
-och säg, "Så ska Babylon sjunka och inte resa sig igen, på grund av den katastrof som jag för med mig över henne.  
-Och om de frågar dig, 'Varför har du gjort så?' då ska du säga till dem, 'För Herren har talat och lovat att göra dessa saker.'
+och säg: 'Herre, du har lovat att utrota denna plats så att ingen blir kvar, varken människa eller djur.  
+Ja, den ska ligga öde för alltid.'
 
 ## Jeremia 51:63
 
-"Och när du har läst denna rulle, bind en sten till den och kasta den i Eufratfloden,
+När du har läst färdigt denna bokrulle, bind en sten vid den och kasta den i floden Eufrat,
 
 ## Jeremia 51:64
 
-och säg, 'Så ska Babylon sjunka och inte resa sig igen  
-På grund av den katastrof som jag för med mig över henne,'"
-
-Förklarar Herren.
+och säg: 'Så ska Babylon sjunka och aldrig resa sig igen, på grund av den olycka som jag ska låta komma över henne.  
+Och hennes folk ska bli utmattat.'"  
+Här slutar Jeremias ord.

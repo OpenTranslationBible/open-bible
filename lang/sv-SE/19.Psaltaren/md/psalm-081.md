@@ -25,10 +25,7 @@
 ## Psalm 81:5
 
 > Han fastställde det som ett vittnesbörd i Josef,  
-> När han drog genom Egyptens land;
-
----
-
+> När han drog genom Egyptens land;  
 > Jag hörde ett språk som var främmande för mig:
 
 ---

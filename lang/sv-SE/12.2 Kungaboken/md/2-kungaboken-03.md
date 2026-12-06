@@ -130,7 +130,7 @@ Nu till bytet, Moab!”
 ## 2 Kungaboken 3:24
 
 Men när moabiterna kom till Israels läger, reste sig israeliterna och slog ner dem.  
-De flydde inför Israel, som förföljde dem och slog ner dem.
+De flydde för Israel, som drog in i deras land och slog ner dem.
 
 ## 2 Kungaboken 3:25
 

@@ -93,9 +93,8 @@
 ## Psalm 9:16
 
 > Herren har uppenbarat sig; han har utfört dom.  
-> En ogudaktig är fångad i sina egna händers verk.
-
-> Higgaion Selah
+> En ogudaktig är fångad i sina egna händers verk.  
+> Higgaion Sela
 
 ## Psalm 9:17
 
@@ -117,6 +116,5 @@
 ## Psalm 9:20
 
 > Inge fruktan i dem, Herre;  
-> Låt folken veta att de bara är människor.
-
-> Selah
+> Låt folken veta att de bara är människor.  
+> Sela

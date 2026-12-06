@@ -2,10 +2,7 @@
 
 ## Psalm 113:1
 
-> Prisa Herren!
-
----
-
+> Prisa Herren!  
 > Prisa, ni Herrens tjänare,  
 > prisa Herrens namn.
 

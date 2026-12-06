@@ -2,7 +2,7 @@
 
 ## Hesekiel 39:1
 
-"Du människobarn, profetera mot Gog och säg: 'Så säger Herren Gud: Se, jag är emot dig, Gog, furste över Meshek och Tubal.
+"Du människobarn, profetera mot Gog och säg: 'Så säger Herren Gud: Se, jag är emot dig, Gog, överfurste över Meshek och Tubal.
 
 ## Hesekiel 39:2
 

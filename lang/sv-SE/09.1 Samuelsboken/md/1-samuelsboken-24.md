@@ -26,8 +26,7 @@ Då reste sig David och skar av kanten på Sauls mantel i hemlighet.
 
 ## 1 Samuelsboken 24:5
 
-Men efteråt kände David ingen glädje  
-över att ha skurit av kanten på Sauls mantel.
+Men efteråt slog Davids samvete honom, för att han hade skurit av kanten på Sauls mantel.
 
 ## 1 Samuelsboken 24:6
 

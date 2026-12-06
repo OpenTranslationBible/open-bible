@@ -46,12 +46,8 @@ Slutligen, bröder och systrar, gläd er, sträva efter återställande, bli upp
 
 ## 2 Korinthierbrevet 13:12
 
-Hälsa varandra varmt med en helig kyss.
+Hälsa varandra varmt med en helig kyss. Alla de troende sänder sina hälsningar till er.
 
 ## 2 Korinthierbrevet 13:13
-
-Alla de troende sänder sina hälsningar till er.
-
-## 2 Korinthierbrevet 13:14
 
 Må vår Herre Jesu Kristi nåd, Guds kärlek och den Helige Andes gemenskap vara med er alla, för evigt.

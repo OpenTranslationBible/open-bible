@@ -194,10 +194,7 @@ För leviterna var mer samvetsgranna att helga sig än prästerna.
 
 ## 2 Krönikeboken 29:35
 
-Det fanns också många brännoffer med fettet från gemenskapsoffren och med dryckesoffren för brännoffren.
-
----
-
+Det fanns också många brännoffer med fettet från gemenskapsoffren och med dryckesoffren för brännoffren.  
 Således återupprättades Herrens hus tjänst.
 
 ## 2 Krönikeboken 29:36

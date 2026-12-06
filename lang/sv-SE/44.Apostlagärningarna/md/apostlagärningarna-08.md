@@ -162,7 +162,7 @@ När de färdades längs vägen kom de till lite vatten, och eunucken sa, "Se, h
 
 ## Apostlagärningarna 8:37
 
-[Denna vers är traditionellt inkluderad i vissa manuskript: "Filippos sa, 'Om du tror av hela ditt hjärta, kan du.' Och han svarade, 'Jag tror att Jesus Kristus är Guds Son.'"]
+[Filippos sa: ”Om du tror av hela ditt hjärta, kan du det.” Och han svarade: ”Jag tror att Jesus Kristus är Guds Son.”]
 
 ## Apostlagärningarna 8:38
 

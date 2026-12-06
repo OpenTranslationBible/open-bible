@@ -2,10 +2,10 @@
 
 ## Sakarja 9:1
 
-Budskapet
+Budskapet från Herrens ord är riktat mot landet Hadrak,
 
-> Herrens ord är riktat mot landet Hadrak, med Damaskus som dess viloplats—  
-> Ty människornas ögon, särskilt alla Israels stammar, är vända mot Herren—
+> med Damaskus som dess viloplats—ty människornas ögon,  
+> särskilt alla Israels stammar, är vända mot Herren—
 
 ## Sakarja 9:2
 

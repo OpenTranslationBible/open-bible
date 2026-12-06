@@ -94,10 +94,6 @@
 > Han lät strömmar bryta fram ur klippan  
 > Och fick vatten att flöda ner som floder.
 
----
-
-[Psalm 78 fortsätter till vers 72; på grund av dess längd, vill du att jag fortsätter med **verserna 17–72** nu i Markdown, eller pausa här och fortsätta från vers 17 i nästa meddelande?]
-
 ## Psalm 78:17
 
 > Ändå fortsatte de att synda mot Honom,  

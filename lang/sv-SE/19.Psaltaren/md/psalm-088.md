@@ -53,10 +53,7 @@
 
 ## Psalm 88:9
 
-> Mitt öga har förtvinat på grund av elände;
-
----
-
+> Mitt öga har förtvinat på grund av elände;  
 > Jag har kallat på dig varje dag, Herre;  
 > Jag har brett ut mina händer till dig.
 

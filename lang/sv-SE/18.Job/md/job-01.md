@@ -31,9 +31,6 @@ En dag kom Guds söner för att träda fram inför Herren, och Satan kom också 
 ## Job 1:7
 
 Herren frågade Satan: "Varifrån kommer du?"
-
----
-
 Satan svarade Herren: "Från att ströva omkring på jorden och vandra fram och tillbaka på den."
 
 ## Job 1:8

@@ -37,7 +37,7 @@ När Jakob gick in i Egypten och era fäder ropade till Herren, då sände Herre
 
 ## 1 Samuelsboken 12:9
 
-Men de glömde Herren sin Gud, och därför lät han dem falla i Siseras hand, befälhavaren för Hasons armé, och i filisteernas hand och i Moabs kungs hand, och de stred mot dem.
+Men de glömde Herren sin Gud, och därför lät han dem falla i Siseras hand, befälhavaren för Hasors armé, och i filistéernas hand och i Moabs kungs hand, och de stred mot dem.
 
 ## 1 Samuelsboken 12:10
 

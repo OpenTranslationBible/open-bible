@@ -41,7 +41,7 @@
             "verse": 6,
             "text": [
                 "Om din far alls saknar mig, så säg, 'David bad mig enträget om tillåtelse att springa till Betlehem, hans stad,",
-                "eftersom det är den årliga offret där för hela familjen.'"
+                "eftersom det är det årliga offret där för hela familjen.'"
             ]
         },
         {
@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Jonatan sade till David, \"Gå i säkerhet, eftersom vi har svurit i Herrens namn och sagt,",
-                "'Herren skall vara mellan mig och dig, och mellan mina efterkommande och dina efterkommande för alltid.'\"",
+                "'Herren skall vara mellan mig och dig, och mellan mina efterkommande och dina efterkommande för alltid.'\""
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "Så David gav sig iväg och Jonatan gick in i staden."
             ]
         }

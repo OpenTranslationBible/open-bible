@@ -66,8 +66,8 @@ Men den som är andlig utvärderar allt, men han själv utvärderas av ingen.
 
 ## 1 Korinthierbrevet 2:16
 
-För
+För vem kan känna Herrens sinne,
 
-> vem kan känna Herrens sinne, så att han kan instruera honom?
+> så att han kan undervisa honom?
 
 Ändå har vi Kristi sinne.

@@ -4,10 +4,10 @@
 Herrens budskap kom till mig och sade,
 
 ## Hesekiel 38:2
-"Människobarn, vänd ditt ansikte mot Gog i Magogs land, fursten över Meshek och Tubal, och profetera mot honom,
+"Människobarn, vänd ditt ansikte mot Gog i Magogs land, överfursten över Meshek och Tubal, och profetera mot honom,
 
 ## Hesekiel 38:3
-och säg: 'Så säger Herren Gud: Se, jag är emot dig, Gog, furste över Meshek och Tubal.
+och säg: 'Så säger Herren Gud: Se, jag är emot dig, Gog, överfurste över Meshek och Tubal.
 
 ## Hesekiel 38:4
 Jag ska vända dig om, sätta krokar i dina käkar och föra dig ut med hela din armé—dina hästar och ryttare, alla praktfullt klädda, en väldig skara med sköld och buckla, alla beväpnade med svärd.

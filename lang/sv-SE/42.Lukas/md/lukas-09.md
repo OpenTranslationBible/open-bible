@@ -238,11 +238,11 @@ När lärjungarna Jakob och Johannes såg detta, frågade de, “Herre, vill Du 
 
 ## Lukas 9:55
 
-Men Jesus vände sig till dem och tillrättavisade dem.
+Men Jesus vände sig till dem och tillrättavisade dem [och sade: ”Ni vet inte vad för slags ande ni tillhör.”].
 
 ## Lukas 9:56
 
-Sedan gick Han och Hans lärjungar vidare till en annan by.
+[För Människosonen kom inte för att förgöra liv, utan för att rädda dem.] Sedan gick Han och Hans lärjungar vidare till en annan by.
 
 ---
 

@@ -81,8 +81,7 @@ Därför,
 
 ## 2 Korinthierbrevet 6:18
 
-Och
+Och jag ska vara en far för er,
 
-> Jag ska vara en far för er,  
-> Och ni ska vara Mina söner och döttrar,”  
-> Förklarar Herren Allsmäktig.
+> och ni ska vara Mina söner och döttrar,”  
+> förklarar Herren Allsmäktig.

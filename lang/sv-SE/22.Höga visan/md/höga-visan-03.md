@@ -10,7 +10,7 @@ Jag sökte honom men fann honom inte.
 
 Jag måste stiga upp nu och gå omkring i staden;  
 På gatorna och på torgen.  
-Jag måste söka honom som min själ älskar.”  
+Jag måste söka honom som min själ älskar.  
 Jag sökte honom men fann honom inte.
 
 ## Höga Visan 3:3

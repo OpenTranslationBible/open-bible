@@ -8,8 +8,5 @@
 ## Psalm 117:2
 
 > Ty Hans godhet mot oss är enorm,  
-> Och Herrens trofasthet varar för evigt.
-
----
-
+> Och Herrens trofasthet varar för evigt.  
 > Ära Herren!

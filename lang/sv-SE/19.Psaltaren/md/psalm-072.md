@@ -96,10 +96,7 @@
 ## Psalm 72:17
 
 > Må hans namn bestå för evigt;  
-> må hans namn fortsätta så länge solen skiner;
-
----
-
+> må hans namn fortsätta så länge solen skiner;  
 > och må folk välsigna sig genom honom;  
 > må alla nationer kalla honom välsignad.
 

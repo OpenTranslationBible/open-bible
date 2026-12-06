@@ -115,8 +115,7 @@ och de gick ner i den.
 
 ## 2 Samuelsboken 17:19
 
-Kvinnan tog ett täcke och bredde ut det över brunnens öppning  
-och strödde säd på det,  
+Kvinnan tog ett täcke och bredde ut det över brunnens öppning och strödde säd på det,  
 så att inget blev känt.
 
 ## 2 Samuelsboken 17:20
