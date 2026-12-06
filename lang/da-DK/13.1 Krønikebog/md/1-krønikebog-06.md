@@ -151,7 +151,7 @@ Elkanas afkom var:
 
 Elkana:
 
-> Elkana som blev far til, Zofai som blev far til, Nahat,
+> Elkana som blev far til, Zofai som blev far til, Nahat som blev far til,
 
 ## 1 Krønikebog 6:27
 
@@ -171,7 +171,7 @@ Samuels afkom var:
 
 Meraris sønner var:
 
-> Mahli, Libni som blev far til, Shimei som blev far til, Uzza,
+> Mahli, Libni som blev far til, Shimei som blev far til, Uzza som blev far til,
 
 ## 1 Krønikebog 6:30
 

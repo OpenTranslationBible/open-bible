@@ -55,7 +55,7 @@ De gjorde dette, og da Aron rakte sin hånd ud med staven og slog jordens støv,
 Troldmændene forsøgte at frembringe myg ved deres hemmelige kunster, men de kunne ikke. Der var myg på mennesker og dyr overalt.
 
 ## Anden Mosebog 8:19
-Troldmændene sagde til Farao: “Dette er Guds værk.” Men Faraos hjerte var stædigt, og han ville ikke lytte, som Herren havde sagt.
+Troldmændene sagde til Farao: “Dette er Guds finger.” Men Faraos hjerte var stædigt, og han ville ikke lytte, som Herren havde sagt.
 
 ## Anden Mosebog 8:20
 Så sagde Herren til Moses: “Stå tidligt op om morgenen og konfronter Farao, når han går til floden, og sig til ham: ‘Dette siger Herren: Lad mit folk gå, så de kan tjene mig.

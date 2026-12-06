@@ -22,8 +22,6 @@ Desuden skal guldet og sølvet fra Guds hus, som Nebukadnezar tog fra Jerusalem 
 
 ---
 
----
-
 ## Ezra 6:6
 
 Nu, Tattenai, guvernør i provinsen hinsides Floden, Shethar-Bozenai, og jeres kolleger, embedsmændene i den region, hold jer væk derfra.

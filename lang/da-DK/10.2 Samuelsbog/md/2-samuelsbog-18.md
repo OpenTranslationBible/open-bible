@@ -96,8 +96,7 @@ og stak dem i Absaloms hjerte, mens han stadig var i live midt i egen.
 
 ## 2 Samuel 18:15
 
-Og ti unge mænd, der bar Joabs rustning, omringede Absalom  
-og slog ham og dræbte ham.
+Og ti unge mænd, der bar Joabs rustning, omringede Absalom og slog ham og dræbte ham.
 
 ## 2 Samuel 18:16
 

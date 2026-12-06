@@ -238,11 +238,11 @@ Da disciplene Jakob og Johannes så dette, spurgte de: “Herre, vil Du have, at
 
 ## Lukas 9:55
 
-Men Jesus vendte sig mod dem og irettesatte dem.
+Men Jesus vendte sig mod dem og irettesatte dem [og sagde: “I ved ikke, hvilken ånd I er af.”].
 
 ## Lukas 9:56
 
-Så gik Han og Hans disciple videre til en anden landsby.
+[For Menneskesønnen er ikke kommet for at ødelægge liv, men for at frelse dem.] Så gik Han og Hans disciple videre til en anden landsby.
 
 ---
 

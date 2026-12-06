@@ -54,8 +54,8 @@ For både den, der helliger, og de, der bliver helliget, er alle fra én Fader. 
 
 og siger,
 
-> "Jeg vil erklære Dit navn for Mine brødre
-> og søstre; midt i forsamlingen
+> "Jeg vil erklære Dit navn for Mine brødre og søstre;
+> midt i forsamlingen
 > vil Jeg synge Dine lovsange."
 
 ## Hebræerne 2:13

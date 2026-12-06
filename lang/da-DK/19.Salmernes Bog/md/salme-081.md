@@ -25,10 +25,7 @@
 ## Salme 81:5
 
 > Han fastsatte det som et vidnesbyrd i Josef,  
-> Da han drog gennem Egyptens land;
-
----
-
+> Da han drog gennem Egyptens land;  
 > Jeg hørte et sprog, der var mig ukendt:
 
 ---

@@ -21,8 +21,7 @@ og det var som en datter for ham.
 ## 2 Samuel 12:4
 
 Nu kom der en gæst til den rige mand,  
-og han kunne ikke få sig selv til at tage et dyr fra sin egen hjord eller flok  
-for at tilberede det til den rejsende, der var kommet til ham;  
+og han kunne ikke få sig selv til at tage et dyr fra sin egen hjord eller flok for at tilberede det til den rejsende, der var kommet til ham;  
 så han tog den fattige mands hunlam og tilberedte det til den mand, der var kommet til ham."
 
 ## 2 Samuel 12:5

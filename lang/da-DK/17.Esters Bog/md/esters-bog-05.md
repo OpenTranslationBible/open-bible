@@ -43,9 +43,6 @@ Haman forlod den dag glad og med et glad hjerte. Men da han så Mordokaj ved kon
 ## Esther 5:10
 
 Ikke desto mindre beherskede Haman sig og gik hjem.
-
----
-
 Han kaldte sine venner og Zeresh, sin kone, sammen,
 
 ## Esther 5:11

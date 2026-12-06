@@ -174,8 +174,7 @@
 
 ## Dommerbogen 5:28
 
-> “Gennem vinduet, Siseras mor
-> så ud og råbte gennem gitteret,
+> “Gennem vinduet så Siseras mor ud og råbte gennem gitteret:
 > ‘Hvorfor er hans vogn så længe om at komme?
 > Hvorfor er larmen fra hans vogne forsinket?’
 

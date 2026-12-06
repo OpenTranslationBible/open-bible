@@ -25,9 +25,6 @@ Kongens tjenere svarede, “Haman står i gården.” Kongen sagde, “Bring ham
 ## Esther 6:6
 
 Da Haman kom ind, spurgte kongen ham, “Hvad skal der gøres for den mand, som kongen ønsker at ære?”
-
----
-
 Haman tænkte ved sig selv, “Hvem ville kongen ønske at ære mere end mig?”
 
 ## Esther 6:7
@@ -59,9 +56,6 @@ Derefter vendte Mordokaj tilbage til kongens port, men Haman skyndte sig hjem, s
 ## Esther 6:13
 
 Haman fortalte Zeresh, hans kone, og alle hans venner alt, hvad der var hændt ham.
-
----
-
 Hans vise mænd og hans kone Zeresh sagde til ham, “Hvis Mordokaj, for hvem du er begyndt at falde, er af jødisk herkomst, vil du ikke kunne modstå ham, men vil helt sikkert komme til at lide nederlag.”
 
 ## Esther 6:14

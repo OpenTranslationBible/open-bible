@@ -94,10 +94,6 @@
 > Han bragte strømme frem fra klippen  
 > Og fik vand til at flyde ned som floder.
 
----
-
-[Salme 78 fortsætter til vers 72; på grund af dens længde, vil du have, at jeg fortsætter med **vers 17–72** nu i Markdown, eller skal jeg pause her og fortsætte fra vers 17 i den næste besked?]
-
 ## Salme 78:17
 
 > Alligevel fortsatte de med at synde imod Ham,  

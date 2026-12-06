@@ -29,9 +29,8 @@
 
 > Du, Herre Gud Hærskarers, Israels Gud,  
 > Vågn op for at bringe retfærdighed til alle nationerne;  
-> Vis ingen gunst til dem, der handler forræderisk i uret.
-
-> Selah
+> Vis ingen gunst til dem, der handler forræderisk i uret.  
+> Sela
 
 ---
 
@@ -81,9 +80,8 @@
 
 > Fortær dem i vrede, fortær dem, så de ikke længere er;  
 > Så folk må vide, at Gud hersker i Jakob,  
-> Til jordens ender.
-
-> Selah
+> Til jordens ender.  
+> Sela
 
 ---
 

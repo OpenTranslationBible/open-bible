@@ -207,52 +207,55 @@ Josafat var femogtredive år gammel, da han begyndte at regere, og han regerede 
 
 ## 1 Kongebog 22:43
 
-Han fulgte sin fader Asas veje og veg ikke fra dem; han gjorde, hvad der var ret i Herrens øjne.  
-Dog blev offerhøjene ikke fjernet, og folket fortsatte med at bringe ofre og brænde røgelse der.
+Han fulgte sin fader Asas veje og veg ikke fra dem; han gjorde, hvad der var ret i Herrens øjne.
 
 ## 1 Kongebog 22:44
+
+Dog blev offerhøjene ikke fjernet, og folket fortsatte med at bringe ofre og brænde røgelse der.
+
+## 1 Kongebog 22:45
 
 Josafat opretholdt fredelige relationer med Israels konge.
 
 ---
 
-## 1 Kongebog 22:45
+## 1 Kongebog 22:46
 
 Hvad angår resten af Josafats gerninger, de mægtige gerninger han udførte og de kampe han kæmpede—er de ikke skrevet i Judas kongers krønikebog?
 
-## 1 Kongebog 22:46
+## 1 Kongebog 22:47
 
 Han fjernede fra landet de resterende mandlige kultprostituerede, som var tilbage fra hans fader Asas dage.
 
-## 1 Kongebog 22:47
+## 1 Kongebog 22:48
 
 Der var ingen konge i Edom; en stedfortræder regerede i stedet for en konge.
 
-## 1 Kongebog 22:48
+## 1 Kongebog 22:49
 
 Josafat byggede Tarsis-skibe for at sejle til Ofir efter guld, men de kom aldrig af sted, for de blev ødelagt ved Ezion-Geber.
 
-## 1 Kongebog 22:49
+## 1 Kongebog 22:50
 
 I denne periode foreslog Akazja, Akabs søn, til Josafat: “Lad mine mænd sejle med dine,” men Josafat afslog.
 
 ---
 
-## 1 Kongebog 22:50
+## 1 Kongebog 22:51
 
 Josafat blev lagt til hvile med sine forfædre og blev begravet med dem i sin fader Davids by.  
 Og hans søn Joram efterfulgte ham som konge.
 
 ---
 
-## 1 Kongebog 22:51
+## 1 Kongebog 22:52
 
 Akazja, Akabs søn, begyndte at regere over Israel i Samaria i Josafats syttende regeringsår, Judas konge, og han regerede over Israel i to år.
 
-## 1 Kongebog 22:52
+## 1 Kongebog 22:53
 
 Han gjorde, hvad der var ondt i Herrens øjne og fulgte sin fader og moders veje og Jeroboam, Nebats søns vej, som fik Israel til at synde.
 
-## 1 Kongebog 22:53
+## 1 Kongebog 22:54
 
 Han tjente og tilbad Baal og vakte Herrens, Israels Guds, vrede, ligesom hans fader havde gjort.

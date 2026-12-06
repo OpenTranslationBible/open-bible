@@ -81,8 +81,7 @@ Derfor,
 
 ## 2 Korintherbrev 6:18
 
-Og
+Og jeg vil være en far for jer,
 
-> Jeg vil være en far for jer,  
-> Og I skal være Mine sønner og døtre,"  
-> Erklærer Herren den Almægtige.
+> og I skal være Mine sønner og døtre,"  
+> erklærer Herren den Almægtige.

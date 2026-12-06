@@ -131,7 +131,7 @@ Så tog en mægtig engel en sten som en stor møllesten og kastede den i havet, 
 > vil aldrig skinne i dig igen.
 > Brudgommens og brudens stemme
 > vil aldrig blive hørt i dig igen.
-> Dine købmænd var verdens magtfulde mennesker.
+> For dine købmænd var verdens magtfulde mennesker.
 > Ved din trolddom blev alle nationerne vildledt.
 
 ## Åbenbaringen 18:24

@@ -209,5 +209,8 @@ og bøjede sig tre gange. Og de kyssede hinanden og græd sammen, men David græ
 ## 1 Samuel 20:42
 
 Jonatan sagde til David, "Gå i sikkerhed, da vi har svoret i Herrens navn, og sagt,  
-'Herren vil være mellem mig og dig, og mellem mine efterkommere og dine efterkommere for evigt.'"  
+'Herren vil være mellem mig og dig, og mellem mine efterkommere og dine efterkommere for evigt.'"
+
+## 1 Samuel 20:43
+
 Så drog David af sted, og Jonatan gik ind i byen.

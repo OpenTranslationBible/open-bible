@@ -29,8 +29,5 @@
 ## Salme 15:5
 
 > Han låner ikke sine penge uretfærdigt,  
-> Og han modtager ikke bestikkelse mod den uskyldige.
-
----
-
+> Og han modtager ikke bestikkelse mod den uskyldige.  
 > Den, der lever på denne måde, vil forblive urokkelig.

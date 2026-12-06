@@ -8,8 +8,5 @@
 ## Salme 117:2
 
 > For Hans godhed mod os er stor,  
-> Og Herrens trofasthed varer evigt.
-
----
-
+> Og Herrens trofasthed varer evigt.  
 > Lov Herren!

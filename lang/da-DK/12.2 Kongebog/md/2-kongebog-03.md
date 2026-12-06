@@ -130,7 +130,7 @@ Nu til plyndringen, Moab!”
 ## 2 Kongebog 3:24
 
 Men da moabitterne kom til Israels lejr, rejste israelitterne sig og slog dem ned.  
-De flygtede for Israel, som forfulgte dem og slog dem ned.
+De flygtede for Israel, som drog ind i deres land og slog dem ned.
 
 ## 2 Kongebog 3:25
 

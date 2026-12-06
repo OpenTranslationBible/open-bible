@@ -70,9 +70,8 @@ For det er tid til, at dommen skal begynde med Guds hus; og hvis det starter med
 
 ## 1 Peter 4:18
 
-Og
+Og hvis det er med vanskelighed, at den retfærdige bliver frelst,
 
-> hvis det er med vanskelighed, at den retfærdige bliver frelst,
 > hvad vil der så blive af den ugudelige og synderen?
 
 ## 1 Peter 4:19

@@ -15,8 +15,7 @@ til Akisj, søn af Maok, kongen af Gat.
 
 ## 1 Samuel 27:3
 
-Og David boede hos Akisj i Gat, han og hans mænd, hver med sin husstand—  
-David med sine to hustruer, Ahinoam fra Jizreel og Abigail, enkefruen efter Nabal fra Karmel.
+Og David boede hos Akisj i Gat, han og hans mænd, hver med sin husstand—David med sine to hustruer, Ahinoam fra Jizreel og Abigail, enken efter Nabal fra Karmel.
 
 ## 1 Samuel 27:4
 

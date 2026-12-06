@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Jonatan sagde til David, \"Gå i sikkerhed, da vi har svoret i Herrens navn, og sagt,",
-                "'Herren vil være mellem mig og dig, og mellem mine efterkommere og dine efterkommere for evigt.'\"",
+                "'Herren vil være mellem mig og dig, og mellem mine efterkommere og dine efterkommere for evigt.'\""
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "Så drog David af sted, og Jonatan gik ind i byen."
             ]
         }

@@ -172,10 +172,7 @@
 ## Salme 37:28
 
 > For Herren elsker retfærdighed  
-> Og vil ikke svigte sine trofaste;
-
----
-
+> Og vil ikke svigte sine trofaste;  
 > De vil blive beskyttet for evigt,  
 > Men de ondes afkom vil blive udryddet.
 

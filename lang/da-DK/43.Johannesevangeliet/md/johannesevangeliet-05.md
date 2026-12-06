@@ -14,7 +14,7 @@ I disse søjlegange lå en mængde syge, blinde, lamme eller lammede.
 
 ## Johannes 5:4
 
-[4]
+[Fra tid til anden steg en engel ned i dammen og rørte op i vandet, og den første, der steg ned, efter at vandet var blevet rørt op, blev helbredt for hvilken sygdom han end havde.]
 
 ## Johannes 5:5
 

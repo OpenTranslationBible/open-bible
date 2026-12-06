@@ -56,7 +56,7 @@ For den, der ophøjer sig selv, vil blive ydmyget, og den, der ydmyger sig selv,
 
 ## Matthæus 23:14
 
-[14]
+[“Ve jer, skriftkloge og farisæere, hyklere! I æder enkers huse og beder lange bønner for et syns skyld. Derfor skal I få en meget strengere dom.”]
 
 ## Matthæus 23:15
 

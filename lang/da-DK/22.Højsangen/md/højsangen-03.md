@@ -10,7 +10,7 @@ Jeg søgte ham, men fandt ham ikke.
 
 Jeg må stå op nu og gå omkring i byen;  
 På gaderne og på torvene.  
-Jeg må søge ham, som min sjæl elsker.”  
+Jeg må søge ham, som min sjæl elsker.  
 Jeg søgte ham, men fandt ham ikke.
 
 ## Højsangen 3:3
