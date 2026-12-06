@@ -33,9 +33,8 @@ Ennen kuin se itse haluaa.
 ## Laulujen laulu 8:5
 
 Kuka tämä on, joka tulee erämaasta  
-Nojaten rakkaaseensa?”
-
-“Omenapuun alla minä herätin sinut;  
+Nojaten rakkaaseensa?  
+Omenapuun alla minä herätin sinut;  
 Siellä äitisi synnytti sinut,  
 Siellä hän oli synnytyskivuissa ja synnytti sinut.
 

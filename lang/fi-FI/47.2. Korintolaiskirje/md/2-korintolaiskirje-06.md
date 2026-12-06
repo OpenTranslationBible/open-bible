@@ -81,8 +81,7 @@ Sen tähden,
 
 ## 2. Korinttilaiskirje 6:18
 
-Ja
+Ja: "Minä olen teidän isänne,
 
-> "minä olen teidän isänne,  
 > ja te olette minun poikiani ja tyttäriäni,"  
 > sanoo Herra Kaikkivaltias.

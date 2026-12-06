@@ -53,10 +53,7 @@
 
 ## Psalmi 88:9
 
-> Silmäni on kuihtunut kurjuudesta;
-
----
-
+> Silmäni on kuihtunut kurjuudesta;  
 > Olen huutanut sinua avuksi joka päivä, Herra;  
 > olen levittänyt käteni sinun puoleesi.
 

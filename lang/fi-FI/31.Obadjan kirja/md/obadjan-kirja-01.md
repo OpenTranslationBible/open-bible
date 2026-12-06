@@ -46,7 +46,7 @@ Näin sanoo Herra Jumala Edomista—
 ## Obadja 1:7
 
 > Kaikki liittolaisesi  
-> Ajakoot sinut rajalle,  
+> ajavat sinut rajalle,  
 > Ja ne, jotka ovat rauhassa kanssasi,  
 > Pettävät sinut ja voittavat sinut.  
 > Ne, jotka syövät leipääsi,  

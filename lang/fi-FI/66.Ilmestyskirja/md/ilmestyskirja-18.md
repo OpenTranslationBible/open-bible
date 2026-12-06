@@ -131,7 +131,7 @@ Sitten voimakas enkeli nosti kiven, suuren myllynkiven kaltaisen, ja heitti sen 
 > ei enää koskaan loista sinussa.
 > Sulhasen ja morsiamen ääntä
 > ei enää koskaan kuulla sinussa.
-> Sinun kauppiaasi olivat maailman mahtavia ihmisiä.
+> Sillä sinun kauppiaasi olivat maailman mahtavia ihmisiä.
 > Noituudellasi kaikki kansat eksytettiin.
 
 ## Ilmestyskirja 18:24

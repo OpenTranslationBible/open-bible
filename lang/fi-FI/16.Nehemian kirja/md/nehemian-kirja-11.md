@@ -15,9 +15,6 @@ Nämä ovat maakuntien päämiehet, jotka asettuivat Jerusalemiin. Juudan kaupun
 ## Nehemia 11:4
 
 Jotkut Juudan ja Benjaminin pojista asuivat Jerusalemissa.
-
----
-
 Juudan pojista:
 
 > Ataja, Ussian poika, Sakarjan poika, Amarjan poika,

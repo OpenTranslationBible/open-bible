@@ -115,7 +115,7 @@ Etkö tiennyt, että he ampuvat muurilta?
 ## 2. Samuel 11:21
 
 Kuka löi Jerubbesetin pojan Abimelekin?  
-Eikö nainen heittänyt yläkivimyllynkiveä hänen päälleen muurilta niin, että hän kuoli Tebeksessä?  
+Eikö nainen heittänyt myllynkiveä hänen päälleen muurilta niin, että hän kuoli Tebeksessä?  
 Miksi menitte niin lähelle muuria?'  
 —sitten sinun tulee sanoa:  
 'Myös palvelijasi heettiläinen Uuria on kuollut.'"

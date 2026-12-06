@@ -55,10 +55,7 @@
 
 ## Psalmi 79:10
 
-> Miksi kansojen tulisi sanoa: "Missä on heidän Jumalansa?"
-
----
-
+> Miksi kansojen tulisi sanoa: "Missä on heidän Jumalansa?"  
 > Anna palvelijoidesi vuodatetun veren kosto  
 > Tulla tunnetuksi kansojen keskuudessa silmiemme edessä.
 

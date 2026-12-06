@@ -26,8 +26,8 @@ Silloin Daavid nousi ja leikkasi salaa Saulin viitan liepeen.
 
 ## 1. Samuel 24:5
 
-Mutta sen jälkeen Daavid ei tuntenut iloa  
-siitä, että oli leikannut Saulin viitan liepeen.
+Mutta jälkeenpäin Daavidin omatunto soimasi häntä  
+siitä, että hän oli leikannut liepeen Saulin viitasta.
 
 ## 1. Samuel 24:6
 

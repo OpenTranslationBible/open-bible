@@ -172,10 +172,7 @@
 ## Psalmi 37:28
 
 > Sillä Herra rakastaa oikeutta  
-> Eikä hylkää uskollisiaan;
-
----
-
+> Eikä hylkää uskollisiaan;  
 > Heitä suojellaan ikuisesti,  
 > Mutta jumalattomien jälkeläiset hävitetään.
 

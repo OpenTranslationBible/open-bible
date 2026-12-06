@@ -2,10 +2,7 @@
 
 ## Psalmi 106:1
 
-> Ylistäkää Herraa!
-
----
-
+> Ylistäkää Herraa!  
 > Kiittäkää Herraa, sillä hän on hyvä;  
 > Sillä hänen armonsa on ikuinen.
 

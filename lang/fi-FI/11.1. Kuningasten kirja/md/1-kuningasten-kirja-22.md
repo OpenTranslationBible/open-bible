@@ -207,52 +207,55 @@ Josafat oli kolmekymmentäviisi vuotta vanha alkaessaan hallita, ja hän hallits
 
 ## 1. Kuningasten kirja 22:43
 
-Hän kulki isänsä Asan teitä eikä poikennut niistä; hän teki sitä, mikä on oikein Herran silmissä.  
-Kuitenkin uhrikukkulat eivät poistuneet, ja kansa jatkoi uhraamista ja suitsutuksen polttamista siellä.
+Hän kulki isänsä Asan teitä eikä poikennut niistä; hän teki sitä, mikä on oikein Herran silmissä.
 
 ## 1. Kuningasten kirja 22:44
+
+Kuitenkin uhrikukkulat eivät poistuneet, ja kansa jatkoi uhraamista ja suitsutuksen polttamista siellä.
+
+## 1. Kuningasten kirja 22:45
 
 Josafat säilytti rauhan suhteet Israelin kuninkaan kanssa.
 
 ---
 
-## 1. Kuningasten kirja 22:45
+## 1. Kuningasten kirja 22:46
 
 Muut Josafatin teot, hänen tekemänsä mahtavat teot ja käymänsä taistelut — eikö niitä ole kirjoitettu Juudan kuninkaiden aikakirjassa?
 
-## 1. Kuningasten kirja 22:46
+## 1. Kuningasten kirja 22:47
 
 Hän poisti maasta loput miespuoliset kulttiprostituoidut, jotka olivat jääneet hänen isänsä Asan päiviltä.
 
-## 1. Kuningasten kirja 22:47
+## 1. Kuningasten kirja 22:48
 
 Edomissa ei ollut kuningasta; sijainen hallitsi kuninkaan sijasta.
 
-## 1. Kuningasten kirja 22:48
+## 1. Kuningasten kirja 22:49
 
 Josafat rakensi Tarsiin laivoja purjehtimaan Ofiriin hakemaan kultaa, mutta ne eivät koskaan lähteneet matkaan, sillä ne haaksirikkoutuivat Esjon-Geberissä.
 
-## 1. Kuningasten kirja 22:49
+## 1. Kuningasten kirja 22:50
 
-Tänä aikana Ahabin poika Ahasja ehdotti Josafatille: "Antakaa miesten purjehtia teidän kanssanne," mutta Josafat kieltäytyi.
+Tänä aikana Ahabin poika Ahasja ehdotti Josafatille: "Anna minun miesteni purjehtia sinun miestesi kanssa," mutta Josafat kieltäytyi.
 
 ---
 
-## 1. Kuningasten kirja 22:50
+## 1. Kuningasten kirja 22:51
 
 Josafat lepäsi esi-isiensä kanssa ja hänet haudattiin heidän kanssaan isänsä Daavidin kaupunkiin.  
 Ja hänen poikansa Joram tuli kuninkaaksi hänen sijaansa.
 
 ---
 
-## 1. Kuningasten kirja 22:51
+## 1. Kuningasten kirja 22:52
 
 Ahabin poika Ahasja alkoi hallita Israelia Samariassa Josafatin, Juudan kuninkaan, seitsemäntenätoista hallitusvuotena, ja hän hallitsi Israelia kaksi vuotta.
 
-## 1. Kuningasten kirja 22:52
+## 1. Kuningasten kirja 22:53
 
 Hän teki sitä, mikä on pahaa Herran silmissä, ja kulki isänsä ja äitinsä teitä sekä Nebatin pojan Jerobeamin teitä, joka johdatti Israelin syntiin.
 
-## 1. Kuningasten kirja 22:53
+## 1. Kuningasten kirja 22:54
 
 Hän palveli ja palvoi Baalia ja herätti Herran, Israelin Jumalan, vihan, aivan kuten hänen isänsä oli tehnyt.

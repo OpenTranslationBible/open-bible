@@ -25,10 +25,7 @@
 ## Psalmi 81:5
 
 > Hän asetti sen todistukseksi Joosefille,  
-> Kun hän lähti Egyptin maata vastaan;
-
----
-
+> Kun hän lähti Egyptin maata vastaan;  
 > Kuulin kielen, jota en tuntenut:
 
 ---

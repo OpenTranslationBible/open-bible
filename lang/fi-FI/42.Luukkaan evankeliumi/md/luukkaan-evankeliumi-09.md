@@ -238,11 +238,11 @@ Kun opetuslapset Jaakob ja Johannes näkivät tämän, he kysyivät: "Herra, hal
 
 ## Luukas 9:55
 
-Mutta Jeesus kääntyi heidän puoleensa ja nuhteli heitä.
+Mutta Jeesus kääntyi heidän puoleensa ja nuhteli heitä [ja sanoi: "Te ette tiedä, minkä hengen lapsia te olette."].
 
 ## Luukas 9:56
 
-Sitten Hän ja Hänen opetuslapsensa siirtyivät toiseen kylään.
+[Sillä Ihmisen Poika ei tullut tuhoamaan ihmisten henkeä vaan pelastamaan.] Sitten Hän ja Hänen opetuslapsensa siirtyivät toiseen kylään.
 
 ---
 

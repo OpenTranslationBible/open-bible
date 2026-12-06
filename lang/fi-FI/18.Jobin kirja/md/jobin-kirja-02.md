@@ -7,9 +7,6 @@ Eräänä päivänä Jumalan pojat tulivat esittäytymään Herran edessä, ja m
 ## Job 2:2
 
 Ja Herra sanoi Saatanalle: "Mistä sinä tulet?"
-
----
-
 Saatana vastasi Herralle: "Maata kiertämästä ja siellä kuljeskelemasta."
 
 ---

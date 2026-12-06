@@ -43,9 +43,6 @@ Haman lähti sinä päivänä iloisena ja hyvillä mielin. Mutta kun hän näki 
 ## Ester 5:10
 
 Kuitenkin Haman hillitsi itsensä ja meni kotiin.
-
----
-
 Hän kutsui koolle ystävänsä ja vaimonsa Seresin,
 
 ## Ester 5:11

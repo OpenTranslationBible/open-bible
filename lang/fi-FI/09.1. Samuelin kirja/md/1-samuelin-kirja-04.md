@@ -2,10 +2,7 @@
 
 ## 1. Samuel 4:1
 
-Ja Samuelin sana levisi koko Israelissa.
-
----
-
+Ja Samuelin sana levisi koko Israelissa.  
 Nyt israelilaiset lähtivät taistelemaan filistealaisia vastaan. He leiriytyivät Eben-Eseriin, ja filistealaiset pystyttivät leirinsä Afekiin.
 
 ## 1. Samuel 4:2

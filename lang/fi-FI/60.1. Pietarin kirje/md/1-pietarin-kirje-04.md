@@ -70,9 +70,8 @@ Sillä aika on tuomion alkaa Jumalan huoneesta; ja jos se alkaa meistä, mikä o
 
 ## 1. Pietari 4:18
 
-Ja
+Ja jos hurskas vaivoin pelastuu,
 
-> jos hurskas vaivoin pelastuu,
 > mitä käy jumalattomalle ja syntiselle?
 
 ## 1. Pietari 4:19

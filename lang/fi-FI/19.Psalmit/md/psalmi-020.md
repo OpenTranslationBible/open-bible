@@ -29,10 +29,7 @@
 ## Psalmi 20:5
 
 > Me riemuitsemme sinun voitostasi,  
-> Ja Jumalamme nimessä nostamme lippumme.
-
----
-
+> Ja Jumalamme nimessä nostamme lippumme.  
 > Täyttäköön Herra kaikki pyyntösi.
 
 ---

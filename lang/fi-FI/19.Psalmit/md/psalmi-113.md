@@ -2,10 +2,7 @@
 
 ## Psalmi 113:1
 
-> Ylistäkää Herraa!
-
----
-
+> Ylistäkää Herraa!  
 > Ylistäkää, te Herran palvelijat,  
 > Ylistäkää Herran nimeä.
 

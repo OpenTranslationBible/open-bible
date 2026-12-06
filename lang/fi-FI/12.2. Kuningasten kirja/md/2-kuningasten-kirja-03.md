@@ -130,7 +130,7 @@ Nyt ryöstämään, Moab!"
 ## 2. Kuningasten kirja 3:24
 
 Mutta kun moabilaiset tulivat Israelin leiriin, israelilaiset nousivat ja löivät heidät.  
-He pakenivat Israelin edestä, joka ajoi heitä takaa ja löi heitä.
+He pakenivat Israelin edestä, joka tunkeutui heidän maahansa ja löi heitä.
 
 ## 2. Kuningasten kirja 3:25
 
