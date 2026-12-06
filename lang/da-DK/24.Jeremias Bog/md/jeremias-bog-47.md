@@ -4,33 +4,24 @@
 Herrens ord, som kom til profeten Jeremias angående filistrene før Farao angreb Gaza.
 
 ## Jeremias 47:2  
-Så siger Hærskarers Herre: “Se, vand stiger op fra nord—  
-de vil blive en overstrømmende flod og vil oversvømme landet og alt, hvad der fylder det;  
-Byen og dem, der bor i den, vil gå ned; krigere vil råbe på den dag.
+Så siger Herren: “Se, vandet stiger op fra nord;  
+det bliver en overstrømmende flod, der oversvømmer landet og alt, hvad der fylder det,  
+byen og dem, der bor i den. Folket skal skrige, og alle landets indbyggere skal jamre
 
 ## Jeremias 47:3  
-Lyden af skjoldet og skjoldet,  
-Lyden af kampråbet!  
-For Herren ødelægger filistrenes land og udsletter indbyggerne på kysterne.
+ved lyden af hans hingstes galopperende hove, rumlen fra hans stridsvogne og raslen fra hans hjul. Fædrene vender sig ikke om efter deres sønner; deres hænder hænger slapt ned.
 
 ## Jeremias 47:4  
-Skaldethed er kommet over Gaza;  
-Ashkelon er fuldstændig afskåret;  
-Orem og Gaza vil blive beskæmmet;  
-De har forladt deres tillid;  
-Kongen og hans fyrster er draget bort sammen.
+For dagen er kommet til at ødelægge alle filistrene og afskære hver eneste tilbageværende forbundsfælle fra Tyrus og Sidon.  
+Ja, Herren vil snart ødelægge filistrene, resten fra Kaftors kyster.
 
 ## Jeremias 47:5  
-O rest af kystlandet,  
-Hvor længe vil du skære dig selv?  
-Herren har skabt dig;  
-Han vil straffe dig hårdt og genoprette dig til helbred.
+Skaldethed er kommet over Gaza; Ashkelon er bragt til tavshed. Du rest af deres dal,  
+hvor længe vil du skære i dig selv?
 
 ## Jeremias 47:6  
-For Hærskarers Herre siger: “Se, ulykke kommer over kystlandet—  
-over filistrene—og stor ødelæggelse.
+‘Ak, du Herrens sværd, hvor længe før du finder ro? Vend tilbage i din skede; hold inde, og vær stille!’
 
 ## Jeremias 47:7  
-Skaldethed er kommet over Gaza; Ashkelon er fuldstændig afskåret;  
-Orem og Gaza er beskæmmet;  
-De er gået i fangenskab sammen.”
+Hvordan kan det finde ro, når Herren har givet det befaling? Han har sat det imod Ashkelon  
+og mod dens kyststrækning.”

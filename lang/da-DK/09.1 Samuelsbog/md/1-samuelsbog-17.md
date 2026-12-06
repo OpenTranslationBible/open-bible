@@ -213,8 +213,7 @@ Så sagde David til filisteren,
 
 ## 1 Samuel 17:47
 
-> og at hele denne forsamling må vide,  
-> at Herren ikke frelser ved sværd eller spyd;  
+> og at hele denne forsamling må vide, at Herren ikke frelser ved sværd eller spyd;  
 > for kampen er Herrens,  
 > og Han vil overgive dig til os!”
 

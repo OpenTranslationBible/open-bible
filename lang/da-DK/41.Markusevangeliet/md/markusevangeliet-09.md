@@ -204,9 +204,8 @@ Og hvis dit øje får dig til at falde, så riv det ud. Det er bedre for dig at 
 
 ## Markus 9:48
 
-hvor
+hvor deres orm ikke dør,
 
-> deres orm ikke dør,
 > og ilden aldrig slukkes.
 
 ## Markus 9:49

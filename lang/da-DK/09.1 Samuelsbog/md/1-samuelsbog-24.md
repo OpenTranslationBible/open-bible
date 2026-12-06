@@ -26,8 +26,7 @@ Så rejste David sig og skar hemmeligt kanten af Sauls kappe af.
 
 ## 1 Samuel 24:5
 
-Men bagefter følte David ingen glæde  
-over at have skåret kanten af Sauls kappe af.
+Men bagefter slog Davids samvittighed ham, fordi han havde skåret kanten af Sauls kappe af.
 
 ## 1 Samuel 24:6
 

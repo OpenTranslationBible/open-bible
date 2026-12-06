@@ -2,10 +2,10 @@
 
 ## Zakarias 9:1
 
-Budskabet
+Budskabet fra Herrens ord er rettet mod Hadrachs land,
 
-> Herrens ord er rettet mod Hadrachs land, med Damaskus som dets hvilested—  
-> For menneskehedens øjne, især alle Israels stammer, er rettet mod Herren—
+> med Damaskus som dets hvilested—for menneskehedens øjne,  
+> især alle Israels stammer, er rettet mod Herren—
 
 ## Zakarias 9:2
 

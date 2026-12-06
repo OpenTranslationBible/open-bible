@@ -115,8 +115,7 @@ og de gik ned i den.
 
 ## 2 Samuel 17:19
 
-Kvinden tog et dække og bredte det over brøndens mund  
-og spredte korn på det,  
+Kvinden tog et dække og bredte det over brøndens mund og spredte korn på det,  
 så intet blev kendt.
 
 ## 2 Samuel 17:20

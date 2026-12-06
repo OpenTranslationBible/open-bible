@@ -10,18 +10,12 @@
 ## Salme 101:2
 
 > Jeg vil stræbe efter at følge retfærdighedens vej.  
-> Hvornår vil du besøge mig?
-
----
-
+> Hvornår vil du besøge mig?  
 > Jeg vil vandre i mit hus' haller med et oprigtigt hjerte.
 
 ## Salme 101:3
 
-> Jeg vil ikke sætte noget værdiløst foran mine øjne;
-
----
-
+> Jeg vil ikke sætte noget værdiløst foran mine øjne;  
 > Jeg foragter de gerninger, som de, der farer vild, gør;  
 > Det skal ikke klæbe til mig.
 

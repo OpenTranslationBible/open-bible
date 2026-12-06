@@ -162,7 +162,7 @@ Mens de rejste langs vejen, kom de til noget vand, og hofmanden sagde: “Se, he
 
 ## Apostlenes Gerninger 8:37
 
-[Denne vers er traditionelt inkluderet i nogle manuskripter: "Filip sagde: 'Hvis du tror af hele dit hjerte, kan du.' Og han svarede: 'Jeg tror, at Jesus Kristus er Guds Søn.'"]
+[Filip sagde: “Hvis du tror af hele dit hjerte, kan du.” Og han svarede: “Jeg tror, at Jesus Kristus er Guds Søn.”]
 
 ## Apostlenes Gerninger 8:38
 

@@ -71,12 +71,9 @@
 ## Salme 145:13
 
 > Dit rige er et evigt rige,  
-> og dit herredømme varer gennem alle generationer.
-
----
-
+> og dit herredømme varer gennem alle generationer.  
 > Herren er troværdig i alle sine løfter  
-> og trofast i alt, hvad han gør
+> og trofast i alt, hvad han gør.
 
 ## Salme 145:14
 

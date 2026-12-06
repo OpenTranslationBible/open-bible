@@ -20,9 +20,7 @@ Og en sagde,
 
 ## 2 Samuel 11:4
 
-Så sendte David bud og hentede hende, og da hun kom til ham, lå han med hende  
-—nu havde hun renset sig fra sin urenhed—  
-så vendte hun tilbage til sit hus.
+Så sendte David bud og hentede hende, og da hun kom til ham, lå han med hende—nu havde hun renset sig fra sin urenhed—så vendte hun tilbage til sit hus.
 
 ## 2 Samuel 11:5
 
@@ -116,8 +114,7 @@ Vidste I ikke, at de ville skyde fra muren?
 
 Hvem slog Abimelek, Jerubbeshets søn?  
 Kastede en kvinde ikke en øvre møllesten på ham fra muren, så han døde ved Tebez?  
-Hvorfor gik I så tæt på muren?'  
-—så skal du sige,  
+Hvorfor gik I så tæt på muren?'—så skal du sige,  
 'Din tjener Urias hetitten er også død.'"
 
 ---

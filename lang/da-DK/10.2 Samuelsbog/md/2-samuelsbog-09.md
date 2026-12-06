@@ -62,8 +62,7 @@ Kongen kaldte så på Ziba, Sauls tjener, og sagde til ham,
 ## 2 Samuel 9:10
 
 Du, dine sønner og dine tjenere skal arbejde jorden for ham,  
-og bringe høsten ind  
-så din herres barnebarn kan have mad;  
+og bringe høsten ind, så din herres barnebarn kan have mad;  
 dog skal Mefiboshet, din herres barnebarn, spise ved mit bord regelmæssigt.”  
 Ziba havde femten sønner og tyve tjenere.
 

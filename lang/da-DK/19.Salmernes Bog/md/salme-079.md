@@ -55,10 +55,7 @@
 
 ## Salme 79:10
 
-> Hvorfor skulle folkene sige: “Hvor er deres Gud?”
-
----
-
+> Hvorfor skulle folkene sige: “Hvor er deres Gud?”  
 > Lad gengældelsen for dine tjeneres blod, der er udgydt,  
 > Blive kendt blandt folkene for vores øjne.
 

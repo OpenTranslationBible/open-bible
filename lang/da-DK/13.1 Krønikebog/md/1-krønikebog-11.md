@@ -182,10 +182,9 @@ Hvad angår Abshai, Joabs bror, var han høvding over de tredive.
 
 ## 1 Krønikebog 11:21
 
-Han blev æret blandt de tredive,
+Han fik dobbelt så megen ære som de tre og blev deres anfører,
 
-> men han nåede ikke op til de tre.  
-> Og David satte ham over sin vagt.
+> selvom han ikke hørte med blandt de tre.
 
 ---
 

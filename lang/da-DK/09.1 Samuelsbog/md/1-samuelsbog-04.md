@@ -2,10 +2,7 @@
 
 ## 1 Samuel 4:1
 
-Og Samuels ord blev udbredt i hele Israel.
-
----
-
+Og Samuels ord blev udbredt i hele Israel.  
 Nu gik israelitterne ud for at kæmpe mod filistrene. De slog lejr ved Eben-Ezer, og filistrene slog lejr ved Afek.
 
 ## 1 Samuel 4:2

@@ -33,9 +33,8 @@ Før den selv vil.
 ## Højsangen 8:5
 
 Hvem er det, der kommer op fra ørkenen  
-Lænende på sin elskede?”
-
-“Under æbletræet vækkede jeg dig;  
+Lænende på sin elskede?  
+Under æbletræet vækkede jeg dig;  
 Der gik din mor i fødsel med dig,  
 Der var hun i fødsel og fødte dig.
 

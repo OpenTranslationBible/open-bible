@@ -15,9 +15,6 @@ Dette er lederne af provinserne, som bosatte sig i Jerusalem. I Judas byer boede
 ## Nehemias 11:4
 
 Nogle af Judas og Benjamins sønner boede i Jerusalem.
-
----
-
 Fra Judas sønner:
 
 > Athaiah, søn af Uzziah, søn af Zekarja, søn af Amarja,

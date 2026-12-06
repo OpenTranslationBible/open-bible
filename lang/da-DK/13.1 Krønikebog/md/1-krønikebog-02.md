@@ -6,11 +6,9 @@ Dette var Israels sønner:
 
 > Ruben, Simeon, Levi, Juda, Issakar, Zebulon,
 
-> Dan, Josef, Benjamin, Naftali, Gad og Aser
-
 ## 1 Krønikebog 2:2
 
-.
+Dan, Josef, Benjamin, Naftali, Gad og Aser.
 
 ## 1 Krønikebog 2:3
 

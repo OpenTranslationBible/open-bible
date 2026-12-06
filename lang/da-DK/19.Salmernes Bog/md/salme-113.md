@@ -2,10 +2,7 @@
 
 ## Salme 113:1
 
-> Pris Herren!
-
----
-
+> Pris Herren!  
 > Pris, I Herrens tjenere,  
 > Pris Herrens navn.
 

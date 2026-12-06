@@ -66,8 +66,8 @@ Men den, der er åndelig, vurderer alle ting, men han selv bliver ikke vurderet 
 
 ## 1 Korintherbrev 2:16
 
-For
+For hvem kan kende Herrens sind,
 
-> hvem kan kende Herrens sind, så han kan instruere Ham?
+> så han kan instruere Ham?
 
 Alligevel besidder vi Kristi sind.

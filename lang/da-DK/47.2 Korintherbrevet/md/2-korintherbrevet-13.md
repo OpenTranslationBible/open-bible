@@ -46,12 +46,8 @@ Endelig, brødre og søstre, glæd jer, stræb efter genoprettelse, vær opmuntr
 
 ## 2 Korintherbrev 13:12
 
-Hils hinanden varmt med et helligt kys.
+Hils hinanden varmt med et helligt kys. Alle de troende sender deres hilsener til jer.
 
 ## 2 Korintherbrev 13:13
-
-Alle de troende sender deres hilsener til jer.
-
-## 2 Korintherbrev 13:14
 
 Må vores Herre Jesus Kristus' nåde, Guds kærlighed og Helligåndens fællesskab være med jer alle, for evigt.

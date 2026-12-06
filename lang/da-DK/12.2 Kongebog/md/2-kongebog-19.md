@@ -67,7 +67,7 @@ Så vil du blive frelst?
 
 ## 2 Kongebog 19:12
 
-Frelste de guder, som mine fædre ødelagde, dem—  
+Frelste de folks guder, som mine fædre ødelagde, dem—  
 Gozan, Haran, Rezeph, og Edens sønner, som var i Telassar?
 
 ## 2 Kongebog 19:13

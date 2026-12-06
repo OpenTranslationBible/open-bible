@@ -49,7 +49,7 @@ Jeg samlede dem ved floden, der løber mod Ahava, og vi lejrede os der i tre dag
 Så jeg tilkaldte Eliezer, Ariel, Sjemaja, Elnatan, Jarib, Elnatan, Natan, Zekarja og Mesjullam, som var ledende mænd, og Jojarib og Elnatan, som var lærere.
 
 ## Ezra 8:17
-Jeg sendte dem til Iddo, lederen i Kasifja, og gav dem instrukser om, hvad de skulle sige til Iddo og hans medlevitter, tempeltjenerne i Kasifja, for at bringe os tjenere til vor Guds hus.
+Jeg sendte dem til Iddo, lederen i Kasifja, og gav dem instrukser om, hvad de skulle sige til Iddo og hans slægtninge, tempeltjenerne i Kasifja, for at bringe os tjenere til vor Guds hus.
 
 ## Ezra 8:18
 Fordi vor Guds gode hånd var over os, bragte de os Sjerebja, en indsigtfuld mand, fra efterkommerne af Mahli, søn af Levi, søn af Israel, og Sjerebjas sønner og brødre, i alt 18;

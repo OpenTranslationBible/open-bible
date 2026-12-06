@@ -96,10 +96,7 @@
 ## Salme 72:17
 
 > Måtte hans navn bestå for evigt;  
-> Måtte hans navn fortsætte, så længe solen skinner;
-
----
-
+> Måtte hans navn fortsætte, så længe solen skinner;  
 > Og måtte folk velsigne sig selv gennem ham;  
 > Måtte alle nationer kalde ham velsignet.
 

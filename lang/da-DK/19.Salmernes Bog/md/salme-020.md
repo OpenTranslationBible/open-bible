@@ -29,10 +29,7 @@
 ## Salme 20:5
 
 > Vi vil synge af glæde over din sejr,  
-> Og i vores Guds navn vil vi rejse vores bannere.
-
----
-
+> Og i vores Guds navn vil vi rejse vores bannere.  
 > Måtte Herren opfylde alle dine anmodninger.
 
 ---

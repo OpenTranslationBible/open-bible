@@ -39,9 +39,6 @@ Da kongen vendte tilbage fra paladsets have til bankettens sted, faldt Haman på
 ## Esther 7:9
 
 Så sagde Harbona, en af de eunukker, der tjente kongen, “Se, en galge halvtreds alen høj står ved Hamans hus. Han havde den lavet til Mordokaj, som talte op for at hjælpe kongen.”
-
----
-
 Kongen sagde, “Hæng ham på den!”
 
 ## Esther 7:10

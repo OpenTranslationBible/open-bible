@@ -2,10 +2,7 @@
 
 ## Salme 106:1
 
-> Pris Herren!
-
----
-
+> Pris Herren!  
 > Tak Herren, for Han er god;  
 > For Hans barmhjertighed er evig.
 

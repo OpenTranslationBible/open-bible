@@ -4,10 +4,10 @@
 Herrens budskab kom til mig og sagde,
 
 ## Ezekiel 38:2
-"Menneskesøn, vend dit ansigt mod Gog i Magogs land, fyrsten over Meshek og Tubal, og profetér imod ham,
+"Menneskesøn, vend dit ansigt mod Gog i Magogs land, overfyrsten over Meshek og Tubal, og profetér imod ham,
 
 ## Ezekiel 38:3
-og erklær: 'Dette siger den suveræne Herre: Se, jeg er imod dig, Gog, fyrste over Meshek og Tubal.
+og erklær: 'Dette siger den suveræne Herre: Se, jeg er imod dig, Gog, overfyrste over Meshek og Tubal.
 
 ## Ezekiel 38:4
 Jeg vil vende dig om, sætte kroge i dine kæber og føre dig ud med hele din hær—dine heste og ryttere, alle pragtfuldt klædt, en vældig skare med skjold og bukler, alle svingende sværd.

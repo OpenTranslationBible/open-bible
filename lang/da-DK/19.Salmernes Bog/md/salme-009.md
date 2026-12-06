@@ -93,9 +93,8 @@
 ## Salme 9:16
 
 > Herren har åbenbaret sig; han har udført dom.  
-> En ugudelig er fanget i sine egne hænders værk.
-
-> Higgaion Selah
+> En ugudelig er fanget i sine egne hænders værk.  
+> Higgaion Sela
 
 ## Salme 9:17
 
@@ -117,6 +116,5 @@
 ## Salme 9:20
 
 > Indgyd dem frygt, Herre;  
-> Lad folkene vide, at de kun er mennesker.
-
-> Selah
+> Lad folkene vide, at de kun er mennesker.  
+> Sela

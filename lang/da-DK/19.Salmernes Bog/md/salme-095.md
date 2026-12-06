@@ -37,10 +37,7 @@
 ## Salme 95:7
 
 > For Han er vores Gud,  
-> Og vi er Hans folk, flokken Han vogter.
-
----
-
+> Og vi er Hans folk, flokken Han vogter.  
 > I dag, hvis I hører Hans stemme,
 
 ## Salme 95:8

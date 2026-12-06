@@ -194,10 +194,7 @@ For levitterne var mere samvittighedsfulde med at hellige sig end præsterne.
 
 ## 2 Krønikebog 29:35
 
-Der var også mange brændofre med fedtet fra fredsofrene og med drikofrene til brændofrene.
-
----
-
+Der var også mange brændofre med fedtet fra fredsofrene og med drikofrene til brændofrene.  
 Således blev tjenesten i Herrens hus genoprettet.
 
 ## 2 Krønikebog 29:36
