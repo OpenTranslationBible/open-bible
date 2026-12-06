@@ -56,7 +56,7 @@ Karena barangsiapa meninggikan dirinya akan direndahkan, dan barangsiapa merenda
 
 ## Matius 23:14
 
-[14]
+[“Celakalah kamu, ahli-ahli Taurat dan orang-orang Farisi, orang-orang munafik! Kamu menelan rumah janda-janda dan, untuk berpura-pura, kamu berdoa panjang-panjang. Karena itu kamu akan menerima hukuman yang jauh lebih berat.”]
 
 ## Matius 23:15
 

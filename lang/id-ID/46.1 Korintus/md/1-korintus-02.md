@@ -66,8 +66,8 @@ Tetapi orang yang rohani menilai segala sesuatu, namun dia sendiri tidak dinilai
 
 ## 1 Korintus 2:16
 
-Karena
+Karena siapa yang dapat mengetahui pikiran Tuhan,
 
-> siapa yang dapat mengetahui pikiran Tuhan, sehingga dapat mengajar-Nya?
+> sehingga dapat mengajar-Nya?
 
 Namun kita memiliki pikiran Kristus.

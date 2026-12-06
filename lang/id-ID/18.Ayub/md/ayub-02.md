@@ -7,9 +7,6 @@ Pada suatu hari, anak-anak Tuhan datang untuk menghadap Tuhan, dan Iblis juga da
 ## Ayub 2:2
 
 Dan Tuhan bertanya kepada Iblis, "Dari mana engkau datang?"
-
----
-
 Iblis menjawab Tuhan, "Dari berkeliling di bumi dan berjalan mondar-mandir di atasnya."
 
 ---

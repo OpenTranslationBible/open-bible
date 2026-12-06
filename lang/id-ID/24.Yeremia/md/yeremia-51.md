@@ -2,389 +2,355 @@
 
 ## Yeremia 51:1
 
-“Inilah pesan Tuhan mengenai Babel, tentang tanah orang Babilonia, oleh nabi Yeremia:
+Beginilah firman Tuhan: “Lihatlah, Aku akan membangkitkan roh seorang pembinasa melawan Babel dan melawan penduduk Leb-Kamai.
 
 ## Yeremia 51:2
 
-“‘Umumkan dan nyatakan di antara bangsa-bangsa, angkatlah panji; nyatakan dan jangan sembunyikan, katakan: “Babel telah ditangkap, Bel telah dipermalukan, Marduk telah dihancurkan; patung-patungnya telah dipermalukan, berhala-berhalanya telah dihancurkan.”
+Aku akan mengirim orang-orang asing ke Babel untuk menampi dia dan mengosongkan negerinya; sebab mereka akan datang menyerangnya dari segala penjuru pada hari malapetakanya.
 
 ## Yeremia 51:3
 
-Karena suatu bangsa dari utara telah datang melawannya; itu akan membuat tanahnya menjadi sunyi, gerombolan yang sombong; penduduknya akan diusir, baik manusia maupun binatang.
+Jangan biarkan pemanah menarik busurnya atau mengenakan baju zirahnya. Jangan sayangkan para pemudanya; tumpaslah seluruh tentaranya!
 
 ## Yeremia 51:4
 
-“‘Pada hari-hari itu dan pada waktu itu,’ firman Tuhan, ‘suara sayap yang berdesir akan terdengar di tanah orang Babilonia, karena Aku membawa kehancuran atas mereka dari tanah utara.
+Mereka akan rebah terbunuh di negeri orang Kasdim, tertikam di jalan-jalannya.
 
 ## Yeremia 51:5
 
-“Kepada Babel yang berpenduduk, kepada tanah orang Kasdim, yang kemuliaan sebelumnya telah lenyap—  
-Bicaralah, dan katakan, “Para pemuda telah dipukul jatuh di jalan-jalan, dan pakaian mereka ditinggalkan dalam rasa malu.
+Sebab Israel dan Yehuda tidak ditinggalkan oleh Tuhan mereka, Tuhan Semesta Alam,  
+walaupun negeri mereka penuh dengan kesalahan di hadapan Yang Kudus dari Israel.”
 
 ## Yeremia 51:6
 
-“‘Bersiaplah untuk perang melawan dia!  
-Biarlah semua yang mengendalikan bajak berbalik dan lewat dengan baju zirah lengkap.
+Larilah dari Babel! Selamatkanlah nyawamu!  
+Jangan binasa karena hukumannya. Sebab inilah waktu pembalasan Tuhan; Dia akan membalas kepadanya setimpal dengan perbuatannya.
 
 ## Yeremia 51:7
 
-“‘Mengapa mengenakan pakaian terbaik, mencari untuk dibedakan?  
-Kamu yang mengendalikan busur, kenakan helmmu!  
-Jangan menyayangkan pedang; tahanlah tidak ada panah!  
-Suatu bangsa datang dari utara,  
-Dan seorang raja besar akan muncul dari bagian bumi yang jauh.
+Babel dahulu adalah cawan emas di tangan Tuhan,  
+yang memabukkan seluruh bumi.  
+Bangsa-bangsa telah minum anggurnya;  
+sebab itu bangsa-bangsa menjadi gila.
 
 ## Yeremia 51:8
 
-Dia telah mendirikan tenda-tenda perintahnya,  
-Menutupi tempat-tempat berkumpulnya,  
-Dia telah naik ke atasnya, dan para pemudanya telah jatuh di jalan-jalannya.
+Tiba-tiba Babel jatuh dan hancur.  
+Merataplah karena dia;  
+ambillah balsam untuk sakitnya; mungkin dia dapat disembuhkan.
 
 ## Yeremia 51:9
 
-“‘O busur yang perkasa akan dipatahkan, dan mereka yang melarikan diri akan berjalan terluka;  
-Karena Tuhan “telah merencanakan penghakiman terhadap Babel,  
-Untuk menghancurkan tanah orang Kasdim;  
-Dan tanah itu akan menjadi objek kehancuran, tanpa penghuni.”
+“Kami telah berusaha menyembuhkan Babel, tetapi dia tidak dapat disembuhkan.  
+Tinggalkanlah dia! Marilah kita masing-masing pulang ke negerinya sendiri,  
+sebab hukumannya sampai ke langit dan menjulang sampai ke awan-awan.”
 
 ## Yeremia 51:10
 
-O kamu yang tinggal di dekat banyak air, kaya akan harta, akhirmu telah datang,  
-Ukuran kehancuranmu.
+“Tuhan telah menyatakan kebenaran kita; marilah,  
+kita ceritakan di Sion apa yang telah dilakukan Tuhan, Tuhan kita.”
 
 ## Yeremia 51:11
 
-“‘Tuhan semesta alam telah bersumpah demi diri-Nya sendiri:  
-“Sesungguhnya, Aku akan memenuhi kamu dengan orang-orang seperti belalang,  
-Dan dengan begitu banyak orang sehingga suara mereka akan membuatmu kagum.
+Asahlah anak-anak panah! Isilah tabung-tabung panah!  
+Tuhan telah membangkitkan semangat raja-raja Media,  
+sebab rencana-Nya ditujukan kepada Babel untuk membinasakannya; inilah pembalasan Tuhan—pembalasan karena bait-Nya.
 
 ## Yeremia 51:12
 
-Kamu akan makan, merasa puas, dan memuji Tuhan Tuhanmu,  
-Karena Dia telah memberikan keinginan hatimu.”  
-Dia memperluas wilayahmu,  
-Dan memberimu kebebasan untuk kemuliaan namamu.
+Angkatlah panji melawan tembok-tembok Babel; perkuatlah penjagaan;  
+tempatkanlah para pengawal; siapkanlah penyergapan.  
+Sebab Tuhan telah merancang dan juga melaksanakan apa yang telah Dia firmankan terhadap penduduk Babel.
 
 ## Yeremia 51:13
 
-“‘Karena Tuhan berkata,  
-“Lihatlah, Aku akan membela perkaramu  
-Dan membalas dendam untukmu.  
-Aku akan mengeringkan lautnya dan membuat mata airnya kering.
+Hai engkau yang tinggal di tepi banyak air,  
+yang kaya akan harta benda,  
+ajalmu telah tiba;  
+benang hidupmu telah diputus.
 
 ## Yeremia 51:14
 
-“‘Dan Babel akan menjadi tumpukan puing, tempat tinggal serigala, kehancuran.
+Tuhan Semesta Alam telah bersumpah demi diri-Nya sendiri: “Sesungguhnya Aku akan memenuhi engkau dengan orang-orang seperti belalang, dan mereka akan bersorak-sorai dengan kemenangan atasmu.”
 
 ## Yeremia 51:15
 
-Seperti desa-desa yang tidak dihuni, tanah kering dan gurun.
+Dialah yang dengan kekuatan-Nya menjadikan bumi. Dia menegakkan dunia dengan hikmat-Nya, dan dengan pengertian-Nya membentangkan langit.
 
 ## Yeremia 51:16
 
-“‘Aku akan mengusir dari padanya mereka yang bersukacita dalam kekuatannya,  
-Dan rakyatnya akan dibebani dengan kebodohan;  
-Para pejabatnya dan orang bijaknya akan menjadi bodoh.
+Apabila Dia bersuara, gemuruhlah air di langit,  
+dan Dia menaikkan awan-awan dari ujung bumi.  
+Dia membuat kilat bersama hujan dan mengeluarkan angin dari perbendaharaan-Nya.
 
 ## Yeremia 51:17
 
-Kemudian Aku akan menetapkan orang asing atasnya,  
-Dan orang jahat akan berada di tengah-tengahnya;  
-Aku akan mengakhiri kejahatan mereka,  
-Dan suara lagu mereka tidak akan terdengar lagi.
+Setiap orang menjadi bodoh,  
+tanpa pengetahuan; setiap pandai emas dipermalukan oleh berhala-berhalanya,  
+sebab patung-patung tuangannya adalah dusta,  
+dan tidak ada napas di dalamnya.
 
 ## Yeremia 51:18
 
-Aku akan membuat Babel menjadi milik landak,  
-Dan kolam air,  
-Aku akan menyapu dia dengan sapu kehancuran,’  
-Firman Tuhan semesta alam.
+Semuanya itu sia-sia, bahan tertawaan;  
+pada waktu penghukumannya,  
+semuanya akan binasa.
 
 ## Yeremia 51:19
 
-“‘Laut telah naik ke atas Babel;  
-Dia telah ditutupi dengan gelombang-gelombang yang menderu.
+Bagian Yakub tidak seperti semuanya itu; sebab Dialah Pembuat segala sesuatu,  
+termasuk suku milik pusaka-Nya; Tuhan Semesta Alam adalah nama-Nya.
 
 ## Yeremia 51:20
 
-“‘“Keluarlah dari tengah-tengahnya, umat-Ku!  
-Dan setiap orang selamatkan nyawanya dari amarah Tuhan yang hebat.
+“Engkaulah gada-Ku, senjata-Ku untuk berperang.  
+Dengan engkau Aku meremukkan bangsa-bangsa; dengan engkau Aku membinasakan kerajaan-kerajaan.
 
 ## Yeremia 51:21
 
-“‘Angkatlah panji di tembok Babel!  
-Perkuat penjagaan,  
-Tempatkan pengintai,  
-Kirimkan duta-duta,  
-Jangan berhenti!  
-Majukan kuda-kuda,  
-Naikkan kuda-kuda!  
-Kumpulkan yang perkasa!
+Dengan engkau Aku meremukkan kuda dan penunggangnya;  
+dengan engkau Aku meremukkan kereta dan pengemudinya.
 
 ## Yeremia 51:22
 
-“‘Kirimkan para pemanah!  
-Cepat dan atur dirimu melawan dia di sekeliling;  
-Jangan biarkan satu pun lolos!  
-Balaslah dia sesuai dengan pekerjaannya;  
-Lakukan padanya persis seperti yang telah dia lakukan.
+Dengan engkau Aku meremukkan laki-laki dan perempuan;  
+dengan engkau Aku meremukkan orang tua dan anak muda;  
+dengan engkau Aku meremukkan pemuda dan anak dara.
 
 ## Yeremia 51:23
 
-“‘Putuskan nafas dari lengannya yang terulur;  
-Biarlah Tuhan mengembalikan kesalahannya padanya.
+Dengan engkau Aku meremukkan gembala dan kawanan ternaknya; dengan engkau Aku meremukkan petani dan lembu-lembunya;  
+dengan engkau Aku meremukkan para gubernur dan para pejabat.
 
 ## Yeremia 51:24
 
-“‘Aku akan menyebarkan anak-anaknya  
-Kepada orang-orang dari setiap penjuru;  
-Aku akan memberikan Babel  
-Wabah hati, kesedihan, dan ratapan.
+Di depan matamu sendiri Aku akan membalas Babel dan semua penduduk Kasdim atas segala kejahatan yang telah mereka lakukan di Sion,”  
+firman Tuhan.
 
 ## Yeremia 51:25
 
-“‘Aku melawanmu, hai gunung yang menghancurkan,  
-Yang menghancurkan seluruh bumi,” firman Tuhan;  
-“Dan Aku akan mengulurkan tangan-Ku melawanmu,  
-Dan menggulingkanmu dari tebing,  
-Dan akan membuatmu menjadi gunung yang terbakar.
+“Lihatlah, Aku melawan engkau, hai gunung pemusnah,  
+yang membinasakan seluruh bumi,  
+firman Tuhan. Aku akan mengulurkan tangan-Ku melawan engkau;  
+Aku akan menggulingkan engkau dari tebing-tebing dan menjadikan engkau gunung yang hangus.
 
 ## Yeremia 51:26
 
-Kemudian tidak ada batu yang akan diambil  
-Dari padamu untuk peringatan,  
-Juga kamu tidak akan dibangkitkan lagi,  
-Karena Aku akan membuat Babel menjadi kehancuran selama-lamanya.”
+Dari padamu orang tidak akan mengambil batu penjuru ataupun batu alas,  
+sebab engkau akan menjadi sunyi sepi untuk selama-lamanya,”  
+firman Tuhan.
 
 ## Yeremia 51:27
 
-“Angkatlah panji di tanah!  
-Tiuplah sangkakala di antara bangsa-bangsa!  
-Persiapkan bangsa-bangsa untuk berperang melawan dia!  
-Panggil melawan dia kerajaan-kerajaan, orang Aram, orang Gebal,  
-Orang Amon, dan orang Moab, melawan dia,  
-Orang-orang dari whobbeth dan Thammuz,  
-Melawan dia, bangsa-bangsa dari seluruh muka bumi.
+“Angkatlah panji di negeri ini!  
+Tiuplah sangkakala di antara bangsa-bangsa! Persiapkanlah bangsa-bangsa untuk melawan dia.  
+Panggillah kerajaan-kerajaan untuk melawan dia—Ararat,  
+Minni, dan Askenaz.  
+Angkatlah seorang panglima melawan dia;  
+datangkanlah kuda-kuda seperti kawanan belalang.
 
 ## Yeremia 51:28
 
-“‘Ya, kumpulkan bersama melawan dia kerajaan-kerajaan Ararat, Minni, dan Askenaz;  
-Tunjuklah pemanah melawan dia;  
-Berikan perintah untuk menghancurkannya!  
-Kirimkan kuda-kuda, gerakkan mereka!  
-Naiklah, para pejuang, dan bungkuslah dirimu dengan rasa malumu!
+Persiapkanlah bangsa-bangsa untuk berperang melawan dia—raja-raja Media,  
+para gubernur mereka dan semua pejabat mereka,  
+dan semua negeri yang mereka kuasai.
 
 ## Yeremia 51:29
 
-“‘Tuhan telah membangkitkan semangat raja-raja Media;  
-Dari tanah yang jauh mereka datang, dan Aku akan membuat mereka bergerak melawan dia;  
-Tidak ada yang akan memperhatikan perak, juga tidak akan senang dengan emas.
+Bumi gemetar dan menggeliat kesakitan, sebab rancangan Tuhan terhadap Babel tetap berlaku: menjadikan negeri Babel sunyi sepi,  
+tanpa penduduk.
 
 ## Yeremia 51:30
 
-Busur mereka akan membunuh para pemuda;  
-Mereka tidak akan memiliki belas kasihan pada buah rahim;  
-Mata mereka tidak akan mengasihani anak-anak.
+Para pahlawan Babel telah berhenti berperang; mereka duduk di dalam benteng-benteng mereka.  
+Kekuatan mereka habis; mereka menjadi seperti perempuan. Rumah-rumah Babel telah dibakar, palang-palang pintu gerbangnya telah patah.
 
 ## Yeremia 51:31
 
-“‘Dan Babel akan menjadi tumpukan puing di tanah yang sunyi,  
-Menjadi mangsa dan dilema bagi bangsa-bangsa.
+Pelari yang satu berlari menyongsong pelari yang lain, dan utusan menyusul utusan,  
+untuk memberitahukan kepada raja Babel bahwa kotanya telah direbut dari ujung ke ujung.
 
 ## Yeremia 51:32
 
-Laut telah naik ke atas Babel;  
-Dia ditutupi dengan gelombang-gelombang yang menderu.
+Tempat-tempat penyeberangan telah diduduki,  
+rawa-rawa telah dibakar, dan para prajurit ketakutan.”
 
 ## Yeremia 51:33
 
-“‘Kota-kotanya telah menjadi kehancuran,  
-Tanah kering dan gurun, tanah yang tidak dihuni,  
-Juga tidak ada seorang pun dari manusia yang melewatinya.
+Sebab beginilah firman Tuhan Semesta Alam, Tuhan Israel:  
+“Putri Babel seperti tempat pengirikan pada waktu diinjak-injak.  
+Sebentar lagi akan tiba waktu panennya.”
 
 ## Yeremia 51:34
 
-“‘Dan Aku akan menghukum Bel di Babel,  
-Dan Aku akan mengeluarkan patung ukiran Marduk, dan para imam berhala,  
-Bersama dengan mereka yang menyembah mereka pada waktu yang sama,  
-Agar mereka menjadi kebodohan dan mangsa yang tertangkap.
+“Nebukadnezar, raja Babel, telah melahap aku;  
+dia telah meremukkan aku. Dia telah menyingkirkan aku seperti bejana kosong;  
+dia telah menelan aku seperti seekor monster;  
+dia telah mengisi perutnya dengan makanan-makanan lezatku lalu memuntahkan aku.
 
 ## Yeremia 51:35
 
-“‘O kamu yang tinggal di dekat banyak air, kaya akan harta,  
-Akhirmu telah datang, ukuran kehancuranmu.
+“Biarlah kekerasan yang dilakukan terhadap aku dan tubuhku menimpa Babel,” kata penduduk Sion.  
+“Biarlah darahku ditanggung oleh penduduk Kasdim,” kata Yerusalem.
 
 ## Yeremia 51:36
 
-“‘Tuhan telah berbicara:  
-“Sesungguhnya, Aku akan memenuhi kamu dengan orang-orang  
-Seperti belalang, dan mereka akan mengangkat seruan pertempuran  
-Melawanmu.
+Sebab itu beginilah firman Tuhan:  
+“Lihatlah, Aku akan membela perkaramu dan melakukan pembalasan bagimu;  
+Aku akan mengeringkan lautnya dan membuat mata airnya kering.
 
 ## Yeremia 51:37
 
-“‘Mereka akan mengangkat seruan melawanmu,  
-Seperti orang yang mengangkat seruan pertempuran yang mengancam di gunung-gunung;  
-Karena Tuhan telah mengambilmu  
-Dan mengganggumu dengan suara panahmu.
+Babel akan menjadi timbunan puing,  
+tempat tinggal serigala,  
+kengerian dan bahan cemoohan,  
+tanpa penduduk.
 
 ## Yeremia 51:38
 
-“‘Tetapi para pemudanya akan jatuh di jalan-jalannya,  
-Dan semua pejuangnya akan dihancurkan pada hari itu,’  
-Firman Tuhan.
+Mereka akan mengaum bersama-sama seperti singa-singa muda;  
+mereka akan menggeram seperti anak-anak singa.
 
 ## Yeremia 51:39
 
-“‘Lihatlah, Aku melawanmu, hai orang yang sombong,’  
-Firman Tuhan Tuhan semesta alam,  
-“Karena harimu telah datang, waktu ketika Aku akan menghukummu.
+Selagi mereka panas bergairah, Aku akan menyiapkan perjamuan bagi mereka,  
+dan Aku akan membuat mereka mabuk supaya mereka bersukaria;  
+lalu mereka akan tertidur untuk selama-lamanya dan tidak bangun lagi, firman Tuhan.
 
 ## Yeremia 51:40
 
-Yang sombong akan tersandung dan jatuh  
-Tanpa ada yang membangkitkannya,  
-Dan Aku akan menyalakan api di kota-kotanya,  
-Dan mereka akan terbakar.
+Aku akan menurunkan mereka seperti anak domba ke tempat pembantaian,  
+seperti domba-domba jantan bersama kambing-kambing jantan.
 
 ## Yeremia 51:41
 
-“‘“Aku akan membawa pembalasan;  
-Aku tidak akan menunjukkan belas kasihan;  
-Dan mata mereka sendiri akan memiliki tatapan setan pada eksekusi.’”
+Betapa Sesakh telah direbut!  
+Kebanggaan seluruh bumi telah ditawan.  
+Betapa Babel telah menjadi kengerian di antara bangsa-bangsa!
 
 ## Yeremia 51:42
 
-“‘Susunlah dirimu melawan Babel di setiap sisi,  
-Semua yang membengkokkan busur, tembaklah padanya;  
-Jangan sayangkan panahmu!  
-Karena dia telah berdosa terhadap Tuhan.
+Laut telah naik meliputi Babel;  
+dia tertutup oleh gelombang-gelombang yang bergelora.
 
 ## Yeremia 51:43
 
-“‘Lihatlah, Tuhan membawa atasnya mereka yang bangkit seperti angin utara;  
-Dan mereka akan mengusirnya seperti badai.
+Kota-kotanya telah menjadi sunyi sepi, tanah yang kering dan gersang, negeri yang tidak didiami seorang pun,  
+yang tidak dilalui oleh seorang anak manusia pun.
 
 ## Yeremia 51:44
 
-Gerbang-gerbang tinggi dan palang-palang perunggu akan dihancurkan!  
-Raja dan pangeran akan duduk di sana dalam rasa malu;  
-Mereka akan menutup diri dan memanjat tembok,  
-Tetapi Aku akan menyalakan api di dagu mereka,  
-Dan itu akan menghabisi mereka.”
+Aku akan menghukum Bel di Babel.  
+Aku akan membuat dia memuntahkan apa yang telah ditelannya.  
+Bangsa-bangsa tidak akan lagi berduyun-duyun kepadanya;  
+bahkan tembok Babel pun akan runtuh.
 
 ## Yeremia 51:45
 
-“‘“Keluarlah dari tengah-tengahnya, umat-Ku!  
-Biarkan setiap orang menyelamatkan nyawanya dari amarah Tuhan yang hebat.
+Keluarlah dari tengah-tengahnya, hai umat-Ku!  
+Selamatkanlah nyawamu masing-masing dari murka Tuhan yang menyala-nyala.
 
 ## Yeremia 51:46
 
-“‘Condongkan telingamu dan datanglah kepada-Ku;  
-Dengarkan, dan hidupmu akan terpelihara.
+Janganlah hatimu menjadi lemah, dan janganlah takut ketika kabar angin terdengar di negeri ini;  
+sebab kabar angin akan datang pada satu tahun—lalu kabar lain pada tahun berikutnya—tentang kekerasan di negeri ini dan tentang penguasa melawan penguasa.
 
 ## Yeremia 51:47
 
-Lihatlah, Aku akan membangkitkan dan membawa melawan Babel  
-Suatu kumpulan bangsa-bangsa besar dari tanah utara—
+Sebab itu, lihatlah, waktunya akan datang, bahwa Aku akan menghukum berhala-berhala Babel.  
+Seluruh negerinya akan menanggung malu, dan semua orangnya yang terbunuh akan bergelimpangan di tengah-tengahnya.
 
 ## Yeremia 51:48
 
-Mereka akan mendirikan perkemahan mereka melawan dia;  
-Mereka akan memiliki tembok dan benteng, dan menembak padanya dengan panah dari tanah.
+Maka langit dan bumi serta segala isinya akan bersorak-sorai atas Babel, sebab para pembinasa dari utara akan datang menyerangnya,”  
+firman Tuhan.
 
 ## Yeremia 51:49
 
-Mereka akan membangun benteng pengepungan,  
-Mereka akan membangun tembok,  
-Mereka akan masuk melalui gerbangnya,  
-Seperti orang yang menerobos masuk ke kota.
+“Babel harus runtuh karena orang-orang Israel yang terbunuh,  
+sama seperti orang-orang yang terbunuh di seluruh bumi telah rebah karena Babel.
 
 ## Yeremia 51:50
 
-Tetapi mereka akan ditangkap, panah mereka tidak akan berbalik,  
-Dan tali busur akan dipatahkan,  
-Karena Tuhan adalah Tuhan pembalasan;  
-Dia akan membalas dengan penuh.
+Hai kamu yang telah luput dari pedang, pergilah, jangan berlambat-lambat!  
+Ingatlah kepada Tuhan dari jauh,  
+dan biarlah Yerusalem terkenang di hatimu.”
 
 ## Yeremia 51:51
 
-“‘Lihatlah, Aku membangkitkan melawan mereka  
-Orang Media, yang tidak memperhatikan perak;  
-Adapun emas, mereka tidak senang dengannya.
+“Kami malu karena kami telah mendengar cela;  
+noda telah menutupi muka kami,  
+sebab orang-orang asing telah memasuki tempat-tempat kudus di rumah Tuhan.”
 
 ## Yeremia 51:52
 
-Busur mereka akan membunuh para pemuda;  
-Mereka tidak akan memiliki belas kasihan pada buah rahim;  
-Mata mereka tidak akan mengasihani anak-anak.
+“Sebab itu, lihatlah, waktunya akan datang,”  
+firman Tuhan, “bahwa Aku akan menghukum berhala-berhalanya,  
+dan di seluruh negerinya orang-orang yang terluka akan mengerang.
 
 ## Yeremia 51:53
 
-“‘Dan Babel akan menjadi tumpukan puing di gurun,  
-Tanah kering dan padang belantara,  
-Tanah yang tidak dihuni atau dilalui oleh manusia.
+Sekalipun Babel naik ke langit dan memperkuat bentengnya yang tinggi,  
+para pembinasa yang Aku utus akan datang menyerangnya,”  
+firman Tuhan.
 
 ## Yeremia 51:54
 
-“‘Aku akan membalas Babel dan kepada semua penduduk Kasdim  
-Untuk semua kejahatan yang telah mereka lakukan di Sion di hadapanmu,’  
-Firman Tuhan.
+“Terdengarlah bunyi teriakan dari Babel,  
+bunyi kehancuran yang dahsyat dari negeri orang Kasdim!
 
 ## Yeremia 51:55
 
-Kamu yang telah melarikan diri dari pedang orang Kasdim,  
-Berlayarlah untuk menghuni mereka,  
-Dan kuburkan di tanah pakaianmu,  
-Sembunyikan dari wajah penindas.
+Sebab Tuhan akan membinasakan Babel;  
+Dia akan membungkam suaranya yang nyaring.  
+Gelombang-gelombang akan menderu seperti air yang besar;  
+hiruk-pikuk suara mereka akan bergemuruh.
 
 ## Yeremia 51:56
 
-Karena Tuhan telah menetapkan hari  
-Pembalasan—Dia memiliki kemarahan terhadap Babel;  
-Dan kekuatan dari yang terbunuhnya akan jatuh di tengah-tengahnya.
+Sebab seorang pembinasa datang menyerangnya—menyerang Babel.  
+Para pahlawannya akan ditangkap, dan busur-busur mereka akan dipatahkan,  
+sebab Tuhan adalah Tuhan pembalasan; Dia pasti akan membalas sepenuhnya.
 
 ## Yeremia 51:57
 
-Dan seluruh bumi akan bergetar pada suara kejatuhannya,  
-Pada suara tangisan, pada suara raungan;  
-“Karena suaranya telah terdengar seperti laut;  
-Karena dia telah berbicara seperti naga,  
-Berteriak melawan Sion,  
-Melontarkan ancaman, dengan keras menaikkan suaranya.
+Aku akan membuat mabuk para pembesar dan orang-orang bijaknya,  
+beserta para gubernur, para pejabat,  
+dan para pahlawannya.  
+Lalu mereka akan tertidur untuk selama-lamanya dan tidak bangun lagi,”  
+firman Sang Raja,  
+yang nama-Nya Tuhan Semesta Alam.
 
 ## Yeremia 51:58
 
-Oleh karena itu yang terbunuh oleh Tuhan akan jatuh pada hari itu  
-Dari ujung bumi yang satu bahkan ke ujung yang lain;  
-Mereka tidak akan diratapi,  
-Tidak dikumpulkan, Tidak dikuburkan;  
-Mereka akan menjadi kotoran di tanah.
+Beginilah firman Tuhan Semesta Alam: “Tembok-tembok Babel yang tebal akan diratakan,  
+dan pintu-pintu gerbangnya yang tinggi akan dimakan api.  
+Jadi jerih payah orang-orang akan sia-sia;  
+bangsa-bangsa akan melelahkan diri hanya untuk menjadi bahan bakar api.”
 
 ## Yeremia 51:59
 
-“Selain itu, firman yang diperintahkan nabi Yeremia kepada Seraya anak Neria, anak Mahseia, ketika dia pergi bersama Zedekia raja Yehuda ke Babel pada tahun keempat pemerintahannya adalah:
+Inilah pesan yang disampaikan nabi Yeremia kepada Seraya anak Neria, anak Mahseya, kepala perbekalan, ketika ia pergi ke Babel bersama Zedekia, raja Yehuda, pada tahun keempat pemerintahan Zedekia.
 
 ## Yeremia 51:60
 
-Karena demikianlah firman Tuhan kepada Yeremia: ‘Ambillah gulungan besar dan tulislah di atasnya semua firman yang telah Aku ucapkan melawan Babel dan melawan semua bangsa, dari hari Aku pertama kali berbicara mengenai mereka, bahkan sampai hari ini.’
+Yeremia telah menuliskan dalam satu gulungan kitab segala malapetaka yang akan menimpa Babel—semua perkataan yang telah tertulis mengenai Babel ini.
 
 ## Yeremia 51:61
 
-Selain itu, ikatlah batu pada gulungan itu dan lemparkan ke dalam Sungai Efrat,
+Dan Yeremia berkata kepada Seraya, “Apabila engkau tiba di Babel, bacakanlah dengan suara nyaring semua perkataan ini,
 
 ## Yeremia 51:62
 
-dan katakan, “Demikianlah Babel akan tenggelam dan tidak akan bangkit lagi, karena bencana yang Aku bawa atasnya.  
-Dan jika mereka bertanya kepadamu, ‘Mengapa kamu melakukan itu?’ maka kamu harus mengatakan kepada mereka, ‘Karena Tuhan telah berbicara dan berjanji untuk melakukan hal-hal ini.’
+dan katakanlah, ‘Ya Tuhan, Engkau telah berfirman bahwa Engkau akan melenyapkan tempat ini sehingga tidak ada lagi yang tinggal di dalamnya—baik manusia maupun binatang.  
+Sungguh, tempat ini akan menjadi sunyi sepi untuk selama-lamanya.’
 
 ## Yeremia 51:63
 
-“Dan ketika kamu selesai membaca gulungan ini, ikatlah batu padanya dan lemparkan ke dalam Sungai Efrat,
+Setelah engkau selesai membacakan gulungan kitab ini, ikatkanlah sebuah batu padanya dan lemparkanlah ke dalam Sungai Efrat,
 
 ## Yeremia 51:64
 
-dan katakan, ‘Demikianlah Babel akan tenggelam dan tidak akan bangkit lagi  
-Karena bencana yang Aku bawa atasnya,’”
-
-Firman Tuhan.
+dan katakanlah, ‘Demikianlah Babel akan tenggelam dan tidak akan bangkit lagi karena malapetaka yang akan Aku datangkan atasnya.  
+Dan rakyatnya akan menjadi lelah.’”  
+Sampai di sinilah perkataan Yeremia.

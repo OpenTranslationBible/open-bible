@@ -31,9 +31,6 @@ Suatu hari, anak-anak Tuhan datang untuk menghadap Tuhan, dan Iblis juga datang 
 ## Ayub 1:7
 
 Tuhan bertanya kepada Iblis, "Dari mana kamu datang?"
-
----
-
 Iblis menjawab Tuhan, "Dari mengembara di bumi dan berjalan bolak-balik di atasnya."
 
 ## Ayub 1:8

@@ -10,18 +10,12 @@
 ## Mazmur 101:2
 
 > Aku akan berusaha mengikuti jalan integritas.  
-> Kapan Engkau akan mengunjungi aku?
-
----
-
+> Kapan Engkau akan mengunjungi aku?  
 > Aku akan berjalan dalam aula rumahku dengan hati yang tulus.
 
 ## Mazmur 101:3
 
-> Aku tidak akan menempatkan sesuatu yang tidak berharga di depan mataku;
-
----
-
+> Aku tidak akan menempatkan sesuatu yang tidak berharga di depan mataku;  
 > Aku membenci perbuatan orang-orang yang menyimpang;  
 > Itu tidak akan melekat padaku.
 

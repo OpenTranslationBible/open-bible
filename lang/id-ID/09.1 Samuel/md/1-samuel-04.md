@@ -2,10 +2,7 @@
 
 ## 1 Samuel 4:1
 
-Dan perkataan Samuel tersebar ke seluruh Israel.
-
----
-
+Dan perkataan Samuel tersebar ke seluruh Israel.  
 Maka orang Israel keluar untuk berperang melawan orang Filistin. Mereka berkemah di Eben-Haezer, dan orang Filistin berkemah di Afek.
 
 ## 1 Samuel 4:2

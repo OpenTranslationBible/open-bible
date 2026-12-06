@@ -172,10 +172,7 @@
 ## Mazmur 37:28
 
 > Sebab TUHAN mencintai keadilan  
-> Dan tidak akan meninggalkan orang-orang setia-Nya;
-
----
-
+> Dan tidak akan meninggalkan orang-orang setia-Nya;  
 > Mereka akan dilindungi selamanya,  
 > Tetapi keturunan orang fasik akan dilenyapkan.
 

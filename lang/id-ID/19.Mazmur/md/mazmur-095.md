@@ -37,10 +37,7 @@
 ## Mazmur 95:7
 
 > Sebab Dia adalah Tuhan kita,  
-> Dan kita adalah umat-Nya, kawanan domba yang Dia gembalakan.
-
----
-
+> Dan kita adalah umat-Nya, kawanan domba yang Dia gembalakan.  
 > Hari ini, jika kamu mendengar suara-Nya,
 
 ## Mazmur 95:8

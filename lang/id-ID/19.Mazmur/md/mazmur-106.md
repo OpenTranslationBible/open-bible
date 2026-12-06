@@ -2,10 +2,7 @@
 
 ## Mazmur 106:1
 
-> Pujilah Tuhan!
-
----
-
+> Pujilah Tuhan!  
 > Bersyukurlah kepada Tuhan, sebab Dia baik;  
 > Karena kasih setia-Nya kekal.
 

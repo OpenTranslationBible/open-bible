@@ -238,11 +238,11 @@ Ketika murid-murid Yakobus dan Yohanes melihat hal ini, mereka bertanya, “Tuha
 
 ## Lukas 9:55
 
-Tetapi Yesus berpaling kepada mereka dan menegur mereka.
+Tetapi Yesus berpaling kepada mereka dan menegur mereka [dan berkata, “Kamu tidak tahu roh apa yang ada padamu.”].
 
 ## Lukas 9:56
 
-Kemudian Dia dan murid-murid-Nya pergi ke desa lain.
+[Sebab Anak Manusia datang bukan untuk membinasakan nyawa manusia, tetapi untuk menyelamatkannya.] Kemudian Dia dan murid-murid-Nya pergi ke desa lain.
 
 ---
 

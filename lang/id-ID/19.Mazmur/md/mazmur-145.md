@@ -71,10 +71,7 @@
 ## Mazmur 145:13
 
 > Kerajaan-Mu adalah kerajaan yang kekal,  
-> Dan pemerintahan-Mu bertahan sepanjang segala generasi.
-
----
-
+> Dan pemerintahan-Mu bertahan sepanjang segala generasi.  
 > Tuhan setia dalam semua janji-Nya  
 > dan penuh kasih dalam semua perbuatan-Nya
 

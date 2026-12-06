@@ -33,11 +33,10 @@ Sebelum ia berkenan.
 ## Kidung Agung 8:5
 
 Siapakah ini yang datang dari padang gurun  
-Bersandar pada kekasihnya?”
-
-“Di bawah pohon apel aku membangunkanmu;  
-Di sana ibumu melahirkanmu,  
-Di sana ia melahirkan dan melahirkanmu.
+Bersandar pada kekasihnya?  
+Di bawah pohon apel aku membangunkanmu;  
+Di sana ibumu menahan sakit bersalin karena engkau,  
+Di sana ia bersalin dan melahirkanmu.
 
 ## Kidung Agung 8:6
 

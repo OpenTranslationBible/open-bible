@@ -43,9 +43,6 @@ Haman pergi hari itu dengan sukacita dan hati yang gembira. Tetapi ketika ia mel
 ## Ester 5:10
 
 Namun demikian, Haman menahan diri dan pulang ke rumah.
-
----
-
 Ia memanggil teman-temannya dan Zeresh, istrinya,
 
 ## Ester 5:11

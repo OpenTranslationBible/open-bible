@@ -53,10 +53,7 @@
 
 ## Mazmur 88:9
 
-> Mataku telah layu karena kesengsaraan;
-
----
-
+> Mataku telah layu karena kesengsaraan;  
 > Aku telah berseru kepada-Mu setiap hari, Tuhan;  
 > aku telah mengulurkan tanganku kepada-Mu.
 

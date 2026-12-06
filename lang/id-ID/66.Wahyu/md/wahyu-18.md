@@ -131,8 +131,8 @@ Kemudian seorang malaikat yang kuat mengambil sebuah batu seperti batu kilangan 
 > tidak akan pernah bersinar lagi di dalammu.
 > Suara pengantin pria dan pengantin wanita
 > tidak akan pernah terdengar lagi di dalammu.
-> Para pedagangmu adalah orang-orang kuat di dunia.
-> Dengan sihirmu semua bangsa telah disesatkan.
+> Sebab para pedagangmu adalah orang-orang besar di dunia,
+> dan dengan sihirmu semua bangsa telah disesatkan.
 
 ## Wahyu 18:24
 

@@ -14,7 +14,7 @@ Di serambi-serambi ini berbaring sejumlah besar orang yang sakit, buta, lumpuh, 
 
 ## Yohanes 5:4
 
-[4]
+[Sesekali seorang malaikat turun ke kolam itu dan mengguncangkan airnya, dan siapa yang pertama masuk ke dalamnya setelah air itu diguncangkan menjadi sembuh, apa pun penyakitnya.]
 
 ## Yohanes 5:5
 

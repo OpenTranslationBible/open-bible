@@ -209,5 +209,8 @@ dan sujud tiga kali. Dan mereka saling mencium dan menangis bersama, tetapi Daud
 ## 1 Samuel 20:42
 
 Yonatan berkata kepada Daud, “Pergilah dengan selamat, karena kita telah bersumpah demi nama Tuhan, dengan berkata,  
-‘Tuhan akan ada di antara aku dan engkau, dan antara keturunanku dan keturunanmu untuk selamanya.’”  
-Maka Daud pergi dan Yonatan masuk ke kota.
+‘Tuhan akan ada di antara aku dan engkau, dan antara keturunanku dan keturunanmu untuk selamanya.’”
+
+## 1 Samuel 20:43
+
+Maka Daud pergi, dan Yonatan masuk ke kota.

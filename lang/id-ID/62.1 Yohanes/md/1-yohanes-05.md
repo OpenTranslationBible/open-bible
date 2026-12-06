@@ -26,11 +26,11 @@ Inilah Dia yang datang dengan air dan darah, Yesus Kristus; bukan hanya dengan a
 
 ## 1 Yohanes 5:7
 
-Sebab ada tiga yang memberi kesaksian:
+Sebab ada tiga yang memberi kesaksian [di surga: Bapa, Firman, dan Roh Kudus; dan ketiganya adalah satu.
 
 ## 1 Yohanes 5:8
 
-Roh, air, dan darah; dan ketiganya adalah satu.
+Dan ada tiga yang memberi kesaksian di bumi]: Roh, air, dan darah; dan ketiganya sepakat.
 
 ## 1 Yohanes 5:9
 

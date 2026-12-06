@@ -151,7 +151,7 @@ Keturunan Elkana adalah:
 
 Elkana:
 
-> Elkana yang memperanakkan, Zofai yang memperanakkan, Nahat,
+> Elkana yang memperanakkan, Zofai yang memperanakkan, Nahat yang memperanakkan,
 
 ## 1 Tawarikh 6:27
 
@@ -171,7 +171,7 @@ Keturunan Samuel adalah:
 
 Anak-anak Merari adalah:
 
-> Mahli, Libni yang memperanakkan, Simei yang memperanakkan, Uza,
+> Mahli, Libni yang memperanakkan, Simei yang memperanakkan, Uza yang memperanakkan,
 
 ## 1 Tawarikh 6:30
 

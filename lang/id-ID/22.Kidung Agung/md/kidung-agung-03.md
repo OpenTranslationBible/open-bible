@@ -10,7 +10,7 @@ Aku mencarinya tetapi tidak menemukannya.
 
 Aku harus bangun sekarang dan pergi berkeliling kota;  
 Di jalan-jalan dan di alun-alun.  
-Aku harus mencari dia yang jiwaku kasihi.”  
+Aku harus mencari dia yang jiwaku kasihi.  
 Aku mencarinya tetapi tidak menemukannya.
 
 ## Kidung Agung 3:3

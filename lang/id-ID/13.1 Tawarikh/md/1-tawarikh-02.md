@@ -6,11 +6,9 @@ Inilah anak-anak Israel:
 
 > Ruben, Simeon, Lewi, Yehuda, Isakhar, Zebulon,
 
-> Dan, Yusuf, Benyamin, Naftali, Gad, dan Asyer
-
 ## 1 Tawarikh 2:2
 
-.
+Dan, Yusuf, Benyamin, Naftali, Gad, dan Asyer.
 
 ## 1 Tawarikh 2:3
 

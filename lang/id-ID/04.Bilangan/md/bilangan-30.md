@@ -40,7 +40,7 @@ Tetapi jika suaminya membatalkannya ketika ia mendengarnya, maka itu tidak mengi
 Suaminya dapat mengesahkan atau membatalkan setiap nazar atau sumpah yang dibuatnya.
 
 ## Bilangan 30:14
-Jika ia tetap diam hari demi hari, ia mengesahkan semua nazar dan janjinya.
+Jika ia tetap diam hari demi hari, ia mengesahkan semua nazar dan janjinya. Ia telah mengesahkannya, karena ia tidak berkata apa-apa kepada perempuan itu pada hari ia mendengarnya.
 
 ## Bilangan 30:15
 Tetapi jika ia membatalkannya kemudian, ia menanggung tanggung jawab atas kesalahannya.

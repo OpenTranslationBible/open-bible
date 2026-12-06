@@ -39,9 +39,6 @@ Ketika raja kembali dari taman istana ke tempat perjamuan, Haman sedang jatuh di
 ## Ester 7:9
 
 Kemudian Harbona, salah satu sida-sida yang melayani raja, berkata, “Lihat, sebuah tiang gantungan setinggi lima puluh hasta berdiri di rumah Haman. Dia membuatnya untuk Mordekhai, yang berbicara untuk menolong raja.”
-
----
-
 Raja berkata, “Gantung dia di atasnya!”
 
 ## Ester 7:10

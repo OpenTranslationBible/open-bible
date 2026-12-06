@@ -70,9 +70,8 @@ Karena saatnya telah tiba untuk penghakiman dimulai dari rumah Tuhan; dan jika i
 
 ## 1 Petrus 4:18
 
-Dan
+Dan jika dengan susah payah orang benar diselamatkan,
 
-> jika dengan susah payah orang benar diselamatkan,
 > apa yang akan terjadi pada orang yang tidak mengenal Tuhan dan orang berdosa?
 
 ## 1 Petrus 4:19

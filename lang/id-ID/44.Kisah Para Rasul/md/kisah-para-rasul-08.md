@@ -162,7 +162,7 @@ Ketika mereka berjalan di sepanjang jalan, mereka tiba di suatu tempat yang ada 
 
 ## Kisah Para Rasul 8:37
 
-[Ayat ini secara tradisional dimasukkan dalam beberapa manuskrip: "Filipus berkata, 'Jika kamu percaya dengan segenap hatimu, kamu boleh.' Dan dia menjawab, 'Aku percaya bahwa Yesus Kristus adalah Anak Tuhan.'"]
+[Filipus berkata, “Jika engkau percaya dengan segenap hatimu, engkau boleh.” Dan dia menjawab, “Aku percaya bahwa Yesus Kristus adalah Anak Tuhan.”]
 
 ## Kisah Para Rasul 8:38
 

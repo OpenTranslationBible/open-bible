@@ -25,9 +25,6 @@ Pelayan-pelayan raja menjawab, “Haman sedang berdiri di halaman.” Raja berka
 ## Ester 6:6
 
 Ketika Haman masuk, raja bertanya kepadanya, “Apa yang harus dilakukan untuk orang yang ingin dihormati oleh raja?”
-
----
-
 Haman berpikir dalam hatinya, “Siapa yang ingin dihormati oleh raja lebih dari aku?”
 
 ## Ester 6:7
@@ -59,9 +56,6 @@ Setelah itu, Mordekhai kembali ke pintu gerbang raja, tetapi Haman bergegas pula
 ## Ester 6:13
 
 Haman menceritakan kepada Zeresh istrinya dan semua temannya segala sesuatu yang telah terjadi padanya.
-
----
-
 Orang-orang bijaknya dan istrinya Zeresh berkata kepadanya, “Jika Mordekhai, di hadapan siapa kamu telah mulai jatuh, adalah keturunan Yahudi, kamu tidak akan dapat mengalahkannya, tetapi pasti akan mengalami kehancuran.”
 
 ## Ester 6:14

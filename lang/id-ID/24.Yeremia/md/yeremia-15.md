@@ -66,7 +66,7 @@ Firman-Mu ditemukan, dan aku memakannya; itu menjadi kegembiraan dan kesukaan ha
 
 ## Yeremia 15:17
 
-Aku tidak duduk di antara para peraya dan merayakan. Karena tangan-Mu ada padaku, aku duduk sendirian, karena Engkau memenuhi aku dengan kemarahan.
+Aku tidak duduk dalam kumpulan orang yang berpesta pora dan tidak ikut bersukaria. Karena tangan-Mu ada padaku, aku duduk sendirian, sebab Engkau memenuhi aku dengan geram.
 
 ## Yeremia 15:18
 

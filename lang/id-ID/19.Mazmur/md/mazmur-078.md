@@ -94,10 +94,6 @@
 > Ia mengeluarkan aliran air dari batu  
 > Dan membuat air mengalir seperti sungai.
 
----
-
-[Psalm 78 continues to verse 72; due to its length, would you like me to continue with **verses 17–72** now in Markdown, or pause here and pick up from verse 17 in the next message?]
-
 ## Mazmur 78:17
 
 > Namun mereka terus berbuat dosa terhadap-Nya,  

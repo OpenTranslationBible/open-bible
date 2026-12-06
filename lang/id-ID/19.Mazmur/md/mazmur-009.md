@@ -93,9 +93,8 @@
 ## Mazmur 9:16
 
 > Tuhan telah menyatakan diri-Nya; Dia telah melaksanakan penghakiman.  
-> Orang fasik terjebak dalam pekerjaan tangannya sendiri.
-
-> Higgaion Selah
+> Orang fasik terjebak dalam pekerjaan tangannya sendiri.  
+> Higgaion Sela
 
 ## Mazmur 9:17
 
@@ -117,6 +116,5 @@
 ## Mazmur 9:20
 
 > Tanamkan rasa takut dalam mereka, Tuhan;  
-> Biarlah bangsa-bangsa tahu bahwa mereka hanyalah manusia.
-
-> Selah
+> Biarlah bangsa-bangsa tahu bahwa mereka hanyalah manusia.  
+> Sela
