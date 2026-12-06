@@ -29,10 +29,7 @@
 ## Mazmur 20:5
 
 > Kami akan bersorak-sorai atas kemenanganmu,  
-> Dan dalam nama Tuhan kami akan mengibarkan panji-panji kami.
-
----
-
+> Dan dalam nama Tuhan kami akan mengibarkan panji-panji kami.  
 > Kiranya Tuhan memenuhi semua permintaanmu.
 
 ---

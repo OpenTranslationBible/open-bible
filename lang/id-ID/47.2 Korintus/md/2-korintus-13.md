@@ -46,12 +46,8 @@ Akhirnya, saudara-saudara, bersukacitalah, berusahalah untuk pemulihan, berilah 
 
 ## 2 Korintus 13:12
 
-Saling menyapa dengan ciuman kudus.
+Bersalam-salamanlah dengan hangat dengan ciuman kudus. Semua orang percaya mengirimkan salam kepada kamu.
 
 ## 2 Korintus 13:13
-
-Semua orang percaya mengirimkan salam kepada kamu.
-
-## 2 Korintus 13:14
 
 Semoga kasih karunia Tuhan kita Yesus Kristus, kasih Tuhan, dan persekutuan Roh Kudus menyertai kamu semua, untuk selama-lamanya.

@@ -74,7 +74,7 @@ Para penyihir mencoba menghasilkan nyamuk dengan seni rahasia mereka, tetapi mer
 
 ## Keluaran 8:19
 
-Para penyihir berkata kepada Firaun, “Ini adalah pekerjaan Tuhan.” Tetapi hati Firaun keras, dan ia tidak mau mendengarkan, seperti yang telah dikatakan Tuhan.
+Para penyihir berkata kepada Firaun, “Ini adalah jari Tuhan.” Tetapi hati Firaun tetap keras, dan ia tidak mau mendengarkan, seperti yang telah dikatakan Tuhan.
 
 ## Keluaran 8:20
 

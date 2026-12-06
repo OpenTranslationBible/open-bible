@@ -130,7 +130,7 @@ Sekarang untuk menjarah, Moab!”
 ## 2 Raja-raja 3:24
 
 Tetapi ketika orang Moab datang ke perkemahan Israel, orang Israel bangkit dan menyerang mereka.  
-Mereka melarikan diri dari hadapan Israel, yang mengejar mereka dan memukul mereka.
+Mereka melarikan diri dari hadapan Israel, yang masuk ke negeri mereka dan memukul mereka.
 
 ## 2 Raja-raja 3:25
 

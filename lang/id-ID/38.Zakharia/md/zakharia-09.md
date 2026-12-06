@@ -2,10 +2,10 @@
 
 ## Zakharia 9:1
 
-Pesan
+Firman Tuhan ditujukan kepada tanah Hadrakh,
 
-> Firman Tuhan diarahkan kepada tanah Hadrach, dengan Damsyik sebagai tempat peristirahatannya—  
-> Karena mata umat manusia, terutama semua suku Israel, tertuju kepada Tuhan—
+> dengan Damsyik sebagai tempat peristirahatannya—sebab mata umat manusia,  
+> terutama semua suku Israel, tertuju kepada Tuhan—
 
 ## Zakharia 9:2
 

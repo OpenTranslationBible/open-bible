@@ -25,10 +25,7 @@
 ## Mazmur 81:5
 
 > Ia menetapkannya sebagai kesaksian di Yusuf,  
-> Ketika ia berjalan melalui tanah Mesir;
-
----
-
+> Ketika ia berjalan melalui tanah Mesir;  
 > Aku mendengar bahasa yang tidak kukenal:
 
 ---

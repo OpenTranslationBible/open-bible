@@ -26,8 +26,8 @@ Kemudian Daud bangkit dan memotong ujung jubah Saul secara diam-diam.
 
 ## 1 Samuel 24:5
 
-Tetapi kemudian, Daud merasa tidak senang  
-atas pemotongan ujung jubah Saul.
+Tetapi kemudian, hati Daud berdebar-debar  
+karena ia telah memotong punca jubah Saul.
 
 ## 1 Samuel 24:6
 

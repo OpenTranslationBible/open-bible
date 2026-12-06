@@ -8,8 +8,5 @@
 ## Mazmur 117:2
 
 > Sebab kasih-Nya kepada kita sangat besar,  
-> Dan kesetiaan Tuhan tetap untuk selama-lamanya.
-
----
-
+> Dan kesetiaan Tuhan tetap untuk selama-lamanya.  
 > Hormatilah Tuhan!

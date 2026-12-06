@@ -182,10 +182,9 @@ Adapun Abisai saudara Yoab, ia adalah kepala dari tiga puluh orang.
 
 ## 1 Tawarikh 11:21
 
-Ia dihormati di antara tiga puluh orang,
+Ia dihormati dua kali lipat melebihi ketiga orang itu dan menjadi kepala mereka,
 
-> tetapi ia tidak mencapai tiga orang itu.  
-> Dan Daud mengangkatnya atas pengawalnya.
+> walaupun ia tidak termasuk dalam ketiga orang itu.
 
 ---
 

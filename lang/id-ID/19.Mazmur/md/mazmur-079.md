@@ -55,10 +55,7 @@
 
 ## Mazmur 79:10
 
-> Mengapa bangsa-bangsa berkata, “Di manakah Tuhan mereka?”
-
----
-
+> Mengapa bangsa-bangsa berkata, “Di manakah Tuhan mereka?”  
 > Biarlah pembalasan untuk darah hamba-hamba-Mu yang telah ditumpahkan  
 > Dinyatakan di antara bangsa-bangsa di depan mata kami.
 

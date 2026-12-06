@@ -96,10 +96,7 @@
 ## Mazmur 72:17
 
 > Kiranya namanya bertahan selamanya;  
-> Kiranya namanya terus ada selama matahari bersinar;
-
----
-
+> Kiranya namanya terus ada selama matahari bersinar;  
 > Dan kiranya orang-orang memberkati diri mereka melalui dia;  
 > Kiranya semua bangsa menyebutnya diberkati.
 

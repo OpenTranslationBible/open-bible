@@ -207,52 +207,55 @@ Yosafat berumur tiga puluh lima tahun ketika ia mulai memerintah, dan ia memerin
 
 ## 1 Raja-raja 22:43
 
-Ia mengikuti jalan ayahnya Asa dan tidak menyimpang darinya; ia melakukan apa yang benar di mata Tuhan.  
-Namun, tempat-tempat tinggi tidak dihilangkan, dan rakyat terus mempersembahkan korban dan membakar dupa di sana.
+Ia mengikuti jalan ayahnya Asa dan tidak menyimpang darinya; ia melakukan apa yang benar di mata Tuhan.
 
 ## 1 Raja-raja 22:44
+
+Namun, tempat-tempat tinggi tidak dihilangkan, dan rakyat terus mempersembahkan korban dan membakar dupa di sana.
+
+## 1 Raja-raja 22:45
 
 Yosafat menjaga hubungan damai dengan raja Israel.
 
 ---
 
-## 1 Raja-raja 22:45
+## 1 Raja-raja 22:46
 
 Adapun sisa perbuatan Yosafat, perbuatan-perbuatan perkasa yang dilakukannya dan peperangan yang dilakukannya—bukankah semuanya tertulis dalam Kitab Tawarikh Raja-raja Yehuda?
 
-## 1 Raja-raja 22:46
+## 1 Raja-raja 22:47
 
 Ia menghilangkan dari negeri itu sisa pelacur-pelacur lelaki yang masih ada dari zaman ayahnya Asa.
 
-## 1 Raja-raja 22:47
+## 1 Raja-raja 22:48
 
 Tidak ada raja di Edom; seorang wakil memerintah menggantikan raja.
 
-## 1 Raja-raja 22:48
+## 1 Raja-raja 22:49
 
 Yosafat membangun kapal-kapal Tarsis untuk berlayar ke Ofir untuk emas, tetapi mereka tidak pernah berlayar, karena mereka karam di Ezion-Geber.
 
-## 1 Raja-raja 22:49
+## 1 Raja-raja 22:50
 
 Selama periode ini, Ahazia, anak Ahab, mengusulkan kepada Yosafat, "Biarkan orang-orangku berlayar bersama orang-orangmu," tetapi Yosafat menolak.
 
 ---
 
-## 1 Raja-raja 22:50
+## 1 Raja-raja 22:51
 
 Yosafat beristirahat bersama nenek moyangnya dan dikuburkan bersama mereka di kota ayahnya Daud.  
 Dan anaknya Yoram menggantikannya sebagai raja.
 
 ---
 
-## 1 Raja-raja 22:51
+## 1 Raja-raja 22:52
 
 Ahazia, anak Ahab, mulai memerintah atas Israel di Samaria pada tahun ketujuh belas Yosafat, raja Yehuda, dan ia memerintah atas Israel selama dua tahun.
 
-## 1 Raja-raja 22:52
+## 1 Raja-raja 22:53
 
 Ia melakukan apa yang jahat di mata Tuhan dan berjalan dalam jalan ayah dan ibunya dan dalam jalan Yerobeam bin Nebat, yang menyebabkan Israel berdosa.
 
-## 1 Raja-raja 22:53
+## 1 Raja-raja 22:54
 
 Ia melayani dan menyembah Baal dan memprovokasi Tuhan, Tuhan Israel, untuk marah, seperti yang dilakukan ayahnya.

@@ -81,8 +81,7 @@ Oleh karena itu,
 
 ## 2 Korintus 6:18
 
-Dan
+Dan Aku akan menjadi bapa bagi kamu,
 
-> Aku akan menjadi bapa bagi kamu,  
-> Dan kamu akan menjadi anak-anak-Ku laki-laki dan perempuan,"  
-> Demikianlah firman Tuhan Yang Mahakuasa.
+> dan kamu akan menjadi anak-anak-Ku laki-laki dan perempuan,”  
+> demikianlah firman Tuhan Yang Mahakuasa.

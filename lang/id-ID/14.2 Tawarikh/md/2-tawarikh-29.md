@@ -194,10 +194,7 @@ Karena orang-orang Lewi lebih teliti untuk menguduskan diri mereka daripada para
 
 ## 2 Tawarikh 29:35
 
-Ada juga banyak korban bakaran dengan lemak dari korban keselamatan dan dengan persembahan minuman untuk korban bakaran.
-
----
-
+Ada juga banyak korban bakaran dengan lemak dari korban keselamatan dan dengan persembahan minuman untuk korban bakaran.  
 Demikianlah pelayanan rumah Tuhan dipulihkan.
 
 ## 2 Tawarikh 29:36

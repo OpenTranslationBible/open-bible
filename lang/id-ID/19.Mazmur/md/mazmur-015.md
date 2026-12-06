@@ -29,8 +29,5 @@
 ## Mazmur 15:5
 
 > Dia tidak meminjamkan uangnya dengan tidak adil,  
-> Atau menerima suap melawan orang yang tidak bersalah.
-
----
-
+> Atau menerima suap melawan orang yang tidak bersalah.  
 > Siapa pun yang hidup dengan cara ini akan tetap teguh.

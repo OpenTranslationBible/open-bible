@@ -2,10 +2,7 @@
 
 ## Mazmur 113:1
 
-> Pujilah Tuhan!
-
----
-
+> Pujilah Tuhan!  
 > Pujilah, hai hamba-hamba Tuhan,  
 > Pujilah nama Tuhan.
 

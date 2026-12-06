@@ -44,7 +44,7 @@ Pada tahun kesebelas, dalam bulan ketiga, pada hari pertama, datanglah firman Tu
 
 > Pohon-pohon aras di taman Tuhan tidak dapat menandinginya,
 > juga pohon-pohon sanobar tidak dapat menyamai cabang-cabangnya,
-> juga pohon-pohon pesawat tidak dapat dibandingkan dengan ranting-rantingnya—
+> juga pohon-pohon berangan tidak dapat dibandingkan dengan ranting-rantingnya—
 > tidak ada pohon di taman Tuhan yang dapat menyamai keindahannya.
 
 ## Yehezkiel 31:9

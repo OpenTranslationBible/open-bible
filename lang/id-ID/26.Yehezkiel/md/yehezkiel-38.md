@@ -4,10 +4,10 @@
 Firman Tuhan datang kepadaku, mengatakan,
 
 ## Yehezkiel 38:2
-"Hai anak manusia, hadapkanlah wajahmu kepada Gog di tanah Magog, raja agung Mesekh dan Tubal, dan bernubuatlah melawan dia,
+“Hai anak manusia, hadapkanlah wajahmu kepada Gog di tanah Magog, pemimpin utama Mesekh dan Tubal, dan bernubuatlah melawan dia,
 
 ## Yehezkiel 38:3
-dan katakanlah: 'Beginilah firman Tuhan Yang Mahakuasa: Lihatlah, Aku melawan engkau, hai Gog, raja agung Mesekh dan Tubal.
+dan katakanlah: ‘Inilah firman Tuhan Yang Berdaulat: Lihatlah, Aku melawan engkau, hai Gog, pemimpin utama Mesekh dan Tubal.
 
 ## Yehezkiel 38:4
 Aku akan memutar balikkan engkau, memasang kait pada rahangmu, dan membawa engkau keluar dengan seluruh pasukanmu—kuda-kudamu dan para penunggang kuda, semuanya berpakaian indah, suatu kumpulan besar dengan perisai dan perisai kecil, semuanya memegang pedang.

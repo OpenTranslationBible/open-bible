@@ -15,9 +15,6 @@ Inilah kepala-kepala provinsi yang menetap di Yerusalem. Di kota-kota Yehuda, ma
 ## Nehemia 11:4
 
 Beberapa dari keturunan Yehuda dan Benyamin tinggal di Yerusalem.
-
----
-
 Dari keturunan Yehuda:
 
 > Ataya anak Uzia, anak Zakharia, anak Amaria,
