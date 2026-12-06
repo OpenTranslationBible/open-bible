@@ -31,9 +31,6 @@ Eines Tages kamen die Söhne Gottes, um sich vor dem Herrn zu präsentieren, und
 ## Hiob 1:7
 
 Der Herr fragte Satan: „Woher kommst du?“
-
----
-
 Satan antwortete dem Herrn: „Vom Umherstreifen auf der Erde und vom Hin- und Hergehen auf ihr.“
 
 ## Hiob 1:8

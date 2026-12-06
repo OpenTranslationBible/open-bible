@@ -22,8 +22,6 @@ Zudem sollen die goldenen und silbernen Gegenstände aus dem Haus Gottes, die Ne
 
 ---
 
----
-
 ## Esra 6:6
 
 Nun, Tattenai, Gouverneur der Provinz jenseits des Flusses, Schetar-Bosnai, und eure Kollegen, die Beamten jener Region, haltet euch von dort fern.

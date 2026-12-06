@@ -6,11 +6,9 @@ Dies waren die Söhne Israels:
 
 > Ruben, Simeon, Levi, Juda, Issaschar, Sebulon,
 
-> Dan, Josef, Benjamin, Naftali, Gad und Asser
-
 ## 1 Chronik 2:2
 
-.
+Dan, Josef, Benjamin, Naftali, Gad und Asser.
 
 ## 1 Chronik 2:3
 

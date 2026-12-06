@@ -118,4 +118,4 @@ Das Wort des Herrn, das zu Zephanja, dem Sohn des Kuschis, des Sohnes Gedaljas, 
 > wird die ganze Erde verzehrt werden,
 > denn er wird ein vollständiges Ende machen,
 > in der Tat ein erschreckendes,
-> aller Bewohner der Erde.
+> aller Bewohner der Erde.“

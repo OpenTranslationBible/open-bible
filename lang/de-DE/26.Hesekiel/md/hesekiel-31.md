@@ -44,7 +44,7 @@ Im elften Jahr, im dritten Monat, am ersten Tag, kam das Wort des Herrn zu mir:
 
 > Die Zedern im Garten Gottes konnten ihm nicht gleichkommen,
 > noch konnten die Wacholder seine Äste erreichen,
-> noch konnten die Platanen mit seinen Zweigen vergleichen—
+> noch konnten sich die Platanen mit seinen Zweigen vergleichen—
 > kein Baum im Garten Gottes konnte seiner Schönheit gleichkommen.
 
 ## Hesekiel 31:9

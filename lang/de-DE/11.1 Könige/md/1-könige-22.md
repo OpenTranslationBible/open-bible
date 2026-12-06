@@ -207,52 +207,55 @@ Joschafat war fünfunddreißig Jahre alt, als er König wurde, und er regierte f
 
 ## 1 Könige 22:43
 
-Er folgte den Wegen seines Vaters Asa und wich nicht davon ab; er tat, was recht war in den Augen des Herrn.  
-Doch die Höhen wurden nicht entfernt, und das Volk opferte und verbrannte weiterhin Weihrauch dort.
+Er folgte den Wegen seines Vaters Asa und wich nicht davon ab; er tat, was recht war in den Augen des Herrn.
 
 ## 1 Könige 22:44
+
+Doch die Höhen wurden nicht entfernt, und das Volk opferte und verbrannte weiterhin Weihrauch dort.
+
+## 1 Könige 22:45
 
 Joschafat pflegte friedliche Beziehungen mit dem König von Israel.
 
 ---
 
-## 1 Könige 22:45
+## 1 Könige 22:46
 
 Was die übrigen Taten Joschafats betrifft, die mächtigen Taten, die er vollbrachte, und die Kriege, die er führte – sind sie nicht geschrieben im Buch der Chroniken der Könige von Juda?
 
-## 1 Könige 22:46
+## 1 Könige 22:47
 
 Er entfernte aus dem Land die restlichen männlichen Tempelprostituierten, die aus den Tagen seines Vaters Asa übrig geblieben waren.
 
-## 1 Könige 22:47
+## 1 Könige 22:48
 
 Es gab keinen König in Edom; ein Stellvertreter regierte anstelle eines Königs.
 
-## 1 Könige 22:48
+## 1 Könige 22:49
 
 Joschafat baute Tarsisschiffe, um nach Ophir für Gold zu segeln, aber sie setzten nie die Segel, denn sie wurden bei Ezjon-Geber zerstört.
 
-## 1 Könige 22:49
+## 1 Könige 22:50
 
 In dieser Zeit schlug Ahasja, der Sohn Ahabs, Joschafat vor: „Lass meine Männer mit deinen segeln“, aber Joschafat lehnte ab.
 
 ---
 
-## 1 Könige 22:50
+## 1 Könige 22:51
 
 Joschafat wurde bei seinen Vorfahren zur Ruhe gelegt und mit ihnen in der Stadt seines Vaters David begraben.  
 Und sein Sohn Joram wurde König an seiner Stelle.
 
 ---
 
-## 1 Könige 22:51
+## 1 Könige 22:52
 
 Ahasja, der Sohn Ahabs, begann seine Herrschaft über Israel in Samaria im siebzehnten Jahr Joschafats, des Königs von Juda, und er regierte zwei Jahre über Israel.
 
-## 1 Könige 22:52
+## 1 Könige 22:53
 
 Er tat, was böse war in den Augen des Herrn, und wandelte in den Wegen seines Vaters und seiner Mutter und in dem Weg Jerobeams, des Sohnes Nebats, der Israel zur Sünde verführte.
 
-## 1 Könige 22:53
+## 1 Könige 22:54
 
 Er diente und betete Baal an und reizte den Herrn, den Gott Israels, zum Zorn, genauso wie sein Vater es getan hatte.

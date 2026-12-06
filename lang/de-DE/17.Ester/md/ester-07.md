@@ -39,9 +39,6 @@ Als der König aus dem Palastgarten an den Ort des Banketts zurückkehrte, fiel 
 ## Esther 7:9
 
 Da sagte Harbona, einer der Eunuchen, die dem König dienten: „Siehe, ein Galgen, fünfzig Ellen hoch, steht bei Hamans Haus. Er ließ ihn für Mordechai errichten, der dem König geholfen hat.“
-
----
-
 Der König sagte: „Hängt ihn daran!“
 
 ## Esther 7:10

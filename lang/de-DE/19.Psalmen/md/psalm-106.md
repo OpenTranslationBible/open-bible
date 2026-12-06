@@ -2,10 +2,7 @@
 
 ## Psalm 106:1
 
-> Lobet den Herrn!
-
----
-
+> Lobet den Herrn!  
 > Danket dem Herrn, denn er ist gut;  
 > Denn seine Gnade währt ewiglich.
 

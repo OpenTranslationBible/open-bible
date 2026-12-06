@@ -25,10 +25,7 @@
 ## Psalm 81:5
 
 > Er setzte es als Zeugnis in Joseph,  
-> Als er durch das Land Ägypten zog;
-
----
-
+> Als er durch das Land Ägypten zog;  
 > Ich hörte eine Sprache, die mir unbekannt war:
 
 ---

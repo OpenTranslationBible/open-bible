@@ -173,10 +173,7 @@
 ## Psalm 37:28
 
 > Denn der Herr liebt das Recht  
-> Und verlässt seine Getreuen nicht;
-
----
-
+> Und verlässt seine Getreuen nicht;  
 > Sie werden ewiglich bewahrt,  
 > Aber die Nachkommen der Gottlosen werden ausgerottet.
 

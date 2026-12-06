@@ -15,9 +15,6 @@ Dies sind die Häupter der Provinzen, die sich in Jerusalem niederließen. In de
 ## Nehemia 11:4
 
 Einige der Söhne Judas und Benjamins wohnten in Jerusalem.
-
----
-
 Von den Söhnen Judas:
 
 > Athaia, Sohn Usijas, Sohn Sacharjas, Sohn Amarjas,

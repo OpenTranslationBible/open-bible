@@ -8,8 +8,5 @@
 ## Psalm 117:2
 
 > Denn seine Güte gegen uns ist immens,  
-> Und die Treue des Herrn währt ewig.
-
----
-
+> Und die Treue des Herrn währt ewig.  
 > Ehrt den Herrn!

@@ -2,10 +2,10 @@
 
 ## Sacharja 9:1
 
-Die Botschaft
+Die Botschaft des Wortes des Herrn richtet sich gegen das Land Hadrach,
 
-> Das Wort des Herrn richtet sich gegen das Land Hadrach, mit Damaskus als seinem Ruheplatz—  
-> Denn die Augen der Menschheit, besonders alle Stämme Israels, sind auf den Herrn gerichtet—
+> mit Damaskus als seinem Ruheplatz—  
+> denn die Augen der Menschheit, besonders aller Stämme Israels, sind auf den Herrn gerichtet—
 
 ## Sacharja 9:2
 

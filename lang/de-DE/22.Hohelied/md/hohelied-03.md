@@ -10,7 +10,7 @@ Ich suchte ihn, aber fand ihn nicht.
 
 Ich muss jetzt aufstehen und in der Stadt umhergehen;  
 Auf den Straßen und auf den Plätzen.  
-Ich muss ihn suchen, den meine Seele liebt.”  
+Ich muss ihn suchen, den meine Seele liebt.  
 Ich suchte ihn, aber fand ihn nicht.
 
 ## Hohelied 3:3
@@ -25,7 +25,7 @@ Kaum war ich an ihnen vorbeigegangen,
 Da fand ich ihn, den meine Seele liebt;  
 Ich hielt ihn fest und ließ ihn nicht los,  
 Bis ich ihn ins Haus meiner Mutter gebracht hatte,  
-Und in das Zimmer derer, die mich empfing.
+Und in das Zimmer derjenigen, die mich empfangen hat.
 
 ---
 

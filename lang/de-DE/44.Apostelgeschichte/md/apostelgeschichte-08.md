@@ -162,7 +162,7 @@ Als sie die Straße entlangfuhren, kamen sie an ein Wasser, und der Kämmerer sa
 
 ## Apostelgeschichte 8:37
 
-[Dieser Vers ist traditionell in einigen Handschriften enthalten: „Philippus sagte: 'Wenn du von ganzem Herzen glaubst, so ist es erlaubt.' Und er antwortete: 'Ich glaube, dass Jesus Christus der Sohn Gottes ist.'“]
+[Philippus sagte: „Wenn du von ganzem Herzen glaubst, so darfst du es.“ Und er antwortete: „Ich glaube, dass Jesus Christus der Sohn Gottes ist.“]
 
 ## Apostelgeschichte 8:38
 

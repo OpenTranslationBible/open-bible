@@ -94,10 +94,6 @@
 > Er ließ Bäche aus dem Felsen hervorkommen  
 > Und machte Wasser herabfließen wie Ströme.
 
----
-
-[Psalm 78 geht bis Vers 72; aufgrund der Länge, möchten Sie, dass ich jetzt mit **Versen 17–72** in Markdown fortfahre, oder hier pausieren und ab Vers 17 in der nächsten Nachricht weitermache?]
-
 ## Psalm 78:17
 
 > Doch sie sündigten weiter gegen ihn,  

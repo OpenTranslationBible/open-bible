@@ -26,8 +26,7 @@ Da stand David auf und schnitt heimlich den Zipfel von Sauls Mantel ab.
 
 ## 1. Samuel 24:5
 
-Aber danach fühlte David keine Freude  
-über das Abschneiden des Zipfels von Sauls Mantel.
+Aber danach schlug David das Herz, weil er den Zipfel von Sauls Mantel abgeschnitten hatte.
 
 ## 1. Samuel 24:6
 

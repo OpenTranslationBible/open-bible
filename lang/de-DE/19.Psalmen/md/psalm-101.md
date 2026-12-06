@@ -10,18 +10,12 @@
 ## Psalm 101:2
 
 > Ich will danach streben, den Weg der Integrität zu folgen.  
-> Wann wirst Du mich besuchen?
-
----
-
+> Wann wirst Du mich besuchen?  
 > Ich will in den Hallen meines Hauses mit aufrichtigem Herzen wandeln.
 
 ## Psalm 101:3
 
-> Ich will nichts Wertloses vor meine Augen stellen;
-
----
-
+> Ich will nichts Wertloses vor meine Augen stellen;  
 > Ich verachte die Taten derer, die abirren;  
 > Es soll nicht an mir haften.
 

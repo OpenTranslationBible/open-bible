@@ -55,10 +55,7 @@
 
 ## Psalm 79:10
 
-> Warum sollten die Nationen sagen: „Wo ist ihr Gott?“
-
----
-
+> Warum sollten die Nationen sagen: „Wo ist ihr Gott?“  
 > Lass die Vergeltung für das Blut Deiner Diener, das vergossen wurde,  
 > Unter den Nationen vor unseren Augen bekannt werden.
 

@@ -87,7 +87,7 @@ Im Gesetz steht geschrieben:
 > „Durch Leute mit fremden Zungen
 > und durch die Lippen von Fremden
 > will ich zu diesem Volk reden,
-> und auch dann werden sie nicht auf mich hören,“
+> und auch dann werden sie nicht auf mich hören“,
 > spricht der Herr.
 
 ## 1 Korinther 14:22

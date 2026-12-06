@@ -82,7 +82,7 @@
 
 > Soll ich sie aus der Macht des Scheol retten?  
 > Soll ich sie vom Tod erlösen?  
-> Tod, wo sind deine Dornen?  
+> Tod, wo sind deine Plagen?  
 > Scheol, wo ist dein Stachel?  
 > Mitleid wird vor meinen Augen verborgen sein.
 

@@ -4,33 +4,23 @@
 Das Wort des Herrn, das zu dem Propheten Jeremia geschah über die Philister, bevor der Pharao Gaza schlug.
 
 ## Jeremia 47:2  
-So spricht der Herr der Heerscharen: „Siehe, Wasser steigen herauf von Norden—  
-sie werden zu einer überflutenden Flut und werden das Land und alles, was es füllt, überfluten;  
-Die Stadt und die, die darin wohnen, werden hinabgehen; Kämpfer werden an jenem Tag schreien.
+So spricht der Herr: „Siehe, Wasser steigen herauf von Norden;  
+sie werden zu einem überflutenden Strom und überfluten das Land und alles, was es füllt,  
+die Stadt und die darin wohnen. Die Menschen werden schreien, und alle Bewohner des Landes werden heulen
 
 ## Jeremia 47:3  
-Das Geräusch des Schildes und der Rüstung,  
-Das Geräusch des Schlachtrufs!  
-Denn der Herr zerstört das Land der Philister und tilgt die Bewohner der Küsten.
+beim Dröhnen der stampfenden Hufe seiner Hengste, beim Rasseln seiner Wagen und beim Rumpeln seiner Räder. Die Väter sehen sich nicht nach ihren Söhnen um; ihre Hände hängen schlaff herab.
 
 ## Jeremia 47:4  
-Kahlheit ist über Gaza gekommen;  
-Aschkelon ist völlig abgeschnitten;  
-Orem und Gaza werden beschämt sein;  
-Sie haben ihr Vertrauen verlassen;  
-Der König und seine Fürsten sind zusammen weggegangen.
+Denn der Tag ist gekommen, alle Philister zu vernichten  
+und Tyrus und Sidon jeden letzten Verbündeten abzuschneiden. Ja, der Herr wird die Philister vernichten, den Überrest von der Küste Kaftors.
 
 ## Jeremia 47:5  
-O Überrest der Küstenländer,  
-Wie lange wirst du dich ritzen?  
-Der Herr hat dich geschaffen;  
-Er wird dich streng bestrafen und dich wieder gesund machen.
+Kahlheit ist über Gaza gekommen; Aschkelon ist verstummt. Du Überrest ihres Tales,  
+wie lange willst du dich wund ritzen?
 
 ## Jeremia 47:6  
-Denn der Herr der Heerscharen sagt: „Siehe, Unheil kommt über die Küstenländer—  
-über die Philister—und große Zerstörung.
+‚Ach, du Schwert des Herrn, wie lange willst du nicht ruhen? Fahre zurück in deine Scheide; halte ein und sei still!‘
 
 ## Jeremia 47:7  
-Kahlheit ist über Gaza gekommen; Aschkelon ist völlig abgeschnitten;  
-Orem und Gaza sind beschämt;  
-Sie sind zusammen in Gefangenschaft gegangen.“
+Wie kann es ruhen, wenn der Herr ihm geboten hat? Gegen Aschkelon und gegen das Ufer am Meer hat er es bestellt.“

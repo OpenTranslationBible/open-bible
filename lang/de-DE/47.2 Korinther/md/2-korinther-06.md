@@ -81,8 +81,7 @@ Darum,
 
 ## 2 Korinther 6:18
 
-Und
+Und ich will euer Vater sein,
 
-> ich will euer Vater sein,  
-> Und ihr sollt meine Söhne und Töchter sein“,  
-> Spricht der Herr, der Allmächtige.
+> und ihr sollt meine Söhne und Töchter sein“,  
+> spricht der Herr, der Allmächtige.

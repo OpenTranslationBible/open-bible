@@ -55,7 +55,7 @@ Sie taten dies, und als Aaron seine Hand mit dem Stab ausstreckte und den Staub 
 Die Zauberer versuchten, mit ihren geheimen Künsten Stechmücken hervorzubringen, aber sie konnten es nicht. Es waren überall Stechmücken auf Menschen und Tieren.
 
 ## 2. Mose 8:19
-Die Zauberer sagten zu dem Pharao: „Dies ist das Werk Gottes.“ Aber das Herz des Pharaos war hartnäckig, und er hörte nicht, so wie der Herr gesagt hatte.
+Die Zauberer sagten zu dem Pharao: „Das ist Gottes Finger.“ Aber das Herz des Pharaos war hartnäckig, und er hörte nicht, so wie der Herr gesagt hatte.
 
 ## 2. Mose 8:20
 Dann sagte der Herr zu Mose: „Steh früh am Morgen auf und tritt dem Pharao entgegen, wenn er zum Fluss geht, und sage ihm: ‚So spricht der Herr: Lass mein Volk ziehen, damit sie mir dienen können.

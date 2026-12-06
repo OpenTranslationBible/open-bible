@@ -25,9 +25,6 @@ Die Diener des Königs antworteten: „Haman steht im Hof.“ Der König sagte: 
 ## Esther 6:6
 
 Als Haman hereinkam, fragte der König ihn: „Was soll mit dem Mann geschehen, den der König ehren möchte?“
-
----
-
 Haman dachte bei sich: „Wen würde der König mehr ehren wollen als mich?“
 
 ## Esther 6:7
@@ -59,9 +56,6 @@ Danach kehrte Mordechai zum Tor des Königs zurück, aber Haman eilte nach Hause
 ## Esther 6:13
 
 Haman erzählte seiner Frau Zeresch und all seinen Freunden alles, was ihm widerfahren war.
-
----
-
 Seine weisen Männer und seine Frau Zeresch sagten zu ihm: „Wenn Mordechai, vor dem du zu fallen begonnen hast, jüdischer Abstammung ist, wirst du nicht gegen ihn bestehen, sondern wirst unweigerlich zugrunde gehen.“
 
 ## Esther 6:14

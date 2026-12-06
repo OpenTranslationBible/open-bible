@@ -37,10 +37,7 @@
 ## Psalm 95:7
 
 > Denn er ist unser Gott,  
-> Und wir sind sein Volk, die Herde, die er weidet.
-
----
-
+> Und wir sind sein Volk, die Herde, die er weidet.  
 > Heute, wenn ihr seine Stimme hört,
 
 ## Psalm 95:8

@@ -15,8 +15,7 @@ zu Achisch, dem Sohn von Maach, dem König von Gat.
 
 ## 1. Samuel 27:3
 
-Und David lebte bei Achisch in Gat, er und seine Männer, jeder mit seinem Haushalt—  
-David mit seinen zwei Frauen, Ahinoam von Jesreel und Abigail, der Witwe von Nabal von Karmel.
+Und David lebte bei Achisch in Gat, er und seine Männer, jeder mit seinem Haushalt — David mit seinen zwei Frauen, Ahinoam von Jesreel und Abigail, der Witwe Nabals von Karmel.
 
 ## 1. Samuel 27:4
 
