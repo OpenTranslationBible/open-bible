@@ -31,9 +31,6 @@ Un giorno, i figli di Dio vennero a presentarsi davanti al Signore, e anche Sata
 ## Giobbe 1:7
 
 Il Signore chiese a Satana: “Da dove vieni?”
-
----
-
 Satana rispose al Signore: “Dal percorrere la terra e dal camminare avanti e indietro su di essa.”
 
 ## Giobbe 1:8

@@ -10,18 +10,12 @@
 ## Salmo 101:2
 
 > Mi sforzerò di seguire il cammino dell'integrità.  
-> Quando mi visiterai?
-
----
-
+> Quando mi visiterai?  
 > Camminerò nei corridoi della mia casa con un cuore sincero.
 
 ## Salmo 101:3
 
-> Non metterò nulla di inutile davanti ai miei occhi;
-
----
-
+> Non metterò nulla di inutile davanti ai miei occhi;  
 > Disprezzo le azioni di coloro che si allontanano;  
 > Non si attaccherà a me.
 

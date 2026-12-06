@@ -151,7 +151,7 @@ I figli di Elcana erano:
 
 Elcana:
 
-> Elcana che generò, Zofai che generò, Naat,
+> Elcana che generò, Zofai che generò, Naat che generò,
 
 ## 1 Cronache 6:27
 
@@ -171,7 +171,7 @@ I figli di Samuele erano:
 
 I figli di Merari erano:
 
-> Mahli, Libni che generò, Simei che generò, Uzza,
+> Mahli, Libni che generò, Simei che generò, Uzza che generò,
 
 ## 1 Cronache 6:30
 

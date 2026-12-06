@@ -25,10 +25,7 @@
 ## Salmo 81:5
 
 > Lo stabilì come testimonianza in Giuseppe,  
-> Quando viaggiò attraverso il paese d'Egitto;
-
----
-
+> Quando viaggiò attraverso il paese d'Egitto;  
 > Udii una lingua a me sconosciuta:
 
 ---

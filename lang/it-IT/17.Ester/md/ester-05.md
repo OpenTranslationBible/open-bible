@@ -43,9 +43,6 @@ Aman uscì quel giorno gioioso e con il cuore allegro. Ma quando vide Mardocheo 
 ## Ester 5:10
 
 Tuttavia, Aman si trattenne e andò a casa.
-
----
-
 Radunò i suoi amici e Zeresh, sua moglie,
 
 ## Ester 5:11

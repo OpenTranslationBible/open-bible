@@ -172,10 +172,7 @@
 ## Salmo 37:28
 
 > Poiché il Signore ama la giustizia  
-> E non abbandonerà i Suoi fedeli;
-
----
-
+> E non abbandonerà i Suoi fedeli;  
 > Saranno protetti per sempre,  
 > Ma la discendenza degli empi sarà sterminata.
 

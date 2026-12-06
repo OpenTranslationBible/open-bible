@@ -26,11 +26,11 @@ Questo è Colui che è venuto con acqua e sangue, Gesù Cristo; non solo con l'a
 
 ## 1 Giovanni 5:7
 
-Poiché ci sono tre che rendono testimonianza:
+Poiché sono tre quelli che rendono testimonianza [nel cielo: il Padre, la Parola e lo Spirito Santo; e questi tre sono uno.
 
 ## 1 Giovanni 5:8
 
-lo Spirito, l'acqua e il sangue; e i tre sono in armonia.
+E tre rendono testimonianza sulla terra]: lo Spirito, l'acqua e il sangue; e i tre sono in armonia.
 
 ## 1 Giovanni 5:9
 

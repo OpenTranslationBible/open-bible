@@ -48,9 +48,8 @@
 
 > Proprio come abbiamo udito, così abbiamo visto  
 > Nella città del Signore degli eserciti, nella città del nostro Dio;  
-> Dio la stabilirà per sempre.
-
-> Pausa
+> Dio la stabilirà per sempre.  
+> Selah
 
 ---
 

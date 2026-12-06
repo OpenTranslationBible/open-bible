@@ -56,7 +56,7 @@ Chiunque si esalta sarà umiliato, e chiunque si umilia sarà esaltato.
 
 ## Matteo 23:14
 
-[14]
+[“Guai a voi, scribi e farisei, ipocriti! Divorate le case delle vedove e intanto, per farvi vedere, fate lunghe preghiere. Per questo riceverete una condanna più severa.”]
 
 ## Matteo 23:15
 

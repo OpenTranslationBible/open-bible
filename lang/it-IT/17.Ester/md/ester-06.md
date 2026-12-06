@@ -25,9 +25,6 @@ I servi del re risposero: “Aman è in piedi nel cortile.” Il re disse: “Fa
 ## Ester 6:6
 
 Quando Aman entrò, il re gli chiese: “Che cosa si dovrebbe fare per l'uomo che il re desidera onorare?”
-
----
-
 Aman pensò tra sé, “Chi il re desidererebbe onorare più di me?”
 
 ## Ester 6:7
@@ -59,9 +56,6 @@ Dopo, Mardocheo tornò alla porta del re, ma Aman si affrettò a casa, in lutto,
 ## Ester 6:13
 
 Aman raccontò a Zeresh sua moglie e a tutti i suoi amici tutto ciò che gli era accaduto.
-
----
-
 I suoi saggi e sua moglie Zeresh gli dissero, “Se Mardocheo, davanti al quale hai cominciato a cadere, è di discendenza ebraica, non prevarrai contro di lui, ma certamente andrai in rovina.”
 
 ## Ester 6:14

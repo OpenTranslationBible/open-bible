@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Gionatan disse a Davide: “Va' in sicurezza, poiché abbiamo giurato nel nome del Signore, dicendo,",
-                "‘Il Signore sarà tra me e te, e tra i miei discendenti e i tuoi discendenti per sempre.’”",
+                "‘Il Signore sarà tra me e te, e tra i miei discendenti e i tuoi discendenti per sempre.’”"
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "Così Davide partì e Gionatan andò in città."
             ]
         }

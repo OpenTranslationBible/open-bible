@@ -2,10 +2,7 @@
 
 ## Salmo 106:1
 
-> Lodate il Signore!
-
----
-
+> Lodate il Signore!  
 > Rendete grazie al Signore, perché Egli è buono;  
 > Perché la Sua misericordia è eterna.
 

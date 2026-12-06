@@ -194,10 +194,7 @@ Perché i Leviti erano più diligenti nel consacrarsi rispetto ai sacerdoti.
 
 ## 2 Cronache 29:35
 
-C'erano anche molti olocausti con il grasso delle offerte di pace e con le libagioni per gli olocausti.
-
----
-
+C'erano anche molti olocausti con il grasso delle offerte di pace e con le libagioni per gli olocausti.  
 Così, il servizio della casa del Signore fu ristabilito.
 
 ## 2 Cronache 29:36

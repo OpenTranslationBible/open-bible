@@ -55,7 +55,7 @@ Fecero così, e quando Aaronne stese la sua mano con il bastone e colpì la polv
 I maghi cercarono di produrre zanzare con le loro arti segrete, ma non poterono. C'erano zanzare su persone e animali ovunque.
 
 ## Esodo 8:19
-I maghi dissero al faraone: “Questo è il lavoro di Dio.” Ma il cuore del faraone era ostinato, e non volle ascoltare, proprio come il Signore aveva detto.
+I maghi dissero al faraone: “Questo è il dito di Dio.” Ma il cuore del faraone era ostinato, e non volle ascoltare, proprio come il Signore aveva detto.
 
 ## Esodo 8:20
 Poi il Signore disse a Mosè: “Alzati presto al mattino e affronta il faraone mentre va al fiume e digli: ‘Così dice il Signore: Lascia andare il mio popolo, affinché mi serva.

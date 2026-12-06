@@ -4,10 +4,10 @@
 Il messaggio del Signore mi giunse, dicendo,
 
 ## Ezechiele 38:2
-“Figlio d'uomo, volgi il tuo volto contro Gog del paese di Magog, il capo dei principi di Meshek e Tubal, e profetizza contro di lui,
+“Figlio d'uomo, volgi il tuo volto contro Gog del paese di Magog, principe capo di Meshek e Tubal, e profetizza contro di lui,
 
 ## Ezechiele 38:3
-e dichiara: ‘Così dice il Signore Sovrano: Ecco, io sono contro di te, Gog, capo dei principi di Meshek e Tubal.
+e dichiara: ‘Così dice il Signore Sovrano: Ecco, io sono contro di te, Gog, principe capo di Meshek e Tubal.
 
 ## Ezechiele 38:4
 Ti farò voltare, metterò ganci nelle tue mascelle e ti farò uscire con tutto il tuo esercito—i tuoi cavalli e cavalieri, tutti splendidamente vestiti, una vasta moltitudine con scudo e corazza, tutti brandendo spade.

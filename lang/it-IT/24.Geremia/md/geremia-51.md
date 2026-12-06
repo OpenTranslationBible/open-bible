@@ -2,388 +2,356 @@
 
 ## Geremia 51:1
 
-“Questo è il messaggio del Signore riguardo a Babilonia, sulla terra dei Babilonesi, per mezzo del profeta Geremia:
+Così dice il Signore: “Ecco, Io susciterò contro Babilonia e contro gli abitanti di Leb-Kamai lo spirito di un distruttore.
 
 ## Geremia 51:2
 
-“‘Dichiarate e proclamate tra le nazioni, alzate uno stendardo; proclamate e non nascondetelo, dite: “Babilonia è stata catturata, Bel è stato svergognato, Marduk è stato frantumato; le sue immagini sono state svergognate, i suoi idoli sono stati frantumati.”
+Manderò a Babilonia degli stranieri che la vaglieranno e svuoteranno la sua terra; verranno contro di lei da ogni parte nel giorno della sua sventura.
 
 ## Geremia 51:3
 
-Perché una nazione dal nord è venuta contro di lei; renderà la sua terra una desolazione, un'orda vanagloriosa; i suoi abitanti saranno scacciati, sia uomo che bestia.
+L'arciere non tenda il suo arco e non indossi la sua corazza. Non risparmiate i suoi giovani; votate allo sterminio tutto il suo esercito!
 
 ## Geremia 51:4
 
-“‘In quei giorni e in quel tempo,’ dichiara il Signore, ‘si udranno i suoni di ali fruscianti nella terra dei Babilonesi, perché sto portando distruzione su di loro dalla terra del nord.
+Cadranno uccisi nella terra dei Caldei, trafitti nelle sue strade.
 
 ## Geremia 51:5
 
-“A Babilonia l'abitante, alla terra dei Caldei, la cui gloria passata è perita—  
-Parlate, e dite, “I giovani sono colpiti nelle strade, e i loro abiti sono lasciati nella vergogna.
+Perché Israele e Giuda non sono stati abbandonati dal loro Dio, il Signore degli eserciti,  
+anche se la loro terra è piena di colpa davanti al Santo d'Israele.”
 
 ## Geremia 51:6
 
-“‘Preparatevi per la guerra contro di lei!  
-Tutti coloro che maneggiano l'aratro tornino indietro e passino in piena armatura.
+Fuggite da Babilonia! Mettete in salvo la vostra vita!  
+Non siate distrutti nel suo castigo. Perché questo è il tempo della vendetta del Signore; Egli le darà ciò che merita.
 
 ## Geremia 51:7
 
-“‘Perché indossare gli abiti più raffinati, cercando di distinguersi?  
-Voi che maneggiate l'arco, mettetevi l'elmo!  
-Non risparmiate la spada; trattenete nessuna freccia!  
-Una nazione sta venendo dal nord,  
-E un grande re sorgerà dalle parti remote della terra.
+Babilonia era una coppa d'oro nella mano del Signore,  
+che ubriacava tutta la terra.  
+Le nazioni hanno bevuto il suo vino;  
+per questo le nazioni sono impazzite.
 
 ## Geremia 51:8
 
-Ha piantato le tende del suo comando,  
-Coperto i suoi luoghi di raduno,  
-È salito contro di lei, e i suoi giovani sono caduti nelle sue strade.
+All'improvviso Babilonia è caduta, è andata in frantumi.  
+Fate lamento su di lei;  
+prendete del balsamo per il suo dolore; forse potrà guarire.
 
 ## Geremia 51:9
 
-“‘O arco dei potenti sarà spezzato, e coloro che fuggono cammineranno feriti;  
-Perché il Signore ha ideato un giudizio contro Babilonia,  
-Per distruggere la terra dei Caldei;  
-E la terra diventerà un oggetto di desolazione, senza abitante.”
+“Abbiamo cercato di guarire Babilonia, ma non è guarita.  
+Abbandonatela! Andiamocene ciascuno nella propria terra,  
+perché il suo giudizio arriva fino al cielo e si innalza fino alle nuvole.”
 
 ## Geremia 51:10
 
-O voi che abitate presso molte acque, abbondanti di tesori, la vostra fine è giunta,  
-La misura della vostra distruzione.
+“Il Signore ha fatto trionfare la nostra giustizia; venite,  
+raccontiamo in Sion ciò che il Signore nostro Dio ha compiuto.”
 
 ## Geremia 51:11
 
-“‘Il Signore degli eserciti ha giurato per se stesso:  
-“Sicuramente, vi riempirò di uomini come locuste,  
-E con una tale moltitudine di persone che il loro rumore vi stupirà.
+Affilate le frecce! Riempite le faretre!  
+Il Signore ha risvegliato lo spirito dei re dei Medi,  
+perché il Suo piano è rivolto contro Babilonia per distruggerla: è la vendetta del Signore, la vendetta per il Suo tempio.
 
 ## Geremia 51:12
 
-Voi mangerete, sarete saziati, e loderete il Signore vostro Dio,  
-Perché Egli vi ha dato il desiderio del vostro cuore.”  
-Egli amplia il vostro dominio,  
-E vi dà libertà per la gloria del vostro nome.
+Alzate uno stendardo contro le mura di Babilonia; rinforzate la guardia;  
+disponete le sentinelle; preparate le imboscate.  
+Perché il Signore ha deciso e anche compiuto ciò che aveva detto contro gli abitanti di Babilonia.
 
 ## Geremia 51:13
 
-“‘Perché il Signore dice,  
-“Ecco, difenderò la vostra causa  
-E prenderò vendetta per voi.  
-Asciugherò il suo mare e renderò asciutte le sue sorgenti.
+Tu che abiti presso molte acque,  
+ricca di tesori,  
+la tua fine è giunta;  
+il filo della tua vita è reciso.
 
 ## Geremia 51:14
 
-“‘E Babilonia diventerà un cumulo, un luogo di dimora per sciacalli, una desolazione.
+Il Signore degli eserciti ha giurato per Se stesso: “Certo, ti riempirò di uomini come di locuste, e lanceranno su di te grida di trionfo.”
 
 ## Geremia 51:15
 
-Come villaggi che non sono abitati, una terra asciutta e deserta.
+Egli con la Sua potenza ha fatto la terra, con la Sua sapienza ha stabilito il mondo e con la Sua intelligenza ha disteso i cieli.
 
 ## Geremia 51:16
 
-“‘Scaccerò da lei coloro che si rallegrano della sua forza,  
-E i suoi popoli saranno appesantiti dalla follia;  
-I suoi ufficiali e i suoi saggi diventeranno stolti.
+Quando Egli parla, c'è un fragore di acque nei cieli,  
+e fa salire le nuvole dalle estremità della terra.  
+Manda i lampi con la pioggia e fa uscire il vento dai Suoi depositi.
 
 ## Geremia 51:17
 
-Allora metterò stranieri su di lei,  
-E i malvagi saranno nel suo mezzo;  
-Metterò fine alla loro malvagità,  
-E il suono delle loro canzoni non sarà più udito.
+Ogni uomo è insensato,  
+privo di conoscenza; ogni orafo si vergogna dei suoi idoli,  
+perché le sue immagini sono un inganno  
+e non c'è respiro in esse.
 
 ## Geremia 51:18
 
-Renderò Babilonia una proprietà per il riccio,  
-E pozze d'acqua,  
-La spazzerò con la scopa della distruzione,’  
-Dice il Signore degli eserciti.
+Sono vanità, oggetti di scherno;  
+nel tempo del loro castigo  
+periranno.
 
 ## Geremia 51:19
 
-“‘Il mare è salito su Babilonia;  
-È stata coperta dalle sue onde ruggenti.
+La Parte di Giacobbe non è come questi; perché Egli è il Creatore di tutte le cose,  
+anche della tribù della Sua eredità; il Signore degli eserciti è il Suo nome.
 
 ## Geremia 51:20
 
-“‘“Uscite dal suo mezzo, popolo mio!  
-E ognuno salvi la sua vita dall'ira feroce del Signore.
+“Tu sei la Mia mazza da guerra, la Mia arma per la battaglia.  
+Con te frantumo le nazioni; con te mando in rovina i regni.
 
 ## Geremia 51:21
 
-“‘Alzate uno stendardo sulle mura di Babilonia!  
-Rafforzate la guardia,  
-Mettete la vedetta,  
-Mandate gli ambasciatori,  
-Non fermatevi!  
-Avanzate i cavalli,  
-Montate i destrieri!  
-Radunate i potenti!
+Con te frantumo il cavallo e il cavaliere;  
+con te frantumo il carro e chi lo guida.
 
 ## Geremia 51:22
 
-“‘Mandate gli arcieri!  
-Affrettatevi e schieratevi contro di lei tutt'intorno;  
-Non lasciate che uno solo scappi!  
-Ripagatela in base alle sue opere;  
-Fatele esattamente ciò che ha fatto.
+Con te frantumo l'uomo e la donna;  
+con te frantumo il vecchio e il ragazzo;  
+con te frantumo il giovane e la fanciulla.
 
 ## Geremia 51:23
 
-“‘Tagliate il respiro del suo braccio teso;  
-Lasciate che il Signore restituisca la sua iniquità su di lei.
+Con te frantumo il pastore e il suo gregge; con te frantumo il contadino e i suoi buoi;  
+con te frantumo i governatori e i funzionari.
 
 ## Geremia 51:24
 
-“‘Disperderò i suoi figli e le sue figlie  
-Tra i popoli di ogni angolo;  
-Darò a Babilonia  
-Una piaga del cuore, di dolori e di lamenti.
+Sotto i vostri occhi ripagherò Babilonia e tutti gli abitanti della Caldea per tutto il male che hanno fatto in Sion,”  
+dice il Signore.
 
 ## Geremia 51:25
 
-“‘Sono contro di te, o monte distruttore,  
-Che distrugge tutta la terra,” dice il Signore;  
-“E stenderò la mia mano contro di te,  
-E ti farò rotolare giù dalle scogliere,  
-E ti renderò un monte bruciato.
+“Ecco, Io sono contro di te, o monte distruttore,  
+che devasti tutta la terra,  
+dice il Signore. Stenderò la Mia mano contro di te;  
+ti farò rotolare giù dalle rupi e farò di te un monte bruciato.
 
 ## Geremia 51:26
 
-Allora nessuna pietra sarà presa  
-Da te per un memoriale,  
-Né sarai mai più rialzata,  
-Perché renderò Babilonia una desolazione per sempre.”
+Da te non si prenderà più né una pietra angolare né una pietra di fondamento,  
+perché sarai una desolazione per sempre,”  
+dice il Signore.
 
 ## Geremia 51:27
 
-“Alzate uno stendardo nella terra!  
-Suonate la tromba tra i popoli!  
-Preparate le nazioni alla battaglia contro di lei!  
-Convocate contro di lei i regni, gli Aramei, i Gebaliti,  
-Gli Ammoniti e i Moabiti, contro di lei,  
-Il popolo di whobbeth e Thammuz,  
-Contro di lei, le nazioni di tutta la faccia della terra.
+“Alzate uno stendardo nel paese!  
+Suonate il corno tra le nazioni! Preparate le nazioni contro di lei.  
+Convocate contro di lei i regni di Ararat,  
+di Minni e di Ashkenaz.  
+Nominate contro di lei un comandante;  
+fate avanzare i cavalli come uno sciame di locuste.
 
 ## Geremia 51:28
 
-“‘Sì, radunate insieme contro di lei i regni di Ararat, Minni e Ashkenaz;  
-Nominate un arciere contro di lei;  
-Date il comando di distruggerla!  
-Mandate i cavalli, metteteli in movimento!  
-Salite, guerrieri, e avvolgetevi con la vostra vergogna!
+Preparate le nazioni alla battaglia contro di lei: i re dei Medi,  
+i loro governatori e tutti i loro funzionari,  
+e tutte le terre su cui dominano.
 
 ## Geremia 51:29
 
-“‘Il Signore ha suscitato uno spirito dei re dei Medi;  
-Da una terra lontana sono venuti, e li farò muovere contro di lei;  
-Nessuno considererà l'argento, né si delizierà dell'oro.
+La terra trema e si contorce, perché i disegni del Signore contro Babilonia restano saldi: fare del paese di Babilonia una desolazione,  
+senza abitanti.
 
 ## Geremia 51:30
 
-I loro archi macelleranno i giovani;  
-Non avranno pietà del frutto del grembo;  
-Il loro occhio non avrà pietà dei bambini.
+I guerrieri di Babilonia hanno smesso di combattere; se ne stanno nelle loro fortezze.  
+La loro forza è esaurita; sono diventati come donne. Le case di Babilonia sono state date alle fiamme, le sbarre delle sue porte sono spezzate.
 
 ## Geremia 51:31
 
-“‘E Babilonia diventerà un cumulo nella terra desolata,  
-Una preda e un dilemma per le nazioni.
+Un corriere corre incontro a un altro, un messaggero segue l'altro,  
+per annunciare al re di Babilonia che la sua città è stata presa da un capo all'altro.
 
 ## Geremia 51:32
 
-Il mare è salito su Babilonia;  
-È coperta dalle sue onde ruggenti.
+I guadi sono stati occupati,  
+le paludi date alle fiamme, e i soldati sono atterriti.”
 
 ## Geremia 51:33
 
-“‘Le sue città sono diventate una desolazione,  
-Una terra asciutta e deserta, una terra in cui nessuno abita,  
-Né alcuno dell'umanità passa.
+Perché così dice il Signore degli eserciti, il Dio d'Israele:  
+“La Figlia di Babilonia è come un'aia quando viene calpestata.  
+Ancora un poco, e verrà il tempo della sua mietitura.”
 
 ## Geremia 51:34
 
-“‘E punirò Bel a Babilonia,  
-E farò uscire l'immagine scolpita di Marduk, e i sacerdoti idolatri,  
-Insieme a coloro che li adorano allo stesso tempo,  
-Affinché diventino follia e una preda catturata.
+“Nabucodonosor, re di Babilonia, mi ha divorata;  
+mi ha stritolata. Mi ha messa da parte come un vaso vuoto;  
+mi ha inghiottita come un mostro;  
+si è riempito il ventre delle mie delizie e poi mi ha vomitata.
 
 ## Geremia 51:35
 
-“‘O voi che abitate presso molte acque, abbondanti di tesori,  
-La vostra fine è giunta, la misura della vostra distruzione.
+“La violenza fatta a me e alla mia carne ricada su Babilonia,” dice l'abitante di Sion.  
+“Il mio sangue ricada sugli abitanti della Caldea,” dice Gerusalemme.
 
 ## Geremia 51:36
 
-“‘Il Signore ha parlato:  
-“Sicuramente, vi riempirò di uomini  
-Come locuste, e alzeranno un grido di battaglia  
-Contro di voi.
+Perciò così dice il Signore:  
+“Ecco,  
+Io difenderò la tua causa e farò vendetta per te;  
+prosciugherò il suo mare e farò inaridire le sue sorgenti.
 
 ## Geremia 51:37
 
-“‘Alzeranno un grido contro di voi,  
-Come chi alza un grido di battaglia minaccioso sui monti;  
-Perché il Signore vi ha presi  
-E vi ha turbati con il suono della vostra freccia.
+Babilonia diventerà un cumulo di macerie,  
+un covo di sciacalli,  
+un oggetto di orrore e di scherno,  
+senza abitanti.
 
 ## Geremia 51:38
 
-“‘Ma i suoi giovani cadranno nelle sue strade,  
-E tutti i suoi guerrieri saranno distrutti in quel giorno,’  
-Dichiara il Signore.
+Ruggiranno insieme come leoncelli;  
+ringhieranno come cuccioli di leone.
 
 ## Geremia 51:39
 
-“‘Ecco, sono contro di te, arrogante,’  
-Dichiara il Signore Dio degli eserciti,  
-“Perché il tuo giorno è giunto, il tempo in cui ti punirò.
+Quando saranno infiammati, preparerò loro un banchetto  
+e li ubriacherò perché facciano baldoria;  
+poi si addormenteranno per sempre e non si sveglieranno più, dice il Signore.
 
 ## Geremia 51:40
 
-L'arrogante inciamperà e cadrà  
-Senza che nessuno lo rialzi,  
-E darò fuoco alle sue città,  
-E saranno bruciate.
+Li farò scendere come agnelli al macello,  
+come montoni insieme ai capri.
 
 ## Geremia 51:41
 
-“‘“Porterò vendetta;  
-Non mostrerò misericordia;  
-E i loro stessi occhi avranno uno sguardo satanico all'esecuzione.’”
+Come è stata presa Sheshak!  
+Il vanto di tutta la terra è stato conquistato.  
+Che orrore è diventata Babilonia tra le nazioni!
 
 ## Geremia 51:42
 
-“‘Schieratevi contro Babilonia da ogni lato,  
-Tutti coloro che tendono l'arco, tirate su di lei;  
-Non risparmiate le vostre frecce!  
-Perché ha peccato contro il Signore.
+Il mare è salito su Babilonia;  
+è sommersa da onde tumultuose.
 
 ## Geremia 51:43
 
-“‘Ecco, il Signore porta su di lei coloro che si levano come il vento del nord;  
-E la scacceranno come la tempesta.
+Le sue città sono diventate una desolazione, una terra secca e arida, una terra dove nessuno abita,  
+dove non passa nessun figlio d'uomo.
 
 ## Geremia 51:44
 
-Le alte porte e le sbarre di bronzo saranno frantumate!  
-Il re e i principi siederanno lì nella vergogna;  
-Si chiuderanno dentro e scaleranno le mura,  
-Ma accenderò un fuoco nei loro menti,  
-E li consumerà.”
+Punirò Bel in Babilonia.  
+Gli farò vomitare ciò che ha inghiottito.  
+Le nazioni non affluiranno più a lui;  
+perfino le mura di Babilonia cadranno.
 
 ## Geremia 51:45
 
-“‘“Uscite dal suo mezzo, popolo mio!  
-Lasciate che ognuno salvi la sua vita dall'ira feroce del Signore.
+Uscite da lei, popolo Mio!  
+Salvate ciascuno la propria vita dall'ira ardente del Signore.
 
 ## Geremia 51:46
 
-“‘Inclinate il vostro orecchio e venite a me;  
-Ascoltate, e la vostra vita sarà preservata.
+Non si scoraggi il vostro cuore e non abbiate paura quando si sentiranno voci nel paese;  
+perché un anno verrà una voce, e l'anno dopo un'altra, di violenza nel paese e di sovrano contro sovrano.
 
 ## Geremia 51:47
 
-Ecco, sto per suscitare e portare contro Babilonia  
-Un'assemblea di grandi nazioni dalla terra del nord—
+Perciò, ecco, vengono i giorni in cui punirò gli idoli di Babilonia.  
+Tutta la sua terra sarà coperta di vergogna, e tutti i suoi uccisi giaceranno in mezzo a lei.
 
 ## Geremia 51:48
 
-Porranno il loro campo contro di lei;  
-Avranno mura e rampe, e tireranno su di lei con frecce da terra.
+Allora il cielo e la terra e tutto ciò che contengono esulteranno su Babilonia, perché da nord verranno contro di lei i distruttori,”  
+dice il Signore.
 
 ## Geremia 51:49
 
-Alzeranno una rampa d'assedio,  
-Costruiranno un muro,  
-Entreranno attraverso le sue porte,  
-Come uomini che irrompono in una città.
+“Babilonia deve cadere a causa degli uccisi d'Israele,  
+come per causa di Babilonia sono caduti gli uccisi di tutta la terra.
 
 ## Geremia 51:50
 
-Ma saranno catturati, la loro freccia non sarà ritirata,  
-E la corda dell'arco sarà spezzata,  
-Perché il Signore è un Dio di ricompensa;  
-Ripagherà in pieno.
+Voi che siete scampati alla spada, andate, non fermatevi!  
+Da lontano ricordatevi del Signore,  
+e Gerusalemme vi torni alla mente.”
 
 ## Geremia 51:51
 
-“‘Ecco, sto suscitando contro di loro  
-I Medi, che non hanno riguardo per l'argento;  
-Quanto all'oro, non si deliziano in esso.
+“Siamo pieni di vergogna perché abbiamo udito l'oltraggio;  
+il disonore ci ha coperto il volto,  
+perché degli stranieri sono entrati nei luoghi santi della casa del Signore.”
 
 ## Geremia 51:52
 
-I loro archi macelleranno i giovani;  
-Non avranno pietà del frutto del grembo;  
-Il loro occhio non avrà pietà dei bambini.
+“Perciò, ecco, vengono i giorni,”  
+dice il Signore, “in cui punirò i suoi idoli,  
+e in tutta la sua terra gemeranno i feriti.
 
 ## Geremia 51:53
 
-“‘E Babilonia diventerà un cumulo nel deserto,  
-Una terra asciutta e un deserto,  
-Una terra in cui nessun uomo vive o passa attraverso.
+Anche se Babilonia salisse fino al cielo e rendesse inaccessibile la sua alta fortezza,  
+i distruttori che Io manderò verranno contro di lei,”  
+dice il Signore.
 
 ## Geremia 51:54
 
-“‘Ripagherò Babilonia e tutti gli abitanti di Caldea  
-Per tutto il male che hanno fatto in Sion davanti ai vostri occhi,’  
-Dichiara il Signore.
+“Un grido sale da Babilonia,  
+il fragore di una grande rovina dalla terra dei Caldei!
 
 ## Geremia 51:55
 
-Voi che siete sfuggiti alla spada dei Caldei,  
-Salpate via per abitarli,  
-E seppellite nella terra il vostro abito,  
-Nascondetelo dalla faccia dell'oppressore.
+Perché il Signore distrugge Babilonia;  
+farà tacere la sua voce potente.  
+Le onde ruggiranno come grandi acque;  
+risuonerà il tumulto delle loro voci.
 
 ## Geremia 51:56
 
-Perché il Signore ha fissato un giorno  
-Di vendetta—Egli ha indignazione su Babilonia;  
-E la forza dei suoi uccisi cadrà nel suo mezzo.
+Perché un distruttore viene contro di lei, contro Babilonia.  
+I suoi guerrieri saranno catturati e i loro archi spezzati,  
+perché il Signore è un Dio che retribuisce; Egli ripagherà in pieno.
 
 ## Geremia 51:57
 
-E tutta la terra tremerà al suono della sua caduta,  
-Al suono di un grido, al suono di un ruggito;  
-“Perché la sua voce ha suonato come il mare;  
-Perché ha parlato come il drago,  
-Lanciando minacce, alzando fieramente la sua voce.
+Ubriacherò i suoi capi e i suoi saggi,  
+insieme ai suoi governatori, ai funzionari  
+e ai guerrieri.  
+Poi si addormenteranno per sempre e non si sveglieranno più,”  
+dice il Re,  
+il cui nome è il Signore degli eserciti.
 
 ## Geremia 51:58
 
-Pertanto i morti del Signore cadranno in quel giorno  
-Da un capo all'altro della terra;  
-Non saranno lamentati,  
-Né raccolti, Né sepolti;  
-Saranno letame sulla terra.
+Così dice il Signore degli eserciti: “Le spesse mura di Babilonia saranno rase al suolo,  
+e le sue alte porte consumate dal fuoco.  
+Così i popoli avranno faticato per nulla;  
+le nazioni si sfiniranno per alimentare le fiamme.”
 
 ## Geremia 51:59
 
-“Inoltre, la parola che il profeta Geremia comandò a Seraia figlio di Neria, figlio di Mahseia, quando andò con Sedecia re di Giuda a Babilonia nel quarto anno del suo regno fu:
+Questo è l'ordine che il profeta Geremia diede a Seraia, figlio di Neria, figlio di Mahseia, capo degli alloggiamenti, quando andò a Babilonia con Sedecia, re di Giuda, nel quarto anno del regno di Sedecia.
 
 ## Geremia 51:60
 
-Perché così disse il Signore a Geremia: ‘Prendi un grande rotolo e scrivi su di esso tutte le parole che ho pronunciato contro Babilonia e contro tutte le nazioni, dal giorno in cui ho parlato per la prima volta riguardo a loro, fino a questo giorno.’
+Geremia aveva scritto in un unico rotolo tutta la sventura che sarebbe venuta su Babilonia, tutte queste parole scritte riguardo a Babilonia.
 
 ## Geremia 51:61
 
-Inoltre, lega una pietra ad esso e gettalo nel fiume Eufrate,
+E Geremia disse a Seraia: “Quando arriverai a Babilonia, abbi cura di leggere ad alta voce tutte queste parole,
 
 ## Geremia 51:62
 
-e di', “Così Babilonia affonderà e non si rialzerà più, a causa del disastro che sto portando su di lei.  
-E se ti chiedono, ‘Perché hai fatto così?’ allora dirai loro, ‘Perché il Signore ha parlato e promesso di fare queste cose.’
+e di': ‘Signore, Tu hai promesso di sterminare questo luogo, così che non vi rimanga nessuno, né uomo né animale.  
+Sì, sarà una desolazione per sempre.’
 
 ## Geremia 51:63
 
-“E quando avrai finito di leggere questo rotolo, lega una pietra ad esso e gettalo nel fiume Eufrate,
+Quando avrai finito di leggere questo rotolo, legaci una pietra e gettalo nel fiume Eufrate,
 
 ## Geremia 51:64
 
-e di', ‘Così Babilonia affonderà e non si rialzerà più  
-A causa del disastro che sto portando su di lei,’”
-
-Dichiara il Signore.
+e di': ‘Così affonderà Babilonia e non risorgerà più, a causa della sventura che farò venire su di lei.  
+E il suo popolo si stancherà.’”  
+Qui finiscono le parole di Geremia.

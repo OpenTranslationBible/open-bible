@@ -26,7 +26,7 @@ Allora Davide si alzò e tagliò di nascosto l'orlo del mantello di Saul.
 
 ## 1 Samuele 24:5
 
-Ma in seguito, Davide non provò gioia  
+Ma in seguito, Davide sentì rimorso nel cuore  
 per aver tagliato l'orlo del mantello di Saul.
 
 ## 1 Samuele 24:6

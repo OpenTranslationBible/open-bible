@@ -2,7 +2,7 @@
 
 ## Ezechiele 39:1
 
-“E tu, figlio d'uomo, profetizza contro Gog e di': ‘Così dice il Signore Sovrano: Ecco, io sono contro di te, Gog, principe capo di Mescek e Tubal.
+“E tu, figlio d'uomo, profetizza contro Gog e di': ‘Così dice il Signore Sovrano: Ecco, io sono contro di te, Gog, principe capo di Meshek e Tubal.
 
 ## Ezechiele 39:2
 

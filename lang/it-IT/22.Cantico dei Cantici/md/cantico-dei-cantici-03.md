@@ -10,7 +10,7 @@ L'ho cercato ma non l'ho trovato.
 
 Devo alzarmi ora e andare per la città;  
 Nelle strade e nelle piazze.  
-Devo cercare colui che la mia anima ama.”  
+Devo cercare colui che la mia anima ama.  
 L'ho cercato ma non l'ho trovato.
 
 ## Cantico dei Cantici 3:3

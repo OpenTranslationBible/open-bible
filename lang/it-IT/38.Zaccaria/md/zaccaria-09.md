@@ -2,10 +2,10 @@
 
 ## Zaccaria 9:1
 
-Il messaggio
+Il messaggio della parola del Signore è diretto verso la terra di Hadrach,
 
-> La parola del Signore è diretta verso la terra di Hadrach, con Damasco come suo luogo di riposo—  
-> Perché gli occhi dell'umanità, specialmente tutte le tribù d'Israele, sono sul Signore—
+> con Damasco come suo luogo di riposo—perché gli occhi dell'umanità,  
+> e specialmente di tutte le tribù d'Israele, sono rivolti al Signore—
 
 ## Zaccaria 9:2
 

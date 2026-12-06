@@ -70,9 +70,8 @@ Poiché è tempo che il giudizio cominci dalla casa di Dio; e se inizia prima da
 
 ## 1 Pietro 4:18
 
-E
+E se il giusto è salvato a stento,
 
-> se il giusto è salvato a stento,
 > che ne sarà dell'empio e del peccatore?
 
 ## 1 Pietro 4:19

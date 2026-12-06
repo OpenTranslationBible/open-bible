@@ -53,10 +53,7 @@
 
 ## Salmo 88:9
 
-> Il mio occhio si è consumato a causa della miseria;
-
----
-
+> Il mio occhio si è consumato a causa della miseria;  
 > Ti ho invocato ogni giorno, Signore;  
 > Ho steso le mie mani verso di Te.
 

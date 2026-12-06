@@ -90,8 +90,8 @@ Non prenderanno tutti questi una canzone di scherno contro di lui,
 ## Abacuc 2:14
 
 > Poiché la terra sarà piena  
-> Della conoscenza della gloria del Signore,  
-> Come le acque coprono il mare.
+> della conoscenza della gloria del Signore,  
+> come le acque coprono il mare.
 
 ## Abacuc 2:15
 
