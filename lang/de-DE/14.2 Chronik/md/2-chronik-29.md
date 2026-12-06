@@ -193,10 +193,7 @@ Denn die Leviten waren gewissenhafter, sich zu weihen als die Priester.
 
 ## 2 Chronik 29:35
 
-Es gab auch viele Brandopfer mit dem Fett der Friedensopfer und mit den Trankopfern für die Brandopfer.
-
----
-
+Es gab auch viele Brandopfer mit dem Fett der Friedensopfer und mit den Trankopfern für die Brandopfer.  
 So wurde der Dienst im Haus des Herrn wiederhergestellt.
 
 ## 2 Chronik 29:36

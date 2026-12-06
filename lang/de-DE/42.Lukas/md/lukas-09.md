@@ -238,11 +238,11 @@ Als die Jünger Jakobus und Johannes das sahen, fragten sie: „Herr, willst du,
 
 ## Lukas 9:55
 
-Aber Jesus wandte sich zu ihnen um und wies sie zurecht.
+Aber Jesus wandte sich zu ihnen um und wies sie zurecht [und sagte: „Ihr wisst nicht, welchen Geistes ihr seid.“].
 
 ## Lukas 9:56
 
-Dann zogen er und seine Jünger in ein anderes Dorf weiter.
+[Denn der Menschensohn ist nicht gekommen, Leben zu vernichten, sondern zu retten.] Dann zogen er und seine Jünger in ein anderes Dorf weiter.
 
 ---
 

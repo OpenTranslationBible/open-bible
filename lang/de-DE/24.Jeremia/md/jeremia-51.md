@@ -2,388 +2,350 @@
 
 ## Jeremia 51:1
 
-„Dies ist die Botschaft des Herrn über Babylon, über das Land der Babylonier, durch den Propheten Jeremia:
+So spricht der Herr: „Siehe, ich erwecke gegen Babylon und gegen die Bewohner von Leb-Kamai den Geist eines Verderbers.
 
 ## Jeremia 51:2
 
-„‚Verkündet und proklamiert unter den Nationen, erhebt ein Banner; verkündet es und verbergt es nicht, sagt: „Babylon ist erobert worden, Bel ist beschämt, Marduk ist zerschmettert; ihre Bilder sind beschämt, ihre Götzen sind zerschmettert.“
+Ich sende Fremde nach Babylon, die sollen sie worfeln und ihr Land leer machen; denn am Tag ihres Unheils werden sie von allen Seiten über sie kommen.
 
 ## Jeremia 51:3
 
-Denn eine Nation aus dem Norden ist gegen sie heraufgezogen; sie wird ihr Land zur Verwüstung machen, eine prahlerische Horde; ihre Bewohner werden vertrieben, sowohl Mensch als auch Tier.
+Der Schütze soll seinen Bogen nicht spannen und seinen Panzer nicht anlegen. Schont ihre jungen Männer nicht; weiht ihr ganzes Heer dem Untergang!
 
 ## Jeremia 51:4
 
-„‚In jenen Tagen und zu jener Zeit‘, erklärt der Herr, ‚werden die Geräusche von raschelnden Flügeln im Land der Babylonier zu hören sein, denn ich bringe Zerstörung über sie aus dem Land des Nordens.
+Erschlagen werden sie fallen im Land der Chaldäer und durchbohrt auf ihren Straßen.
 
 ## Jeremia 51:5
 
-„Zu Babylon, dem Bewohner, zum Land der Chaldäer, dessen frühere Herrlichkeit vergangen ist—  
-Sprecht und sagt: „Die jungen Männer werden auf den Straßen niedergeschlagen, und ihre Kleider bleiben in Schande zurück.
+Denn Israel und Juda sind von ihrem Gott, dem Herrn der Heerscharen, nicht verlassen,  
+obwohl ihr Land voll Schuld ist vor dem Heiligen Israels.“
 
 ## Jeremia 51:6
 
-„‚Bereitet euch auf den Krieg gegen sie vor!  
-Lasst alle, die den Pflug führen, umkehren und in voller Rüstung vorbeiziehen.
+Flieht aus Babylon! Rettet euer Leben!  
+Geht nicht zugrunde in ihrer Strafe. Denn dies ist die Zeit der Rache des Herrn; er zahlt ihr heim, was sie verdient hat.
 
 ## Jeremia 51:7
 
-„‚Warum zieht ihr die feinsten Kleider an, um euch zu unterscheiden?  
-Ihr, die ihr den Bogen führt, setzt euren Helm auf!  
-Schont das Schwert nicht; haltet keine Pfeile zurück!  
-Eine Nation kommt aus dem Norden,  
-Und ein großer König wird aus den entlegensten Teilen der Erde aufsteigen.
+Babylon war ein goldener Becher in der Hand des Herrn,  
+der die ganze Erde trunken machte.  
+Die Nationen tranken von ihrem Wein;  
+darum sind die Nationen von Sinnen.
 
 ## Jeremia 51:8
 
-Er hat die Zelte seines Kommandos aufgeschlagen,  
-Seine Versammlungsplätze bedeckt,  
-Er ist zu ihr hinaufgezogen, und ihre jungen Männer sind in ihren Straßen gefallen.
+Plötzlich ist Babylon gefallen und zerschmettert.  
+Heult über sie;  
+holt Balsam für ihren Schmerz; vielleicht kann sie geheilt werden.
 
 ## Jeremia 51:9
 
-„‚O Bogen der Mächtigen wird zerbrochen, und die Fliehenden werden verwundet gehen;  
-Denn der Herr hat ein Urteil gegen Babylon erdacht,  
-Um das Land der Chaldäer zu zerstören;  
-Und das Land wird zu einem Gegenstand der Verwüstung werden, ohne Bewohner.“
+„Wir wollten Babylon heilen, aber sie war nicht zu heilen.  
+Verlasst sie! Lasst uns ein jeder in sein Land ziehen,  
+denn ihr Gericht reicht bis an den Himmel und steigt bis zu den Wolken.“
 
 ## Jeremia 51:10
 
-O ihr, die ihr an vielen Wassern wohnt, reich an Schätzen, euer Ende ist gekommen,  
-Das Maß eurer Zerstörung.
+„Der Herr hat unsere Gerechtigkeit ans Licht gebracht; kommt,  
+lasst uns in Zion erzählen, was der Herr, unser Gott, getan hat.“
 
 ## Jeremia 51:11
 
-„‚Der Herr der Heerscharen hat bei sich selbst geschworen:  
-„Wahrlich, ich werde euch mit Menschen füllen wie mit Heuschrecken,  
-Und mit einer solchen Menge von Menschen, dass ihr Lärm euch erstaunen wird.
+Schärft die Pfeile! Füllt die Köcher!  
+Der Herr hat den Geist der Könige der Meder erweckt,  
+denn sein Plan ist gegen Babylon gerichtet, sie zu verderben; denn das ist die Rache des Herrn, die Rache für seinen Tempel.
 
 ## Jeremia 51:12
 
-Ihr werdet essen, satt werden und den Herrn, euren Gott, preisen,  
-Weil er euch das Verlangen eures Herzens gegeben hat.“  
-Er erweitert euer Gebiet,  
-Und gibt euch Freiheit zur Ehre eures Namens.
+Erhebt ein Banner gegen die Mauern Babylons; verstärkt die Wache;  
+stellt Wächter auf; legt einen Hinterhalt.  
+Denn der Herr hat erdacht und auch ausgeführt, was er gegen die Bewohner Babylons geredet hat.
 
 ## Jeremia 51:13
 
-„‚Denn der Herr sagt,  
-„Siehe, ich werde eure Sache verteidigen  
-Und Rache für euch nehmen.  
-Ich werde ihr Meer austrocknen und ihre Quellen trockenlegen.
+Die du an vielen Wassern wohnst,  
+reich an Schätzen,  
+dein Ende ist gekommen;  
+der Faden deines Lebens ist abgeschnitten.
 
 ## Jeremia 51:14
 
-„‚Und Babylon wird zu einem Haufen, einem Wohnort für Schakale, einer Verwüstung.
+Der Herr der Heerscharen hat bei sich selbst geschworen: „Fürwahr, ich will dich mit Menschen füllen wie mit Heuschrecken, und sie sollen über dich jubeln.“
 
 ## Jeremia 51:15
 
-Wie Dörfer, die nicht bewohnt sind, ein trockenes Land und eine Wüste.
+Er ist es, der durch seine Kraft die Erde gemacht hat. Er hat den Erdkreis durch seine Weisheit gegründet und durch seine Einsicht den Himmel ausgespannt.
 
 ## Jeremia 51:16
 
-„‚Ich werde aus ihr diejenigen vertreiben, die sich an ihrer Stärke erfreuen,  
-Und ihre Völker werden mit Torheit belastet sein;  
-Ihre Beamten und ihre Weisen werden zu Narren.
+Wenn er spricht, braust das Wasser am Himmel,  
+und er lässt die Wolken vom Ende der Erde aufsteigen.  
+Er sendet Blitze mit dem Regen und lässt den Wind aus seinen Kammern hervorgehen.
 
 ## Jeremia 51:17
 
-Dann werde ich Fremde über sie setzen,  
-Und die Bösen werden in ihrer Mitte sein;  
-Ich werde ihr Übel beenden,  
-Und der Klang ihrer Lieder wird nicht mehr gehört werden.
+Jeder Mensch ist töricht,  
+ohne Erkenntnis; jeder Goldschmied wird zuschanden mit seinen Götzen,  
+denn seine Bilder sind Trug,  
+und es ist kein Atem in ihnen.
 
 ## Jeremia 51:18
 
-Ich werde Babylon zu einem Besitz für den Igel machen,  
-Und Wasserbecken,  
-Ich werde sie mit dem Besen der Zerstörung fegen‘,  
-Sagt der Herr der Heerscharen.
+Sie sind nichtig, ein Gespött;  
+zur Zeit ihrer Heimsuchung  
+gehen sie zugrunde.
 
 ## Jeremia 51:19
 
-„‚Das Meer ist über Babylon gekommen;  
-Sie ist mit seinen tosenden Wellen bedeckt worden.
+Nicht wie diese ist der Anteil Jakobs; denn er ist der Schöpfer aller Dinge,  
+auch des Stammes seines Erbteils; Herr der Heerscharen ist sein Name.
 
 ## Jeremia 51:20
 
-„‚„Geht aus ihrer Mitte hinaus, mein Volk!  
-Und jeder rette sein Leben vor dem heftigen Zorn des Herrn.
+„Du bist mein Kriegshammer, meine Waffe für den Kampf.  
+Mit dir zerschmettere ich Nationen; mit dir stürze ich Königreiche ins Verderben.
 
 ## Jeremia 51:21
 
-„‚Erhebt ein Banner auf den Mauern Babylons!  
-Verstärkt die Wache,  
-Platziert den Ausguck,  
-Sendet die Botschafter,  
-Haltet nicht an!  
-Rückt die Pferde vor,  
-Besteigt die Rösser!  
-Versammelt die Mächtigen!
+Mit dir zerschmettere ich Ross und Reiter;  
+mit dir zerschmettere ich Wagen und Wagenlenker.
 
 ## Jeremia 51:22
 
-„‚Sendet die Bogenschützen aus!  
-Beeilt euch und stellt euch ringsum gegen sie auf;  
-Lasst keinen entkommen!  
-Vergeltet ihr gemäß ihrer Arbeit;  
-Tut ihr genau das, was sie getan hat.
+Mit dir zerschmettere ich Mann und Frau;  
+mit dir zerschmettere ich Greis und Knaben;  
+mit dir zerschmettere ich den jungen Mann und die junge Frau.
 
 ## Jeremia 51:23
 
-„‚Schneidet den Atem ihres ausgestreckten Arms ab;  
-Lasst den Herrn ihre Missetat auf sie zurückführen.
+Mit dir zerschmettere ich den Hirten und seine Herde; mit dir zerschmettere ich den Bauern und seine Ochsen;  
+mit dir zerschmettere ich Statthalter und Vorsteher.
 
 ## Jeremia 51:24
 
-„‚Ich werde ihre Söhne und Töchter zerstreuen  
-Zu den Völkern aller Viertel;  
-Ich werde Babylon geben  
-Eine Plage des Herzens, der Schmerzen und der Klagen.
+Vor euren Augen will ich Babylon und allen Bewohnern Chaldäas all das Böse vergelten, das sie in Zion getan haben“,  
+spricht der Herr.
 
 ## Jeremia 51:25
 
-„‚Ich bin gegen dich, du zerstörender Berg,  
-Der die ganze Erde zerstört‘, sagt der Herr;  
-„Und ich werde meine Hand gegen dich ausstrecken,  
-Und dich von den Klippen herunterrollen,  
-Und werde dich zu einem verbrannten Berg machen.
+„Siehe, ich bin gegen dich, du verderbenbringender Berg,  
+der du die ganze Erde verwüstest,  
+spricht der Herr. Ich strecke meine Hand gegen dich aus;  
+ich wälze dich von den Felsen hinab und mache dich zu einem ausgebrannten Berg.
 
 ## Jeremia 51:26
 
-Dann wird kein Stein von dir genommen werden  
-Für ein Denkmal,  
-Noch wirst du wieder aufgerichtet werden,  
-Denn ich werde Babylon zu einer Verwüstung für immer machen.“
+Man wird von dir keinen Eckstein und keinen Grundstein nehmen,  
+denn du sollst für immer eine Wüste sein“,  
+spricht der Herr.
 
 ## Jeremia 51:27
 
 „Erhebt ein Banner im Land!  
-Blast die Trompete unter den Völkern!  
-Bereitet die Nationen auf den Kampf gegen sie vor!  
-Ruft gegen sie die Königreiche, die Aramäer, die Gebaliter,  
-Die Ammoniter und die Moabiter, gegen sie,  
-Das Volk von whobbeth und Thammuz,  
-Gegen sie, die Nationen von allen Enden des Landes.
+Blast das Widderhorn unter den Nationen! Bereitet die Nationen gegen sie zu.  
+Ruft die Königreiche Ararat, Minni und Aschkenas gegen sie herbei.  
+Setzt einen Hauptmann gegen sie ein;  
+lasst Pferde heranrücken wie wimmelnde Heuschrecken.
 
 ## Jeremia 51:28
 
-„‚Ja, versammelt gegen sie die Königreiche von Ararat, Minni und Aschkenas;  
-Bestellt Bogenschützen gegen sie;  
-Gebt den Befehl, sie zu zerstören!  
-Sendet die Pferde, setzt sie in Bewegung!  
-Geht hinauf, Krieger, und umhüllt euch mit eurer Schande!
+Bereitet die Nationen zum Kampf gegen sie: die Könige der Meder,  
+ihre Statthalter und alle ihre Vorsteher  
+und alle Länder ihrer Herrschaft.
 
 ## Jeremia 51:29
 
-„‚Der Herr hat einen Geist der Könige der Meder erweckt;  
-Aus einem fernen Land sind sie gekommen, und ich werde sie gegen sie bewegen;  
-Niemand wird Silber beachten, noch Freude an Gold haben.
+Die Erde bebt und windet sich, denn die Pläne des Herrn gegen Babylon stehen fest: das Land Babylon zur Wüste zu machen,  
+ohne Bewohner.
 
 ## Jeremia 51:30
 
-Ihre Bögen werden die jungen Männer schlachten;  
-Sie werden keine Gnade mit der Frucht des Leibes haben;  
-Ihr Auge wird keine Kinder verschonen.
+Die Helden Babylons haben aufgehört zu kämpfen; sie sitzen in ihren Festungen.  
+Ihre Kraft ist versiegt; sie sind wie Frauen geworden. Babylons Häuser sind in Brand gesteckt, die Riegel ihrer Tore zerbrochen.
 
 ## Jeremia 51:31
 
-„‚Und Babylon wird zu einem Haufen im verwüsteten Land,  
-Eine Beute und ein Dilemma für die Nationen.
+Ein Läufer rennt dem anderen entgegen und ein Bote dem anderen,  
+um dem König von Babylon zu melden, dass seine Stadt von einem Ende bis zum anderen eingenommen ist.
 
 ## Jeremia 51:32
 
-Das Meer ist über Babylon gekommen;  
-Sie ist mit seinen tosenden Wellen bedeckt.
+Die Furten sind besetzt,  
+die Sümpfe in Brand gesteckt, und die Kriegsleute sind voller Schrecken.“
 
 ## Jeremia 51:33
 
-„‚Ihre Städte sind zu einer Verwüstung geworden,  
-Ein trockenes Land und eine Wüste, ein Land, in dem niemand wohnt,  
-Noch zieht jemand von der Menschheit hindurch.
+Denn so spricht der Herr der Heerscharen, der Gott Israels:  
+„Die Tochter Babylon ist wie eine Tenne zur Zeit, da man sie stampft.  
+Nur noch eine kleine Weile, dann kommt die Zeit ihrer Ernte.“
 
 ## Jeremia 51:34
 
-„‚Und ich werde Bel in Babylon bestrafen,  
-Und ich werde das geschnitzte Bild von Marduk herausbringen, und die Götzenpriester,  
-Zusammen mit denen, die sie zur gleichen Zeit anbeten,  
-Damit sie zu Torheit und einer gefangenen Beute werden.
+„Nebukadnezar, der König von Babylon, hat mich gefressen;  
+er hat mich zermalmt. Er hat mich beiseitegestellt wie ein leeres Gefäß;  
+er hat mich verschlungen wie ein Ungeheuer;  
+er hat seinen Bauch mit meinen Leckerbissen gefüllt und mich ausgespien.
 
 ## Jeremia 51:35
 
-„‚O ihr, die ihr an vielen Wassern wohnt, reich an Schätzen,  
-Euer Ende ist gekommen, das Maß eurer Zerstörung.
+Die Gewalt, die mir und meinem Fleisch angetan wurde, komme über Babylon“, spricht die Bewohnerin Zions.  
+„Mein Blut komme über die Bewohner Chaldäas“, spricht Jerusalem.
 
 ## Jeremia 51:36
 
-„‚Der Herr hat gesprochen:  
-„Wahrlich, ich werde euch mit Menschen füllen  
-Wie mit Heuschrecken, und sie werden einen Schlachtruf erheben  
-Gegen euch.
+Darum spricht der Herr:  
+„Siehe, ich will deine Sache führen und für dich Rache nehmen;  
+ich will ihr Meer austrocknen und ihre Quellen versiegen lassen.
 
 ## Jeremia 51:37
 
-„‚Sie werden einen Ruf gegen euch erheben,  
-Wie einer, der einen drohenden Schlachtruf auf den Bergen erhebt;  
-Denn der Herr hat euch genommen  
-Und euch mit dem Klang seines Pfeils beunruhigt.
+Babylon wird zum Trümmerhaufen werden,  
+zur Behausung für Schakale,  
+zum Entsetzen und zum Gespött,  
+ohne Bewohner.
 
 ## Jeremia 51:38
 
-„‚Aber ihre jungen Männer werden in ihren Straßen fallen,  
-Und alle ihre Krieger werden an jenem Tag zerstört werden‘,  
-Erklärt der Herr.
+Sie brüllen allesamt wie junge Löwen;  
+sie knurren wie Löwenjunge.
 
 ## Jeremia 51:39
 
-„‚Siehe, ich bin gegen dich, du Überhebliche‘,  
-Erklärt der Herr, Gott der Heerscharen,  
-„Denn dein Tag ist gekommen, die Zeit, in der ich dich bestrafen werde.
+Wenn sie erhitzt sind, richte ich ihnen ein Gelage an  
+und mache sie trunken, damit sie ausgelassen werden;  
+dann sollen sie zu ewigem Schlaf einschlafen und nie mehr erwachen, spricht der Herr.
 
 ## Jeremia 51:40
 
-Die Überheblichen werden stolpern und fallen  
-Ohne dass jemand sie aufrichtet,  
-Und ich werde Feuer in ihre Städte setzen,  
-Und sie werden verbrannt werden.
+Ich führe sie hinab wie Lämmer zur Schlachtbank,  
+wie Widder samt Ziegenböcken.
 
 ## Jeremia 51:41
 
-„‚„Ich werde Rache bringen;  
-Ich werde keine Gnade zeigen;  
-Und ihre eigenen Augen werden satanischen Glanz bei der Hinrichtung haben.‘“
+Wie ist Scheschak eingenommen!  
+Der Ruhm der ganzen Erde ist erobert.  
+Welch ein Entsetzen ist Babylon unter den Nationen geworden!
 
 ## Jeremia 51:42
 
-„‚Stellt euch ringsum gegen Babylon auf,  
-Alle, die den Bogen spannen, schießt auf sie;  
-Schont eure Pfeile nicht!  
-Denn sie hat gegen den Herrn gesündigt.
+Das Meer ist über Babylon heraufgestiegen;  
+sie ist bedeckt von seinen tosenden Wellen.
 
 ## Jeremia 51:43
 
-„‚Siehe, der Herr bringt über sie diejenigen, die wie der Nordwind aufstehen;  
-Und sie werden sie wie ein Sturm vertreiben.
+Ihre Städte sind zur Wüste geworden, zu einem dürren und öden Land, einem Land, in dem niemand wohnt,  
+durch das kein Menschenkind zieht.
 
 ## Jeremia 51:44
 
-Hohe Tore und bronzene Riegel werden zerschmettert!  
-Der König und die Fürsten werden dort in Schande sitzen;  
-Sie werden sich einschließen und die Mauern erklimmen,  
-Aber ich werde ein Feuer in ihren Kinnbacken entzünden,  
-Und es wird sie verzehren.“
+Ich suche Bel in Babylon heim.  
+Ich lasse ihn ausspeien, was er verschlungen hat.  
+Die Nationen sollen nicht mehr zu ihm strömen;  
+auch die Mauer Babylons wird fallen.
 
 ## Jeremia 51:45
 
-„‚„Geht aus ihrer Mitte hinaus, mein Volk!  
-Lasst jeden sein Leben vor dem heftigen Zorn des Herrn retten.
+Zieht aus ihrer Mitte, mein Volk!  
+Rette ein jeder sein Leben vor dem glühenden Zorn des Herrn.
 
 ## Jeremia 51:46
 
-„‚Neigt euer Ohr und kommt zu mir;  
-Hört, und euer Leben wird bewahrt werden.
+Euer Herz verzage nicht, und fürchtet euch nicht vor dem Gerücht, das im Land gehört wird;  
+denn in einem Jahr kommt ein Gerücht und im nächsten Jahr wieder eines—von Gewalt im Land und von Herrscher gegen Herrscher.
 
 ## Jeremia 51:47
 
-Siehe, ich werde eine Versammlung großer Nationen aus dem Land des Nordens gegen Babylon erwecken und bringen—
+Darum siehe, es kommen Tage, da suche ich die Götzenbilder Babylons heim.  
+Ihr ganzes Land wird zuschanden werden, und alle ihre Erschlagenen werden in ihrer Mitte liegen.
 
 ## Jeremia 51:48
 
-Sie werden ihr Lager gegen sie aufschlagen;  
-Sie werden Mauer und Rampe haben und mit Pfeilen vom Boden auf sie schießen.
+Dann werden Himmel und Erde und alles, was darin ist, über Babylon jubeln, denn von Norden kommen die Verwüster über sie“, spricht der Herr.
 
 ## Jeremia 51:49
 
-Sie werden eine Belagerungsrampe errichten,  
-Sie werden eine Mauer bauen,  
-Sie werden durch ihre Tore hineingehen,  
-Wie Männer, die in eine Stadt einbrechen.
+„Babylon muss fallen um der Erschlagenen Israels willen,  
+so wie um Babylons willen die Erschlagenen der ganzen Erde gefallen sind.
 
 ## Jeremia 51:50
 
-Aber sie werden gefangen genommen, ihr Pfeil wird nicht zurückgeworfen,  
-Und die Bogensehne wird zerbrochen,  
-Denn der Herr ist ein Gott der Vergeltung;  
-Er wird voll zurückzahlen.
+Ihr, die ihr dem Schwert entronnen seid, zieht fort und bleibt nicht stehen!  
+Gedenkt des Herrn in der Ferne,  
+und Jerusalem komme euch in den Sinn.“
 
 ## Jeremia 51:51
 
-„‚Siehe, ich erwecke gegen sie  
-Die Meder, die kein Silber beachten;  
-Was Gold betrifft, so haben sie keine Freude daran.
+„Wir sind beschämt, denn wir haben Schmähung gehört;  
+Schmach hat unser Angesicht bedeckt,  
+denn Fremde sind in die Heiligtümer des Hauses des Herrn eingedrungen.“
 
 ## Jeremia 51:52
 
-Ihre Bögen werden die jungen Männer schlachten;  
-Sie werden keine Gnade mit der Frucht des Leibes haben;  
-Ihr Auge wird keine Kinder verschonen.
+„Darum siehe, es kommen Tage“,  
+spricht der Herr, „da suche ich ihre Götzenbilder heim,  
+und in ihrem ganzen Land werden die Verwundeten stöhnen.
 
 ## Jeremia 51:53
 
-„‚Und Babylon wird zu einem Haufen in der Wüste,  
-Ein trockenes Land und eine Wildnis,  
-Ein Land, in dem kein Mensch lebt oder hindurchgeht.
+Wenn Babylon auch zum Himmel emporstiege und ihre hohe Festung uneinnehmbar machte,  
+so würden doch die Verwüster, die ich sende, über sie kommen“, spricht der Herr.
 
 ## Jeremia 51:54
 
-„‚Ich werde Babylon und allen Bewohnern von Chaldäa  
-Vergeltung für all ihr Übel zahlen, das sie in Zion in eurem Anblick getan haben‘,  
-Erklärt der Herr.
+„Horch, ein Geschrei aus Babylon,  
+das Getöse großer Zerstörung aus dem Land der Chaldäer!
 
 ## Jeremia 51:55
 
-Ihr, die ihr dem Schwert der Chaldäer entkommen seid,  
-Segelt weg, um sie zu bewohnen,  
-Und vergrabt euer Gewand in der Erde,  
-Verbergt es vor dem Angesicht des Unterdrückers.
+Denn der Herr verwüstet Babylon;  
+er bringt ihre gewaltige Stimme zum Schweigen.  
+Die Wellen brausen wie große Wasser;  
+das Getöse ihrer Stimmen erschallt.
 
 ## Jeremia 51:56
 
-Denn der Herr hat einen Tag bestimmt  
-Der Rache—Er hat Empörung über Babylon;  
-Und die Macht ihrer Erschlagenen wird in ihrer Mitte fallen.
+Denn über sie, über Babylon, kommt ein Verwüster.  
+Ihre Helden werden gefangen, und ihre Bogen werden zerbrochen,  
+denn der Herr ist ein Gott der Vergeltung; er zahlt gewiss heim.
 
 ## Jeremia 51:57
 
-Und die ganze Erde wird bei dem Klang ihres Falls beben,  
-Beim Klang eines Schreis, beim Klang eines Gebrülls;  
-„Denn ihre Stimme hat wie das Meer geklungen;  
-Denn sie hat wie der Drache gesprochen,  
-Gegen Zion geschrien,  
-Drohungen ausgestoßen, ihre Stimme heftig erhoben.
+Ich mache ihre Fürsten und Weisen trunken,  
+samt ihren Statthaltern, Vorstehern und Helden.  
+Dann sollen sie zu ewigem Schlaf einschlafen und nicht mehr erwachen“, spricht der König,  
+dessen Name Herr der Heerscharen ist.
 
 ## Jeremia 51:58
 
-Deshalb werden die Erschlagenen des Herrn an jenem Tag fallen  
-Von einem Ende der Erde bis zum anderen;  
-Sie werden nicht beklagt,  
-Noch gesammelt, noch begraben;  
-Sie werden Dung auf dem Boden sein.
+So spricht der Herr der Heerscharen: „Die dicken Mauern Babylons werden geschleift,  
+und ihre hohen Tore werden im Feuer verbrannt.  
+So mühen sich die Völker umsonst ab;  
+die Nationen erschöpfen sich, um die Flammen zu nähren.“
 
 ## Jeremia 51:59
 
-„Darüber hinaus das Wort, das der Prophet Jeremia Seraia, dem Sohn Nerias, dem Sohn Mahseias, befahl, als er mit Zedekia, dem König von Juda, im vierten Jahr seiner Herrschaft nach Babylon ging:
+Dies ist das Wort, das der Prophet Jeremia dem Quartiermeister Seraja gab, dem Sohn Nerijas, des Sohnes Mahsejas, als er mit Zedekia, dem König von Juda, im vierten Jahr der Regierung Zedekias nach Babylon zog.
 
 ## Jeremia 51:60
 
-Denn so sprach der Herr zu Jeremia: ‚Nimm eine große Schriftrolle und schreibe darauf alle Worte, die ich gegen Babylon und gegen alle Nationen gesprochen habe, von dem Tag an, als ich zuerst über sie sprach, bis zu diesem Tag.‘
+Jeremia hatte all das Unheil, das über Babylon kommen sollte, auf eine einzige Schriftrolle geschrieben—all diese Worte, die über Babylon geschrieben sind.
 
 ## Jeremia 51:61
 
-Darüber hinaus binde einen Stein daran und wirf ihn in den Euphrat,
+Und Jeremia sagte zu Seraja: „Wenn du nach Babylon kommst, so sieh zu, dass du all diese Worte laut vorliest,
 
 ## Jeremia 51:62
 
-und sage: „So wird Babylon sinken und nicht wieder aufsteigen, wegen des Unglücks, das ich über sie bringe.  
-Und wenn sie dich fragen: ‚Warum hast du das getan?‘ dann sollst du ihnen sagen: ‚Weil der Herr gesprochen und versprochen hat, diese Dinge zu tun.‘
+und sprich: ‚Herr, du hast zugesagt, diesen Ort auszurotten, sodass niemand darin bleibt, weder Mensch noch Vieh.  
+Ja, er soll für immer wüst sein.‘
 
 ## Jeremia 51:63
 
-„Und wenn du diese Schriftrolle zu Ende gelesen hast, binde einen Stein daran und wirf sie in den Euphrat,
+Und wenn du diese Schriftrolle zu Ende gelesen hast, binde einen Stein daran und wirf sie in den Euphrat
 
 ## Jeremia 51:64
 
-und sage: ‚So wird Babylon sinken und nicht wieder aufsteigen  
-Wegen des Unglücks, das ich über sie bringe,‘“
-
-Erklärt der Herr.
+und sprich: ‚So soll Babylon versinken und nicht wieder aufkommen wegen des Unheils, das ich über sie bringe.  
+Und ihre Leute werden ermatten.‘“  
+Bis hierher reichen die Worte Jeremias.

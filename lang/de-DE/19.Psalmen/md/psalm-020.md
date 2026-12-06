@@ -29,10 +29,7 @@
 ## Psalm 20:5
 
 > Wir werden jubeln über deinen Sieg,  
-> Und im Namen unseres Gottes werden wir unsere Banner aufstellen.
-
----
-
+> Und im Namen unseres Gottes werden wir unsere Banner aufstellen.  
 > Möge der Herr all deine Bitten erfüllen.
 
 ---

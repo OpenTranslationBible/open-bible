@@ -7,9 +7,6 @@ An einem anderen Tag kamen die Söhne Gottes, um sich vor dem Herrn zu präsenti
 ## Hiob 2:2
 
 Und der Herr sprach zu Satan: „Woher kommst du?“
-
----
-
 Satan antwortete dem Herrn: „Vom Umherstreifen auf der Erde und vom Hin- und Hergehen auf ihr.“
 
 ---

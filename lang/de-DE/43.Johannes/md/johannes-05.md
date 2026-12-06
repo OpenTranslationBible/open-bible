@@ -14,7 +14,7 @@ In diesen Hallen lag eine Menge von Kranken, Blinden, Lahmen oder Gelähmten.
 
 ## Johannes 5:4
 
-[4]
+[Von Zeit zu Zeit stieg ein Engel in den Teich hinab und bewegte das Wasser; und wer nach der Bewegung des Wassers als Erster hineinstieg, wurde gesund, an welcher Krankheit er auch litt.]
 
 ## Johannes 5:5
 

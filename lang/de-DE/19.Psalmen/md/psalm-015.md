@@ -29,8 +29,5 @@
 ## Psalm 15:5
 
 > Er verleiht sein Geld nicht unfair,  
-> Noch nimmt er Bestechung gegen den Unschuldigen an.
-
----
-
+> Noch nimmt er Bestechung gegen den Unschuldigen an.  
 > Wer auf diese Weise lebt, wird standhaft bleiben.

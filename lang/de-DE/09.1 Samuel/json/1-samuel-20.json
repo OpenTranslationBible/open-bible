@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Jonathan sagte zu David: „Geh in Sicherheit, da wir im Namen des Herrn geschworen haben und sagten:",
-                "‚Der Herr wird zwischen mir und dir sein, und zwischen meinen Nachkommen und deinen Nachkommen für immer.‘“",
+                "‚Der Herr wird zwischen mir und dir sein, und zwischen meinen Nachkommen und deinen Nachkommen für immer.‘“"
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "So machte sich David auf den Weg und Jonathan ging in die Stadt."
             ]
         }

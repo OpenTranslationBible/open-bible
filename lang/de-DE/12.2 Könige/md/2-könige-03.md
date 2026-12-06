@@ -130,7 +130,7 @@ Nun zur Beute, Moab!“
 ## 2 Könige 3:24
 
 Aber als die Moabiter zum Lager Israels kamen, erhoben sich die Israeliten und schlugen sie nieder.  
-Sie flohen vor Israel, das sie verfolgte und niederschlug.
+Sie flohen vor Israel, das in ihr Land eindrang und sie schlug.
 
 ## 2 Könige 3:25
 

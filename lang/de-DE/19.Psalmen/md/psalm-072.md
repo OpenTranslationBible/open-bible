@@ -96,10 +96,7 @@
 ## Psalm 72:17
 
 > Sein Name bleibe ewiglich;  
-> Sein Name wachse, solange die Sonne scheint;
-
----
-
+> Sein Name wachse, solange die Sonne scheint;  
 > Und man segne sich in ihm;  
 > Alle Völker sollen ihn glücklich preisen.
 

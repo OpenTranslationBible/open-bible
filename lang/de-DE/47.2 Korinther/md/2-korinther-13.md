@@ -26,7 +26,7 @@ Aber ich erwarte, dass ihr erkennt, dass wir selbst die Prüfung nicht bestehen.
 
 ## 2 Korinther 13:7
 
-Nun beten wir zu Gott, dass ihr nichts Unrechtes tut; nicht damit wir bestehen erscheinen, sondern damit ihr das Richtige tut, auch wenn wir als Versager erscheinen mögen.
+Nun beten wir zu Gott, dass ihr nichts Unrechtes tut; nicht damit wir als bewährt erscheinen, sondern damit ihr das Richtige tut, auch wenn wir als Versager erscheinen mögen.
 
 ## 2 Korinther 13:8
 
@@ -46,12 +46,8 @@ Schließlich, Brüder und Schwestern, freut euch, strebt nach Wiederherstellung,
 
 ## 2 Korinther 13:12
 
-Grüßt einander herzlich mit einem heiligen Kuss.
+Grüßt einander herzlich mit einem heiligen Kuss. Alle Gläubigen senden euch ihre Grüße.
 
 ## 2 Korinther 13:13
-
-Alle Gläubigen senden euch ihre Grüße.
-
-## 2 Korinther 13:14
 
 Die Gnade unseres Herrn Jesus Christus, die Liebe Gottes und die Gemeinschaft des Heiligen Geistes sei mit euch allen, immerdar.

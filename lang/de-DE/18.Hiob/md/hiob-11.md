@@ -62,7 +62,7 @@ Zofar, der Naamatiter, antwortete:
 ## Hiob 11:12
 
 > Ein unvernünftiger Mensch wird Verständnis erlangen,
-> wenn ein Wildesel geboren wird als Mensch.
+> wenn das Füllen eines Wildesels als Mensch geboren wird.
 
 ---
 

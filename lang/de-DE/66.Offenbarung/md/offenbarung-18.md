@@ -131,7 +131,7 @@ Dann nahm ein mächtiger Engel einen Stein wie einen großen Mühlstein und warf
 > wird nie wieder in dir leuchten.
 > Die Stimme des Bräutigams und der Braut
 > wird nie wieder in dir gehört werden.
-> Deine Kaufleute waren die mächtigen Leute der Welt.
+> Denn deine Kaufleute waren die mächtigen Leute der Welt.
 > Durch deine Zauberei wurden alle Nationen verführt.
 
 ## Offenbarung 18:24

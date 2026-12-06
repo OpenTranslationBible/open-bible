@@ -56,7 +56,7 @@ Denn wer sich selbst erhöht, wird erniedrigt werden, und wer sich selbst ernied
 
 ## Matthäus 23:14
 
-[14]
+[„Wehe euch, Schriftgelehrte und Pharisäer, Heuchler! Ihr fresst die Häuser der Witwen und verrichtet zum Schein lange Gebete. Darum werdet ihr ein umso härteres Urteil empfangen.“]
 
 ## Matthäus 23:15
 

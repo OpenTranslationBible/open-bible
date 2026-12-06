@@ -151,7 +151,7 @@ Die Nachkommen von Elkana waren:
 
 Elkana:
 
-> Elkana, der zeugte, Zophai, der zeugte, Nahat,
+> Elkana, der zeugte, Zophai, der zeugte, Nahat, der zeugte,
 
 ## 1 Chronik 6:27
 
@@ -171,7 +171,7 @@ Die Nachkommen von Samuel waren:
 
 Die Söhne von Merari waren:
 
-> Machli, Libni, der zeugte, Schimi, der zeugte, Uzza,
+> Machli, Libni, der zeugte, Schimi, der zeugte, Uzza, der zeugte,
 
 ## 1 Chronik 6:30
 

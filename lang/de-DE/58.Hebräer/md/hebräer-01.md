@@ -75,7 +75,7 @@ Er sagt auch,
 
 ## Hebräer 1:13
 
-Zu welchem der Engel hat Gott jemals gesagt,
+Zu welchem der Engel hat Gott jemals gesagt:
 
 > „Setze Dich zu Meiner Rechten,
 > bis Ich Deine Feinde

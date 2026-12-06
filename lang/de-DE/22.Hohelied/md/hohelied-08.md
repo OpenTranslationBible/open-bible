@@ -33,9 +33,8 @@ Bis es ihr gefällt.
 ## Das Hohelied 8:5
 
 Wer ist diese, die aus der Wüste heraufkommt,  
-Lehnend an ihren Geliebten?”
-
-„Unter dem Apfelbaum weckte ich dich;  
+Lehnend an ihren Geliebten?  
+Unter dem Apfelbaum weckte ich dich;  
 Dort ging deine Mutter in Wehen mit dir,  
 Dort war sie in Wehen und gebar dich.
 

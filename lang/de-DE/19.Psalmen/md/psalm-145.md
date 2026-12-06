@@ -71,12 +71,9 @@
 ## Psalm 145:13
 
 > Dein Königreich ist ein ewiges Königreich,  
-> Und Deine Herrschaft währt durch alle Generationen.
-
----
-
+> Und Deine Herrschaft währt durch alle Generationen.  
 > Der Herr ist zuverlässig in all seinen Versprechen  
-> und treu in all seinem Tun
+> und treu in all seinem Tun.
 
 ## Psalm 145:14
 

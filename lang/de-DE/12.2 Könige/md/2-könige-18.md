@@ -119,7 +119,7 @@ Was ist das für ein Vertrauen, das du hast?
 
 ## 2 Könige 18:20
 
-Du sagst—aber es sind nur leere Worte—"Ich habe einen Plan und Stärke für den Krieg."  
+Du sagst – aber es sind nur leere Worte –: „Ich habe einen Plan und Stärke für den Krieg.“  
 Nun, auf wen hast du vertraut, dass du dich gegen mich aufgelehnt hast?
 
 ## 2 Könige 18:21
@@ -130,10 +130,10 @@ So ist der Pharao, der König von Ägypten, allen, die auf ihn vertrauen.
 
 ## 2 Könige 18:22
 
-Wenn ihr aber zu mir sagt: "Wir haben auf den Herrn, unseren Gott, vertraut,"  
+Wenn ihr aber zu mir sagt: „Wir haben auf den Herrn, unseren Gott, vertraut“,  
 ist es nicht der, dessen Höhen und Altäre Hiskia weggenommen hat,  
 und zu Juda und Jerusalem gesagt hat:  
-“Ihr sollt vor diesem Altar in Jerusalem anbeten”?
+„Ihr sollt vor diesem Altar in Jerusalem anbeten“?
 
 ## 2 Könige 18:23
 

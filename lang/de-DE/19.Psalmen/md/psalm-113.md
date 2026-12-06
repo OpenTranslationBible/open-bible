@@ -2,10 +2,7 @@
 
 ## Psalm 113:1
 
-> Lobt den Herrn!
-
----
-
+> Lobt den Herrn!  
 > Lobet, ihr Knechte des Herrn,  
 > Lobet den Namen des Herrn.
 

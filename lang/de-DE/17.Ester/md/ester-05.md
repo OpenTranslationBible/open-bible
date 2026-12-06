@@ -43,9 +43,6 @@ Haman verließ an diesem Tag freudig und mit frohem Herzen. Aber als er Mordecha
 ## Esther 5:10
 
 Dennoch hielt sich Haman zurück und ging nach Hause.
-
----
-
 Er rief seine Freunde und Zeresch, seine Frau, zusammen,
 
 ## Esther 5:11

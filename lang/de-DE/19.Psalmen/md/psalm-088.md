@@ -53,10 +53,7 @@
 
 ## Psalm 88:9
 
-> Mein Auge ist vor Elend verschmachtet;
-
----
-
+> Mein Auge ist vor Elend verschmachtet;  
 > Ich habe Dich jeden Tag angerufen, Herr;  
 > Ich habe meine Hände zu Dir ausgestreckt.
 

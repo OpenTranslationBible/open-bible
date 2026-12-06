@@ -209,5 +209,8 @@ und verneigte sich dreimal. Und sie küssten einander und weinten zusammen, aber
 ## 1. Samuel 20:42
 
 Jonathan sagte zu David: „Geh in Sicherheit, da wir im Namen des Herrn geschworen haben und sagten:  
-‚Der Herr wird zwischen mir und dir sein, und zwischen meinen Nachkommen und deinen Nachkommen für immer.‘“  
+‚Der Herr wird zwischen mir und dir sein, und zwischen meinen Nachkommen und deinen Nachkommen für immer.‘“
+
+## 1. Samuel 20:43
+
 So machte sich David auf den Weg und Jonathan ging in die Stadt.

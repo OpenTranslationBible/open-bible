@@ -182,10 +182,9 @@ Was Abischai, den Bruder Joabs, betrifft, so war er der Anführer der Dreißig.
 
 ## 1 Chronik 11:21
 
-Er war geehrt unter den Dreißig,
+Er wurde vor den Dreien doppelt geehrt und wurde ihr Anführer,
 
-> aber er erreichte nicht die Drei.  
-> Und David setzte ihn über seine Leibwache.
+> obwohl er nicht zu den Dreien gehörte.
 
 ---
 
