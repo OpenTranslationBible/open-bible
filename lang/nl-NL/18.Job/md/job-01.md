@@ -31,9 +31,6 @@ Op een dag kwamen de zonen van God om zich voor de Heer te presenteren, en Satan
 ## Job 1:7
 
 De Heer vroeg aan Satan: “Waar kom je vandaan?”
-
----
-
 Satan antwoordde de Heer: “Van het rondzwerven over de aarde en het heen en weer lopen daarop.”
 
 ## Job 1:8

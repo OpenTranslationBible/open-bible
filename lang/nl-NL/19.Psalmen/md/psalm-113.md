@@ -2,10 +2,7 @@
 
 ## Psalm 113:1
 
-> Prijs de Heer!
-
----
-
+> Prijs de Heer!  
 > Prijs, dienaren van de Heer,  
 > Prijs de naam van de Heer.
 

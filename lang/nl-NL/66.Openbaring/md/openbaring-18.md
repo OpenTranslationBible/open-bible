@@ -131,7 +131,7 @@ Toen nam een machtige engel een steen op als een grote molensteen en wierp die i
 > zal nooit meer in u schijnen.
 > De stem van de bruidegom en bruid
 > zal nooit meer in u gehoord worden.
-> Uw kooplieden waren de machtige mensen van de wereld.
+> Want uw kooplieden waren de machtige mensen van de wereld.
 > Door uw toverij werden alle naties misleid.
 
 ## Openbaring 18:24

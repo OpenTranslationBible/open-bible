@@ -10,18 +10,12 @@
 ## Psalm 101:2
 
 > Ik zal streven naar een pad van integriteit.  
-> Wanneer zult U mij bezoeken?
-
----
-
+> Wanneer zult U mij bezoeken?  
 > Ik zal met een oprecht hart wandelen in de zalen van mijn huis.
 
 ## Psalm 101:3
 
-> Ik zal niets waardeloos voor mijn ogen plaatsen;
-
----
-
+> Ik zal niets waardeloos voor mijn ogen plaatsen;  
 > Ik verafschuw de daden van hen die dwalen;  
 > Het zal niet aan mij kleven.
 

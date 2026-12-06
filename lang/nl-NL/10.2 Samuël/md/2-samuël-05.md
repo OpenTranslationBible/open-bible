@@ -114,7 +114,7 @@ En de Heer antwoordde David,
 
 Dus ging David naar Baäl-Perazim en versloeg hen daar;  
 en hij verklaarde,  
-"De Heer heeft doorgebroken voor mijn vijanden voor mij als een doorbraak van wateren."  
+"De Heer is vóór mij door mijn vijanden heengebroken als een doorbraak van wateren."  
 Daarom noemde hij die plaats Baäl-Perazim.
 
 ## 2 Samuël 5:21

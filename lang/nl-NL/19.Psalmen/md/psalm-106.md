@@ -2,10 +2,7 @@
 
 ## Psalm 106:1
 
-> Prijs de Heer!
-
----
-
+> Prijs de Heer!  
 > Dank de Heer, want Hij is goed;  
 > Want Zijn barmhartigheid is eeuwig.
 

@@ -56,7 +56,7 @@ Want wie zichzelf verheft, zal vernederd worden, en wie zichzelf vernedert, zal 
 
 ## Mattheüs 23:14
 
-[14]
+[“Wee u, schriftgeleerden en Farizeeën, huichelaars! U verslindt de huizen van weduwen en zegt voor de schijn lange gebeden. Daarom zult u veel zwaarder geoordeeld worden.”]
 
 ## Mattheüs 23:15
 

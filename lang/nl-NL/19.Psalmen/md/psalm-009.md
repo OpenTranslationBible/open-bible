@@ -93,9 +93,8 @@
 ## Psalm 9:16
 
 > De Heer heeft Zich geopenbaard; Hij heeft oordeel voltrokken.  
-> Een goddeloze is gevangen in het werk van zijn eigen handen.
-
-> Higgaion Selah
+> Een goddeloze is gevangen in het werk van zijn eigen handen.  
+> Higgaion. Sela
 
 ## Psalm 9:17
 
@@ -117,6 +116,5 @@
 ## Psalm 9:20
 
 > Boezem hen angst in, Heer;  
-> Laat de naties weten dat zij slechts mensen zijn.
-
-> Selah
+> Laat de naties weten dat zij slechts mensen zijn.  
+> Sela

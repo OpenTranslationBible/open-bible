@@ -14,7 +14,7 @@ In deze zuilengangen lag een menigte van zieken, blinden, kreupelen of verlamden
 
 ## Johannes 5:4
 
-[4]
+[Van tijd tot tijd daalde een engel af in het bad en bracht het water in beweging, en wie er als eerste in stapte nadat het water in beweging was gebracht, werd genezen van welke ziekte hij ook had.]
 
 ## Johannes 5:5
 

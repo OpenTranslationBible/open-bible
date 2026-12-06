@@ -8,8 +8,5 @@
 ## Psalm 117:2
 
 > Want Zijn goedheid jegens ons is immens,  
-> En de trouw van de Heer duurt voor eeuwig.
-
----
-
+> En de trouw van de Heer duurt voor eeuwig.  
 > Eer de Heer!

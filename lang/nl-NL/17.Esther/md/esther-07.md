@@ -39,9 +39,6 @@ Toen de koning terugkeerde uit de paleistuin naar de plaats van het banket, viel
 ## Esther 7:9
 
 Toen zei Harbona, een van de hovelingen die de koning bedienden: “Kijk, een galg van vijftig el hoog staat bij Hamans huis. Hij had die laten maken voor Mordechai, die de koning hielp.”
-
----
-
 De koning zei: “Hang hem eraan!”
 
 ## Esther 7:10

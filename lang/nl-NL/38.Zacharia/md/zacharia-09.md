@@ -2,10 +2,10 @@
 
 ## Zacharia 9:1
 
-De boodschap
+De boodschap van het woord van de Heer is gericht aan het land van Hadrach,
 
-> Het woord van de Heer is gericht aan het land van Hadrach, met Damascus als zijn rustplaats—  
-> Want de ogen van de mensheid, vooral alle stammen van Israël, zijn op de Heer gericht—
+> met Damascus als zijn rustplaats—want de ogen van de mensheid,  
+> vooral van alle stammen van Israël, zijn op de Heer gericht—
 
 ## Zacharia 9:2
 

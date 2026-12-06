@@ -26,11 +26,11 @@ Dit is de Ene die kwam door water en bloed, Jezus Christus; niet alleen met het 
 
 ## 1 Johannes 5:7
 
-Want er zijn drie die getuigen:
+Want er zijn drie die getuigen [in de hemel: de Vader, het Woord en de Heilige Geest; en deze drie zijn één.
 
 ## 1 Johannes 5:8
 
-de Geest, het water en het bloed; en de drie zijn in harmonie.
+En er zijn drie die getuigen op aarde]: de Geest, het water en het bloed; en de drie zijn in harmonie.
 
 ## 1 Johannes 5:9
 

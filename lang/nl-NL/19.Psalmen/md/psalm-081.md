@@ -25,10 +25,7 @@
 ## Psalm 81:5
 
 > Hij stelde het in als een getuigenis in Jozef,  
-> Toen hij door het land van Egypte trok;
-
----
-
+> Toen hij door het land van Egypte trok;  
 > Ik hoorde een taal die ik niet kende:
 
 ---

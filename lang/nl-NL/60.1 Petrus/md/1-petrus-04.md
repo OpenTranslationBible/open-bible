@@ -70,9 +70,8 @@ Want het is tijd dat het oordeel begint bij het huis van God; en als het eerst b
 
 ## 1 Petrus 4:18
 
-En
+En als het met moeite is dat de rechtvaardige wordt gered,
 
-> als het met moeite is dat de rechtvaardige wordt gered,
 > wat zal er dan worden van de goddeloze en de zondaar?
 
 ## 1 Petrus 4:19

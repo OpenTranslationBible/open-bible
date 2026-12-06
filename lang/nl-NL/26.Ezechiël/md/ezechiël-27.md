@@ -73,7 +73,7 @@ Zeg tegen Tyrus, die aan de poort naar de zee zit, koopman van volken naar vele 
 
 ## Ezechiël 27:13
 
-"'Javan, Tubal en Mesech waren je handelaars; zij handelden in mensenlevens en bronzen vaten voor je waren.
+"'Javan, Tubal en Mesek waren je handelaars; zij handelden in mensenlevens en bronzen vaten voor je waren.
 
 ## Ezechiël 27:14
 

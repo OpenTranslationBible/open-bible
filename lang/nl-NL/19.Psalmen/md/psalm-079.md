@@ -55,10 +55,7 @@
 
 ## Psalm 79:10
 
-> Waarom zouden de naties zeggen: “Waar is hun God?”
-
----
-
+> Waarom zouden de naties zeggen: “Waar is hun God?”  
 > Laat de vergelding voor het bloed van Uw dienaren dat is vergoten  
 > Onder de naties bekend worden voor onze ogen.
 

@@ -151,7 +151,7 @@ Om die reden is hij niet naar de tafel van de koning gekomen."
 
 Toen ontbrandde Sauls woede tegen Jonathan en hij zei tegen hem:  
 "Jij zoon van een dwalende en opstandige vrouw!  
-Weet ik niet dat je de zoon van Isaï kiest tot je eigen schande en tot de schande van de schande van je moeder?
+Weet ik niet dat je de zoon van Isaï kiest, tot je eigen schande en tot schande en oneer van je moeder?
 
 ## 1 Samuël 20:31
 
@@ -209,5 +209,8 @@ en boog drie keer. En ze kusten elkaar en huilden samen, maar David huilde meer.
 ## 1 Samuël 20:42
 
 Jonathan zei tegen David: "Ga in veiligheid, aangezien we in de naam van de Heer hebben gezworen, zeggende,  
-'De Heer zal tussen mij en jou zijn, en tussen mijn nakomelingen en jouw nakomelingen voor altijd.'"  
-Dus vertrok David en Jonathan ging de stad in.
+'De Heer zal tussen mij en jou zijn, en tussen mijn nakomelingen en jouw nakomelingen voor altijd.'"
+
+## 1 Samuël 20:43
+
+Dus vertrok David, en Jonathan ging de stad in.

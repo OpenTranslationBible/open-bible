@@ -182,10 +182,9 @@ Wat betreft Abshai, de broer van Joab, hij was hoofd van de dertig.
 
 ## 1 Kronieken 11:21
 
-Hij werd geëerd onder de dertig,
+Hij werd dubbel zo hoog geëerd als de drie en werd hun aanvoerder,
 
-> maar hij bereikte niet de drie.  
-> En David stelde hem aan over zijn wacht.
+> al werd hij zelf niet tot de drie gerekend.
 
 ---
 

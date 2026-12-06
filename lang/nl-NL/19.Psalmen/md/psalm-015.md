@@ -29,8 +29,5 @@
 ## Psalm 15:5
 
 > Hij leent zijn geld niet oneerlijk uit,  
-> En neemt geen steekpenning tegen de onschuldige aan.
-
----
-
+> En neemt geen steekpenning tegen de onschuldige aan.  
 > Wie op deze manier leeft, zal standvastig blijven.

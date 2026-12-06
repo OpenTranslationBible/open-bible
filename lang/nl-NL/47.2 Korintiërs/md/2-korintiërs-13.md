@@ -46,12 +46,8 @@ Tenslotte, broeders en zusters, verheug je, streef naar herstel, wees bemoedigd,
 
 ## 2 Korintiërs 13:12
 
-Groet elkaar hartelijk met een heilige kus.
+Groet elkaar hartelijk met een heilige kus. Alle gelovigen sturen hun groeten aan jullie.
 
 ## 2 Korintiërs 13:13
-
-Alle gelovigen sturen hun groeten aan jullie.
-
-## 2 Korintiërs 13:14
 
 Moge de genade van onze Heer Jezus Christus, de liefde van God, en de gemeenschap van de Heilige Geest met jullie allen zijn, voor altijd.

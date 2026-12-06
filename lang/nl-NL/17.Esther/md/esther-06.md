@@ -25,9 +25,6 @@ De dienaren van de koning antwoordden: “Haman staat in de hof.” De koning ze
 ## Esther 6:6
 
 Toen Haman binnenkwam, vroeg de koning hem: “Wat moet er gedaan worden voor de man die de koning wil eren?”
-
----
-
 Haman dacht bij zichzelf: “Wie zou de koning meer willen eren dan mij?”
 
 ## Esther 6:7
@@ -59,9 +56,6 @@ Daarna keerde Mordechai terug naar de poort van de koning, maar Haman haastte zi
 ## Esther 6:13
 
 Haman vertelde aan Zeresh, zijn vrouw, en al zijn vrienden alles wat hem was overkomen.
-
----
-
 Zijn wijze mannen en zijn vrouw Zeresh zeiden tegen hem: “Als Mordechai, voor wie je bent begonnen te vallen, van Joodse afkomst is, zul je niet tegen hem standhouden, maar zeker ten val komen.”
 
 ## Esther 6:14

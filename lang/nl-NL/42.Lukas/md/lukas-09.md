@@ -238,11 +238,11 @@ Toen de discipelen Jakobus en Johannes dit zagen, vroegen ze: “Heer, wilt U da
 
 ## Lucas 9:55
 
-Maar Jezus keerde Zich naar hen om en bestrafte hen.
+Maar Jezus keerde Zich naar hen om en bestrafte hen [en zei: “Jullie weten niet van welke geest jullie zijn.”].
 
 ## Lucas 9:56
 
-Toen gingen Hij en Zijn discipelen naar een ander dorp.
+[Want de Zoon des mensen is niet gekomen om levens te vernietigen, maar om ze te redden.] Toen gingen Hij en Zijn discipelen naar een ander dorp.
 
 ---
 
