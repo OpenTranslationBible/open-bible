@@ -151,7 +151,7 @@ Wana wa Elkana walikuwa:
 
 Elkana:
 
-> Elkana aliyemzaa, Zofai aliyemzaa, Nahathi,
+> Elkana aliyemzaa, Zofai aliyemzaa, Nahathi aliyemzaa,
 
 ## 1 Mambo ya Nyakati 6:27
 
@@ -171,7 +171,7 @@ Wana wa Samweli walikuwa:
 
 Wana wa Merari walikuwa:
 
-> Mahli, Libni aliyemzaa, Shimei aliyemzaa, Uza,
+> Mahli, Libni aliyemzaa, Shimei aliyemzaa, Uza aliyemzaa,
 
 ## 1 Mambo ya Nyakati 6:30
 

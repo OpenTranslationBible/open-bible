@@ -71,10 +71,7 @@
 ## Zaburi 145:13
 
 > Ufalme wako ni ufalme wa milele,  
-> Na mamlaka yako hudumu kwa vizazi vyote.
-
----
-
+> Na mamlaka yako hudumu kwa vizazi vyote.  
 > Bwana ni mwaminifu katika ahadi zake zote  
 > na mwaminifu katika matendo yake yote
 

@@ -146,7 +146,7 @@ Akaweka umbali wa safari ya siku tatu kati yake na Yakobo, wakati Yakobo akiende
 
 ## Mwanzo 30:37
 
-Yakobo kisha akachukua fimbo mpya za mti wa mwaramoni, mlozi, na mti wa mbalamwezi, na akazikuna mistari myeupe ndani yake, akionyesha weupe wa fimbo.
+Yakobo kisha akachukua fimbo mpya za mlubna, mlozi, na mwaramoni, na akazikuna mistari myeupe ndani yake, akionyesha weupe wa fimbo.
 
 ## Mwanzo 30:38
 

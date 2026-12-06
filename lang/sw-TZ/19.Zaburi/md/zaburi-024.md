@@ -35,9 +35,8 @@
 ## Zaburi 24:6
 
 > Hiki ndicho kizazi cha wale wamtafutao,  
-> Wautafutao uso wako, Ee Yakobo.
-
-> Koma
+> Wautafutao uso wako, Ee Yakobo.  
+> Selah
 
 ---
 
@@ -62,6 +61,5 @@
 ## Zaburi 24:10
 
 > Ni nani huyu Mfalme wa utukufu?  
-> Bwana wa majeshi, Yeye ndiye Mfalme wa utukufu.
-
-> Koma
+> Bwana wa majeshi, Yeye ndiye Mfalme wa utukufu.  
+> Selah

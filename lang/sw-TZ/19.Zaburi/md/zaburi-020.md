@@ -15,9 +15,8 @@
 ## Zaburi 20:3
 
 > Na akumbuke sadaka zako zote  
-> Na kuziona sadaka zako za kuteketezwa kwa upendeleo!
-
-> Kafikiri
+> Na kuziona sadaka zako za kuteketezwa kwa upendeleo!  
+> Selah
 
 ## Zaburi 20:4
 
@@ -29,10 +28,7 @@
 ## Zaburi 20:5
 
 > Tutaimba kwa furaha juu ya ushindi wako,  
-> Na kwa jina la Mungu wetu tutainua bendera zetu.
-
----
-
+> Na kwa jina la Mungu wetu tutainua bendera zetu.  
 > Bwana na atimize maombi yako yote.
 
 ---

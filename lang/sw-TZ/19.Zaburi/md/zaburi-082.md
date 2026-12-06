@@ -12,9 +12,8 @@
 ## Zaburi 82:2
 
 > Mpaka lini mtatoa hukumu zisizo za haki  
-> Na kupendelea waovu?
-
-> Kafungu
+> Na kupendelea waovu?  
+> Selah
 
 ## Zaburi 82:3
 

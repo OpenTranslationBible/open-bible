@@ -64,7 +64,7 @@ lakini nikikawia, upate kujua jinsi iwapasavyo watu kuenenda katika nyumba ya Mu
 
 Bila shaka, siri ya utauwa ni kuu:
 
-> Yeye aliyetambulika katika mwili,  
+> Yeye aliyedhihirishwa katika mwili,  
 > Alihesabiwa haki katika Roho,  
 > Akaonekana na malaika,  
 > Akahubiriwa katika mataifa,  

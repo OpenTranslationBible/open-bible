@@ -106,7 +106,7 @@ Ndipo roho moja ikamkaribia Bwana na kusema, ‘Nitampotosha.’
 ## 1 Wafalme 22:22
 
 ‘Jinsi gani?’ Bwana akauliza.  
-‘Kwa kuwa roho ya uongo katika vinywa vya manabii wake wote,’ akasema.  
+‘Nitakwenda na kuwa roho ya uongo katika vinywa vya manabii wake wote,’ akasema.  
 Bwana akasema, ‘Utafanikiwa kumshawishi. Nenda ukafanye hivyo.’
 
 ## 1 Wafalme 22:23
@@ -207,52 +207,55 @@ Yehoshafati alikuwa na umri wa miaka thelathini na mitano alipoanza kutawala, na
 
 ## 1 Wafalme 22:43
 
-Alifuata njia za baba yake Asa na hakupotoka nazo; alifanya yaliyo sawa machoni pa Bwana.  
-Hata hivyo, mahali pa juu hapakuondolewa, na watu waliendelea kutoa dhabihu na kufukiza uvumba huko.
+Alifuata njia za baba yake Asa na hakupotoka nazo; alifanya yaliyo sawa machoni pa Bwana.
 
 ## 1 Wafalme 22:44
+
+Hata hivyo, mahali pa juu hapakuondolewa, na watu waliendelea kutoa dhabihu na kufukiza uvumba huko.
+
+## 1 Wafalme 22:45
 
 Yehoshafati alidumisha uhusiano wa amani na mfalme wa Israeli.
 
 ---
 
-## 1 Wafalme 22:45
+## 1 Wafalme 22:46
 
 Kuhusu matendo mengine ya Yehoshafati, matendo yake makuu aliyoyafanya na vita alivyopigana—je, hayakuandikwa katika Kitabu cha Mambo ya Nyakati ya Wafalme wa Yuda?
 
-## 1 Wafalme 22:46
+## 1 Wafalme 22:47
 
 Aliwatoa nchini wale waliobaki wa makahaba wa kiume wa ibada waliobaki tangu siku za baba yake Asa.
 
-## 1 Wafalme 22:47
+## 1 Wafalme 22:48
 
 Hakukuwa na mfalme huko Edomu; naibu alitawala badala ya mfalme.
 
-## 1 Wafalme 22:48
+## 1 Wafalme 22:49
 
 Yehoshafati alijenga meli za Tarshishi ili kusafiri kwenda Ofiri kwa ajili ya dhahabu, lakini hazikusafiri, kwa kuwa zilivunjika huko Ezion-geberi.
 
-## 1 Wafalme 22:49
+## 1 Wafalme 22:50
 
 Katika kipindi hiki, Ahazia, mwana wa Ahabu, alimpendekeza Yehoshafati, “Watu wangu wasafiri na wako,” lakini Yehoshafati alikataa.
 
 ---
 
-## 1 Wafalme 22:50
+## 1 Wafalme 22:51
 
 Yehoshafati akalala na baba zake na akazikwa pamoja nao katika mji wa baba yake Daudi.  
 Na mwanawe Yehoramu akawa mfalme baada yake.
 
 ---
 
-## 1 Wafalme 22:51
+## 1 Wafalme 22:52
 
 Ahazia, mwana wa Ahabu, alianza kutawala Israeli huko Samaria katika mwaka wa kumi na saba wa Yehoshafati, mfalme wa Yuda, na alitawala Israeli kwa miaka miwili.
 
-## 1 Wafalme 22:52
+## 1 Wafalme 22:53
 
 Alifanya yaliyo maovu machoni pa Bwana na akaenda katika njia za baba yake na mama yake na katika njia ya Yeroboamu mwana wa Nebati, aliyesababisha Israeli kutenda dhambi.
 
-## 1 Wafalme 22:53
+## 1 Wafalme 22:54
 
 Alimtumikia na kumwabudu Baali na kumkasirisha Bwana, Mungu wa Israeli, kama baba yake alivyofanya.

@@ -46,12 +46,8 @@ Hatimaye, ndugu na dada, furahini, lengeni kurejeshwa, farijikeni, mwe na nia mo
 
 ## 2 Wakorintho 13:12
 
-Salimianeni kwa busu takatifu.
+Salimianeni kwa busu takatifu. Waumini wote wanawatuma salamu zao.
 
 ## 2 Wakorintho 13:13
-
-Waumini wote wanawatuma salamu zao.
-
-## 2 Wakorintho 13:14
 
 Neema ya Bwana wetu Yesu Kristo, upendo wa Mungu, na ushirika wa Roho Mtakatifu uwe nanyi nyote, daima.

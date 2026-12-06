@@ -66,8 +66,8 @@ Lakini yule aliye wa kiroho hupima mambo yote, lakini yeye mwenyewe hapimwi na m
 
 ## 1 Wakorintho 2:16
 
-Kwa maana
+Kwa maana ni nani awezaye kujua mawazo ya Bwana,
 
-> ni nani awezaye kujua mawazo ya Bwana, ili amfundishe?
+> ili amfundishe?
 
 Hata hivyo tunayo mawazo ya Kristo.

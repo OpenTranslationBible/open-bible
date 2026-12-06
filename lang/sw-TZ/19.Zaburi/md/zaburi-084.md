@@ -22,9 +22,8 @@
 ## Zaburi 84:4
 
 > Heri wakaao nyumbani mwako!  
-> Wanakusifu daima.
-
-> Koma
+> Wanakusifu daima.  
+> Selah
 
 ---
 
@@ -48,9 +47,8 @@
 ## Zaburi 84:8
 
 > Ee Bwana Mungu wa majeshi, usikie sala yangu;  
-> Sikiliza, Mungu wa Yakobo!
-
-> Koma
+> Sikiliza, Mungu wa Yakobo!  
+> Selah
 
 ## Zaburi 84:9
 

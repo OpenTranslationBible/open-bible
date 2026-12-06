@@ -29,8 +29,5 @@
 ## Zaburi 15:5
 
 > Hatoi fedha yake kwa riba,  
-> Wala hapokei rushwa dhidi ya asiye na hatia.
-
----
-
+> Wala hapokei rushwa dhidi ya asiye na hatia.  
 > Aendaye kwa namna hii atakaa imara.

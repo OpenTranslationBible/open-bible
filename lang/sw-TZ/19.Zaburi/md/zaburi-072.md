@@ -96,10 +96,7 @@
 ## Zaburi 72:17
 
 > Jina lake na lidumu milele;  
-> Jina lake na liendelee muda wote jua linapong'aa;
-
----
-
+> Jina lake na liendelee muda wote jua linapong'aa;  
 > Na watu wajibariki kupitia kwake;  
 > Mataifa yote na wamtaje kuwa heri.
 

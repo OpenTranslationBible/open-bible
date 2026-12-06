@@ -48,9 +48,8 @@
 
 > Kama tulivyosikia, ndivyo tulivyoona  
 > Katika mji wa Bwana wa majeshi, katika mji wa Mungu wetu;  
-> Mungu atauthibitisha milele.
-
-> Koma
+> Mungu atauthibitisha milele.  
+> Selah
 
 ---
 

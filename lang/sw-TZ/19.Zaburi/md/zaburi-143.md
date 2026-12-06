@@ -33,9 +33,8 @@
 ## Zaburi 143:6
 
 > Nakuinulia mikono yangu;  
-> Nafsi yangu inakuonea kiu, kama nchi kame.
-
-> Kafungu
+> Nafsi yangu inakuonea kiu, kama nchi kame.  
+> Selah
 
 ---
 

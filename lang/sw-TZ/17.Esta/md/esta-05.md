@@ -43,9 +43,6 @@ Hamani aliondoka siku hiyo akiwa na furaha na moyo wa shangwe. Lakini alipomwona
 ## Esta 5:10
 
 Hata hivyo, Hamani alijizuia na kwenda nyumbani.
-
----
-
 Akaweka pamoja rafiki zake na Zereshi, mke wake,
 
 ## Esta 5:11

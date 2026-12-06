@@ -166,7 +166,7 @@ mfalme akamwambia,
 
 Akamjibu,  
 “Bwana wangu mfalme, mtumishi wangu alinidanganya.  
-Kwa maana mtumishi wako alisema, ‘Nitakokota punda kwa ajili yangu,  
+Kwa maana mtumishi wako alisema, ‘Nitamtandikia punda kwa ajili yangu,  
 ili nipande juu yake na kwenda na mfalme,’  
 kwa sababu mtumishi wako ni kiwete.
 

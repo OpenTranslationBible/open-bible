@@ -13,9 +13,8 @@
 ## Zaburi 4:2
 
 > Enyi wanadamu, mpaka lini utukufu wangu utageuzwa kuwa aibu?  
-> Mpaka lini mtapenda ubatili na kutafuta uongo?
-
-> Kafupisha
+> Mpaka lini mtapenda ubatili na kutafuta uongo?  
+> Selah
 
 ## Zaburi 4:3
 
@@ -27,9 +26,8 @@
 ## Zaburi 4:4
 
 > Tetemekeni, wala msitende dhambi;  
-> Tafakarini kimya kimya mioyoni mwenu juu ya vitanda vyenu, na mkae kimya.
-
-> Kafupisha
+> Tafakarini kimya kimya mioyoni mwenu juu ya vitanda vyenu, na mkae kimya.  
+> Selah
 
 ## Zaburi 4:5
 

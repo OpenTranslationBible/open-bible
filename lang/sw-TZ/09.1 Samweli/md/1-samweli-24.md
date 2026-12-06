@@ -26,8 +26,8 @@ Ndipo Daudi akainuka na kukata upindo wa joho la Sauli kwa siri.
 
 ## 1 Samweli 24:5
 
-Lakini baada ya hayo, Daudi hakufurahia  
-kwa kukata upindo wa joho la Sauli.
+Lakini baada ya hayo, moyo wa Daudi ukamhukumu  
+kwa sababu alikuwa amekata upindo wa joho la Sauli.
 
 ## 1 Samweli 24:6
 

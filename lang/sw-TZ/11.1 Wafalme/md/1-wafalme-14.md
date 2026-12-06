@@ -163,7 +163,7 @@ pia akachukua ngao zote za dhahabu ambazo Sulemani alikuwa amezitengeneza.
 ## 1 Wafalme 14:27
 
 Hivyo Mfalme Rehoboamu akatengeneza ngao za shaba badala yake,  
-na kuziamini kwa wakuu wa walinzi  
+na kuwakabidhi wakuu wa walinzi  
 waliolinda mlango wa nyumba ya mfalme.
 
 ## 1 Wafalme 14:28

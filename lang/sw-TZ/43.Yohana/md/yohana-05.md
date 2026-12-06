@@ -14,7 +14,7 @@ Katika hizo nguzo kulikuwa na umati wa wagonjwa, vipofu, viwete, na waliopooza.
 
 ## Yohana 5:4
 
-[4]
+[Mara kwa mara malaika alishuka ndani ya birika na kuyachochea maji, na mtu wa kwanza kuingia baada ya maji kuchochewa aliponywa ugonjwa wowote aliokuwa nao.]
 
 ## Yohana 5:5
 

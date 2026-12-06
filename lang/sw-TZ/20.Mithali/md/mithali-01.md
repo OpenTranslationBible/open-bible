@@ -102,7 +102,7 @@ kwenye lango la mji anatoa hotuba yake:
 
 ## Mithali 1:22
 
-“Mpaka lini, ninyi watu rahisi, mtapenda njia zenu rahisi?
+“Mpaka lini, enyi wajinga, mtapenda ujinga wenu?
 
 > Mpaka lini wenye dhihaka watafurahia dhihaka
 > na wapumbavu kuchukia maarifa?

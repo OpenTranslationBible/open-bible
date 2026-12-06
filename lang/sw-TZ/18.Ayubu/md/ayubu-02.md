@@ -7,9 +7,6 @@ Siku nyingine, wana wa Mungu walikuja kujileta mbele za Bwana, naye Shetani pia 
 ## Ayubu 2:2
 
 Bwana akamwambia Shetani, “Umetoka wapi?”
-
----
-
 Shetani akamjibu Bwana, “Kutoka kuzurura duniani na kutoka kutembea huku na huko juu yake.”
 
 ---

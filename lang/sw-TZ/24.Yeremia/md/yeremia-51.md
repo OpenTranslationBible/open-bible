@@ -2,389 +2,356 @@
 
 ## Yeremia 51:1
 
-“Huu ndio ujumbe wa Bwana kuhusu Babeli, kuhusu nchi ya Wababeli, kwa Yeremia nabii:
+Hivi ndivyo asemavyo Bwana: “Tazama, nitaamsha roho ya mharibifu dhidi ya Babeli na dhidi ya watu wa Leb-kamai.
 
 ## Yeremia 51:2
 
-“‘Tangazeni na mtangaze kati ya mataifa, inuweni bendera; tangazeni na msifiche, semeni: “Babeli imetekwa, Bel amefedheheka, Marduki amevunjika; sanamu zake zimefedheheka, miungu yake imevunjika.”
+Nitatuma wageni Babeli ili waipepete na kuifanya nchi yake tupu; kwa maana wataijia kutoka kila upande katika siku ya maafa yake.
 
 ## Yeremia 51:3
 
-Kwa maana taifa kutoka kaskazini limekuja juu yake; litafanya nchi yake kuwa ukiwa, kundi la majivuno; wakaaji wake watafukuzwa, mwanadamu na mnyama.
+Mpiga upinde asiupinde upinde wake wala asivae mavazi yake ya chuma. Msiwahurumie vijana wake; liangamizeni kabisa jeshi lake lote!
 
 ## Yeremia 51:4
 
-“‘Katika siku hizo na wakati huo,’ asema Bwana, ‘sauti za mabawa yatakayoruka zitasikika katika nchi ya Wababeli, kwa maana naleta uharibifu juu yao kutoka nchi ya kaskazini.
+Nao wataanguka wameuawa katika nchi ya Wakaldayo, wamechomwa katika mitaa yake.
 
 ## Yeremia 51:5
 
-“Kwa Babeli mkazi, kwa nchi ya Wakaldayo, utukufu wake wa zamani umepotea—  
-Sema, na semeni, “Vijana wamepigwa chini mitaani, na mavazi yao yameachwa kwa aibu.
+Kwa maana Israeli na Yuda hawajaachwa na Mungu wao, Bwana wa majeshi,  
+ingawa nchi yao imejaa hatia mbele za Mtakatifu wa Israeli.”
 
 ## Yeremia 51:6
 
-“‘Jiandaeni kwa vita dhidi yake!  
-Wote wanaoshika jembe warudi nyuma na wapite kwa silaha kamili.
+Kimbieni kutoka Babeli! Okoeni maisha yenu!  
+Msiangamizwe katika adhabu yake. Kwa maana huu ndio wakati wa kisasi cha Bwana; Yeye ataipa kile inachostahili.
 
 ## Yeremia 51:7
 
-“‘Kwa nini kuvaa mavazi bora, kutafuta kutofautishwa?  
-Ninyi mshika upinde, vaeni kofia zenu!  
-Msisamehe upanga; zuieni mishale!  
-Taifa linakuja kutoka kaskazini,  
-Na mfalme mkuu atainuka kutoka sehemu za mbali za dunia.
+Babeli ilikuwa kikombe cha dhahabu mkononi mwa Bwana,  
+kilicholewesha dunia yote.  
+Mataifa yalikunywa divai yake;  
+kwa hiyo mataifa yamerukwa na akili.
 
 ## Yeremia 51:8
 
-Ameweka mahema ya amri yake,  
-Amefunika maeneo yake ya kukusanyika,  
-Ameenda juu yake, na vijana wake wameanguka mitaani mwake.
+Ghafla Babeli imeanguka na kuvunjikavunjika.  
+Iombolezeni;  
+ileteeni zeri kwa maumivu yake; huenda ikapona.
 
 ## Yeremia 51:9
 
-“‘Ee upinde wa wenye nguvu utavunjika, na wale wanaokimbia watatembea wakiwa wamejeruhiwa;  
-Kwa maana Bwana “amepanga hukumu dhidi ya Babeli,  
-Kuangamiza nchi ya Wakaldayo;  
-Na nchi itakuwa kitu cha ukiwa, bila mkazi.”
+“Tulijaribu kuiponya Babeli, lakini haikuweza kuponywa.  
+Iacheni! Kila mmoja wetu na aende katika nchi yake,  
+kwa maana hukumu yake inafika mbinguni na kupanda hata mawinguni.”
 
 ## Yeremia 51:10
 
-Enyi mkaao kando ya maji mengi, mlio na hazina nyingi, mwisho wenu umefika,  
-Kipimo cha uharibifu wenu.
+“Bwana amedhihirisha haki yetu; njooni,  
+tutangaze katika Sayuni yale ambayo Bwana Mungu wetu ametenda.”
 
 ## Yeremia 51:11
 
-“‘Bwana wa majeshi ameapa kwa Nafsi Yake:  
-“Hakika, nitakujaza na watu kama nzige,  
-Na kwa umati wa watu kiasi kwamba sauti yao itakushangaza.
+Noeni mishale! Jazeni podo!  
+Bwana ameamsha roho ya wafalme wa Wamedi,  
+kwa sababu kusudi Lake ni dhidi ya Babeli, kuiangamiza; kwa maana ni kisasi cha Bwana, kisasi kwa ajili ya hekalu Lake.
 
 ## Yeremia 51:12
 
-Mtakuwa mkila, mkishiba, na kumsifu Bwana Mungu wenu,  
-Kwa sababu amewapa tamaa ya mioyo yenu.”  
-Anapanua eneo lenu,  
-Na anawapa uhuru kwa utukufu wa jina lenu.
+Inueni bendera dhidi ya kuta za Babeli; imarisheni ulinzi;  
+wekeni walinzi; andaeni waviziao.  
+Kwa maana Bwana amekusudia na pia ametenda yale aliyoyasema dhidi ya watu wa Babeli.
 
 ## Yeremia 51:13
 
-“‘Kwa maana Bwana asema,  
-“Tazama, nitakutetea  
-Na kulipiza kisasi kwa ajili yako.  
-Nitakauka bahari yake na kufanya chemchemi zake zikauke.
+Wewe ukaaye kando ya maji mengi,  
+mwenye hazina nyingi,  
+mwisho wako umefika;  
+uzi wa maisha yako umekatwa.
 
 ## Yeremia 51:14
 
-“‘Na Babeli itakuwa lundo, makao ya mbweha, ukiwa.
+Bwana wa majeshi ameapa kwa Nafsi Yake: “Hakika nitakujaza watu kama nzige, nao watapiga kelele za ushindi juu yako.”
 
 ## Yeremia 51:15
 
-Kama vijiji ambavyo havikaliwi, nchi kavu na jangwa.
+Yeye ndiye aliyeiumba dunia kwa uweza Wake. Aliuthibitisha ulimwengu kwa hekima Yake, na kwa ufahamu Wake akazitandaza mbingu.
 
 ## Yeremia 51:16
 
-“‘Nitawafukuza kutoka kwake wale wanaofurahia nguvu zake,  
-Na watu wake watazidiwa na upumbavu;  
-Maafisa wake na watu wake wenye hekima watakuwa wapumbavu.
+Anapotoa sauti Yake, maji yaliyo mbinguni hunguruma,  
+naye hupandisha mawingu kutoka miisho ya dunia.  
+Hufanya umeme pamoja na mvua na hutoa upepo kutoka ghala Zake.
 
 ## Yeremia 51:17
 
-Kisha nitawaweka wageni juu yake,  
-Na waovu watakuwa katikati yake;  
-Nitaleta uovu wao mwisho,  
-Na sauti ya nyimbo zao haitasikika tena.
+Kila mtu ni mjinga,  
+hana maarifa; kila mfua dhahabu ameaibishwa na sanamu zake,  
+kwa maana sanamu zake ni udanganyifu,  
+wala hamna pumzi ndani yake.
 
 ## Yeremia 51:18
 
-Nitafanya Babeli kuwa milki ya hedgehog,  
-Na mabwawa ya maji,  
-Nitafagia kwa ufagio wa uharibifu,’  
-Asema Bwana wa majeshi.
+Hazifai kitu, ni vitu vya dhihaka;  
+wakati wa adhabu yake,  
+zitaangamia.
 
 ## Yeremia 51:19
 
-“‘Bahari imekuja juu ya Babeli;  
-Amefunikwa na mawimbi yake yanayonguruma.
+Fungu la Yakobo si kama hizo; kwa maana Yeye ndiye Muumba wa vitu vyote,  
+pamoja na kabila la urithi Wake; Bwana wa majeshi ndilo jina Lake.
 
 ## Yeremia 51:20
 
-“‘“Tokeni katikati yake, watu Wangu!  
-Na kila mmoja aokoe maisha yake kutoka kwa hasira kali ya Bwana.
+“Wewe ni rungu Langu la vita, silaha Yangu ya vita.  
+Kwa wewe navunjavunja mataifa; kwa wewe naziangamiza falme.
 
 ## Yeremia 51:21
 
-“‘Inueni bendera juu ya kuta za Babeli!  
-Imarisheni walinzi,  
-Weka mlinzi,  
-Tuma mabalozi,  
-Msisimame!  
-Endelezeni farasi,  
-Pandaneni farasi!  
-Kusanyeni wenye nguvu!
+Kwa wewe navunjavunja farasi na mpanda farasi;  
+kwa wewe navunjavunja gari la vita na mwendeshaji wake.
 
 ## Yeremia 51:22
 
-“‘Tuma wapiga mishale!  
-Fanyeni haraka na jiweke dhidi yake pande zote;  
-Msiruhusu hata mmoja atoroke!  
-Mlipizeni kulingana na kazi yake;  
-Mfanyieni kama alivyofanya.
+Kwa wewe navunjavunja mwanamume na mwanamke;  
+kwa wewe navunjavunja mzee na kijana;  
+kwa wewe navunjavunja kijana wa kiume na msichana.
 
 ## Yeremia 51:23
 
-“‘Kata pumzi ya mkono wake ulionyoshwa;  
-Bwana arudishe uovu wake kwake.
+Kwa wewe navunjavunja mchungaji na kundi lake; kwa wewe navunjavunja mkulima na ng’ombe wake;  
+kwa wewe navunjavunja watawala na maafisa.
 
 ## Yeremia 51:24
 
-“‘Nitawatawanya wana na binti zake  
-Kwa watu wa kila pembe;  
-Nitampa Babeli  
-Tauni ya moyo, huzuni, na maombolezo.
+Mbele ya macho yenu nitailipa Babeli na wakaaji wote wa nchi ya Wakaldayo kwa maovu yote waliyoyatenda katika Sayuni,”  
+asema Bwana.
 
 ## Yeremia 51:25
 
-“‘Niko dhidi yako, Ee mlima wa uharibifu,  
-Unayeangamiza dunia yote,” asema Bwana;  
-“Nami nitanyoosha mkono Wangu dhidi yako,  
-Na kukushusha kutoka kwenye miamba,  
-Na nitakufanya mlima ulioungua.
+“Tazama, niko dhidi yako, ee mlima wa uharibifu,  
+wewe unayeharibu dunia yote,  
+asema Bwana. Nitanyoosha mkono Wangu dhidi yako;  
+nitakuvingirisha kutoka magengeni na kukufanya mlima ulioteketea.
 
 ## Yeremia 51:26
 
-Kisha hakuna jiwe litakalochukuliwa  
-Kutoka kwako kwa kumbukumbu,  
-Wala hutainuliwa tena,  
-Kwa maana nitafanya Babeli kuwa ukiwa milele.”
+Hakuna atakayechukua kwako jiwe la pembeni wala jiwe la msingi,  
+kwa sababu utakuwa ukiwa milele,”  
+asema Bwana.
 
 ## Yeremia 51:27
 
 “Inueni bendera katika nchi!  
-Pigeni tarumbeta kati ya watu!  
-Jiandaeni mataifa kwa vita dhidi yake!  
-Waiteni dhidi yake falme, Waaramu, Wagalati,  
-Waamoni, na Wamoabi, dhidi yake,  
-Watu wa whobbeth na Thammuzi,  
-Dhidi yake, mataifa ya uso wote wa nchi.
+Pigeni baragumu kati ya mataifa! Yaandaeni mataifa dhidi yake.  
+Ziiteni falme dhidi yake—Ararati,  
+Minni na Ashkenazi.  
+Wekeni jemadari dhidi yake;  
+leteni farasi wengi kama makundi ya nzige.
 
 ## Yeremia 51:28
 
-“‘Ndiyo, kusanyeni pamoja dhidi yake falme za Ararati, Minni, na Ashkenazi;  
-Wapeni wapiga mishale dhidi yake;  
-Toeni amri ya kuiangamiza!  
-Tuma farasi, waweke katika mwendo!  
-Pandaneni, mashujaa, na mjifunge na aibu yenu!
+Yaandaeni mataifa kwa vita dhidi yake—wafalme wa Wamedi,  
+watawala wao na maafisa wao wote,  
+na nchi zote wanazozitawala.
 
 ## Yeremia 51:29
 
-“‘Bwana ameongeza roho ya wafalme wa Wamedi;  
-Kutoka nchi ya mbali wamekuja, na nitawafanya wasonge dhidi yake;  
-Hakuna atakayejali fedha, wala kufurahia dhahabu.
+Nchi inatetemeka na kugaagaa kwa maumivu kwa sababu makusudi ya Bwana dhidi ya Babeli yanasimama: kuifanya nchi ya Babeli kuwa ukiwa,  
+isiyo na mkaaji.
 
 ## Yeremia 51:30
 
-Mishale yao itachinja vijana;  
-Hawataonyesha huruma kwa matunda ya tumbo;  
-Jicho lao halitasikitikia watoto.
+Mashujaa wa Babeli wameacha kupigana; wanakaa ndani ya ngome zao.  
+Nguvu zao zimekwisha; wamekuwa kama wanawake. Nyumba za Babeli zimechomwa moto, makomeo ya malango yake yamevunjika.
 
 ## Yeremia 51:31
 
-“‘Na Babeli itakuwa lundo katika nchi ya ukiwa,  
-Mawindo na kitendawili kwa mataifa.
+Tarishi mmoja anakimbia kukutana na mwingine, na mjumbe anamfuata mjumbe,  
+kumpasha habari mfalme wa Babeli kwamba mji wake umetekwa kutoka mwisho hadi mwisho.
 
 ## Yeremia 51:32
 
-Bahari imekuja juu ya Babeli;  
-Amefunikwa na mawimbi yake yanayonguruma.
+Vivuko vimetekwa,  
+matete yamechomwa moto, na askari wameingiwa na hofu.”
 
 ## Yeremia 51:33
 
-“‘Miji yake imekuwa ukiwa,  
-Nchi kavu na jangwa, nchi ambayo hakuna mtu anayekaa,  
-Wala hakuna mwanadamu anayepita.
+Kwa maana hivi ndivyo asemavyo Bwana wa majeshi, Mungu wa Israeli:  
+“Binti Babeli ni kama sakafu ya kupuria wakati inapokanyagwa.  
+Bado kitambo kidogo tu, na wakati wa mavuno yake utafika.”
 
 ## Yeremia 51:34
 
-“‘Na nitamwadhibu Bel katika Babeli,  
-Na nitatoa sanamu ya kuchonga ya Marduki, na makuhani wa sanamu,  
-Pamoja na wale wanaowaabudu wakati huo huo,  
-Ili wawe upumbavu na mawindo yaliyokamatwa.
+“Nebukadneza mfalme wa Babeli amenila;  
+amenipondaponda. Ameniweka kando kama chombo kitupu;  
+amenimeza kama joka;  
+amejaza tumbo lake kwa vyakula vyangu vitamu, kisha akanitapika.
 
 ## Yeremia 51:35
 
-“‘Enyi mkaao kando ya maji mengi, mlio na hazina nyingi,  
-Mwisho wenu umefika, kipimo cha uharibifu wenu.
+Ukatili niliotendewa mimi na mwili wangu na uwe juu ya Babeli,” asema mkaaji wa Sayuni.  
+“Damu yangu na iwe juu ya wakaaji wa nchi ya Wakaldayo,” asema Yerusalemu.
 
 ## Yeremia 51:36
 
-“‘Bwana amesema:  
-“Hakika, nitakujaza na watu  
-Kama nzige, na watapiga kelele ya vita  
-Dhidi yako.
+Kwa hiyo hivi ndivyo asemavyo Bwana:  
+“Tazama,  
+nitakutetea na kulipiza kisasi kwa ajili yako;  
+nitaikausha bahari yake na kuzifanya chemchemi zake zikauke.
 
 ## Yeremia 51:37
 
-“‘Watapiga kelele dhidi yako,  
-Kama mtu anayeinua sauti ya tishio la vita milimani;  
-Kwa sababu Bwana amekuchukua  
-Na kukusumbua kwa sauti ya mshale wako.
+Babeli itakuwa lundo la magofu,  
+makao ya mbweha,  
+kitu cha kutisha na cha dhihaka,  
+isiyo na mkaaji.
 
 ## Yeremia 51:38
 
-“‘Lakini vijana wake wataanguka mitaani mwake,  
-Na mashujaa wake wote wataangamizwa siku hiyo,’  
-Asema Bwana.
+Watanguruma pamoja kama wana-simba;  
+watakoroma kama watoto wa simba.
 
 ## Yeremia 51:39
 
-“‘Tazama, niko dhidi yako, wewe mwenye kiburi,’  
-Asema Bwana Mungu wa majeshi,  
-“Kwa maana siku yako imefika, wakati nitakapokulipiza.
+Wakiwa wamepandwa na joto, nitawaandalia karamu,  
+nami nitawalewesha ili washangilie;  
+kisha watalala usingizi wa milele wasiamke kamwe, asema Bwana.
 
 ## Yeremia 51:40
 
-Wenye kiburi watajikwaa na kuanguka  
-Bila mtu wa kuwainua,  
-Nami nitawasha moto katika miji yao,  
-Na watachomwa.
+Nitawashusha kama wana-kondoo machinjoni,  
+kama kondoo dume pamoja na mbuzi dume.
 
 ## Yeremia 51:41
 
-“‘“Nitaleta kisasi;  
-Sitaonyesha huruma;  
-Na macho yao wenyewe yatakuwa na mwangaza wa kishetani wakati wa utekelezaji.’”
+Jinsi gani Sheshaki imetekwa!  
+Sifa ya dunia yote imekamatwa.  
+Babeli imekuwa kitu cha kutisha namna gani kati ya mataifa!
 
 ## Yeremia 51:42
 
-“‘Jipangeni dhidi ya Babeli pande zote,  
-Wote wanaopinda upinde, wapigeni;  
-Msisamehe mishale yenu!  
-Kwa maana ametenda dhambi dhidi ya Bwana.
+Bahari imepanda juu ya Babeli;  
+imefunikwa na mawimbi yake yanayochafuka.
 
 ## Yeremia 51:43
 
-“‘Tazama, Bwana analeta juu yake wale wanaoinuka kama upepo wa kaskazini;  
-Nao watamfukuza kama tufani.
+Miji yake imekuwa ukiwa, nchi kavu na jangwa, nchi ambayo hakuna mtu anayeishi ndani yake,  
+wala hakuna mwanadamu anayepita ndani yake.
 
 ## Yeremia 51:44
 
-Milango mikubwa na baa za shaba zitavunjwa!  
-Mfalme na wakuu watakaa hapo kwa aibu;  
-Watajifungia ndani na kupanda kuta,  
-Lakini nitawasha moto katika kidevu chao,  
-Na kitawateketeza.”
+Nitamwadhibu Bel katika Babeli.  
+Nitamfanya atapike kile alichokimeza.  
+Mataifa hayatamiminika tena kwake;  
+hata ukuta wa Babeli utaanguka.
 
 ## Yeremia 51:45
 
-“‘“Tokeni katikati yake, watu Wangu!  
-Kila mmoja aokoe maisha yake kutoka kwa hasira kali ya Bwana.
+Tokeni katikati yake, watu Wangu!  
+Kila mmoja wenu na aokoe maisha yake kutoka kwa hasira kali ya Bwana.
 
 ## Yeremia 51:46
 
-“‘Tega sikio lako na uje kwangu;  
-Sikiliza, na maisha yako yataokolewa.
+Mioyo yenu isizimie, wala msiogope uvumi unaposikika katika nchi;  
+kwa maana uvumi utakuja mwaka mmoja—na mwingine mwaka unaofuata—wa ukatili katika nchi na wa mtawala dhidi ya mtawala.
 
 ## Yeremia 51:47
 
-Tazama, nitaamsha na kuleta dhidi ya Babeli  
-Mkutano wa mataifa makubwa kutoka nchi ya kaskazini—
+Kwa hiyo, tazama, siku zinakuja nitakapoziadhibu sanamu za Babeli.  
+Nchi yake yote itaaibika, na wote waliouawa ndani yake wataanguka humo.
 
 ## Yeremia 51:48
 
-Wataweka kambi yao dhidi yake;  
-Watakuwa na ukuta na ngome, na kumpiga kwa mishale kutoka ardhini.
+Ndipo mbingu na nchi na vyote vilivyomo vitapiga kelele za furaha juu ya Babeli, kwa sababu waharibifu kutoka kaskazini watakuja dhidi yake,”  
+asema Bwana.
 
 ## Yeremia 51:49
 
-Wataongeza ngome ya kuzingira,  
-Watajenga ukuta,  
-Wataingia kupitia milango yake,  
-Kama watu wanaovunja mji.
+“Babeli lazima ianguke kwa sababu ya waliouawa wa Israeli,  
+kama vile waliouawa wa dunia yote wameanguka kwa sababu ya Babeli.
 
 ## Yeremia 51:50
 
-Lakini watakamatwa, mshale wao hautarudi nyuma,  
-Na kamba ya upinde itavunjika,  
-Kwa maana Bwana ni Mungu wa malipo;  
-Atalipa kikamilifu.
+Ninyi mlioponyoka upanga, ondokeni, msikawie!  
+Mkumbukeni Bwana mkiwa mbali,  
+na Yerusalemu iingie mioyoni mwenu.”
 
 ## Yeremia 51:51
 
-“‘Tazama, nitaamsha dhidi yao  
-Wamedi, ambao hawajali fedha;  
-Kuhusu dhahabu, hawana furaha nayo.
+“Tumeaibika kwa sababu tumesikia lawama;  
+fedheha imefunika nyuso zetu,  
+kwa sababu wageni wameingia mahali patakatifu pa nyumba ya Bwana.”
 
 ## Yeremia 51:52
 
-Mishale yao itachinja vijana;  
-Hawataonyesha huruma kwa matunda ya tumbo;  
-Jicho lao halitasikitikia watoto.
+“Kwa hiyo, tazama, siku zinakuja,”  
+asema Bwana, “nitakapoziadhibu sanamu zake,  
+na katika nchi yake yote waliojeruhiwa watalia kwa uchungu.
 
 ## Yeremia 51:53
 
-“‘Na Babeli itakuwa lundo katika jangwa,  
-Nchi kavu na jangwa,  
-Nchi ambayo hakuna mtu anaishi au kupita.
+Hata kama Babeli itapanda hadi mbinguni na kuiimarisha ngome yake iliyo juu,  
+waharibifu nitakaowatuma watakuja dhidi yake,”  
+asema Bwana.
 
 ## Yeremia 51:54
 
-“‘Nitalipa malipo kwa Babeli na kwa wakaaji wote wa Kaldaya  
-Kwa uovu wao wote walioufanya katika Sayuni mbele yenu,’  
-Asema Bwana.
+“Sauti ya kilio inatoka Babeli,  
+sauti ya uharibifu mkubwa kutoka nchi ya Wakaldayo!
 
 ## Yeremia 51:55
 
-Ninyi mliokimbia upanga wa Wakaldayo,  
-Ondokeni kwenda kuishi huko,  
-Na kuzika mavazi yenu ardhini,  
-Yaficheni kutoka kwa uso wa mnyanyasaji.
+Kwa maana Bwana ataiangamiza Babeli;  
+atainyamazisha sauti yake kuu.  
+Mawimbi yatanguruma kama maji mengi;  
+kelele za sauti zao zitavuma.
 
 ## Yeremia 51:56
 
-Kwa maana Bwana ameweka siku  
-Ya kisasi—Ana hasira juu ya Babeli;  
-Na nguvu za waliouawa wake zitaanguka katikati yake.
+Kwa maana mharibifu anakuja dhidi yake—dhidi ya Babeli.  
+Mashujaa wake watakamatwa, na pinde zao zitavunjwa,  
+kwa maana Bwana ni Mungu wa malipo; Yeye atalipa kikamilifu.
 
 ## Yeremia 51:57
 
-Na dunia yote itatetemeka kwa sauti ya kuanguka kwake,  
-Kwa sauti ya kilio, kwa sauti ya ngurumo;  
-“Kwa maana sauti yake imesikika kama bahari;  
-Kwa maana amesema kama joka,  
-Akipiga kelele dhidi ya Sayuni,  
-Akitupa vitisho, akiinua sauti yake kwa nguvu.
+Nitawalewesha wakuu wake na wenye hekima wake,  
+pamoja na watawala wake, maafisa,  
+na mashujaa wake.  
+Kisha watalala usingizi wa milele wasiamke,”  
+asema Mfalme,  
+ambaye jina Lake ni Bwana wa majeshi.
 
 ## Yeremia 51:58
 
-Kwa hiyo waliouawa wa Bwana wataanguka siku hiyo  
-Kutoka mwisho mmoja wa dunia hadi mwingine;  
-Hawataliliwa,  
-Wala kukusanywa, Wala kuzikwa;  
-Watakuwa mavi juu ya ardhi.
+Hivi ndivyo asemavyo Bwana wa majeshi: “Kuta nene za Babeli zitabomolewa kabisa,  
+na malango yake marefu yatateketezwa kwa moto.  
+Hivyo kazi ya watu itakuwa bure;  
+mataifa yatajichosha kwa kuuchochea moto.”
 
 ## Yeremia 51:59
 
-“Zaidi ya hayo, neno ambalo Yeremia nabii alimwagiza Seraya mwana wa Neria, mwana wa Mahseya, alipokwenda na Sedekia mfalme wa Yuda kwenda Babeli katika mwaka wa nne wa utawala wake lilikuwa:
+Huu ndio ujumbe ambao nabii Yeremia alimpa Seraya mwana wa Neria, mwana wa Mahseya, mkuu wa kambi, alipokwenda Babeli pamoja na Sedekia mfalme wa Yuda katika mwaka wa nne wa utawala wa Sedekia.
 
 ## Yeremia 51:60
 
-Kwa maana Bwana alimwambia Yeremia: ‘Chukua gombo kubwa na uandike juu yake maneno yote niliyosema dhidi ya Babeli na dhidi ya mataifa yote, tangu siku ya kwanza niliposema kuhusu wao, hata leo hii.’
+Yeremia alikuwa ameandika katika gombo moja habari za maafa yote yatakayoipata Babeli—maneno haya yote yaliyoandikwa kuhusu Babeli.
 
 ## Yeremia 51:61
 
-Zaidi ya hayo, funga jiwe juu yake na uitupe katika Mto Efrati,
+Yeremia akamwambia Seraya, “Utakapofika Babeli, hakikisha unayasoma maneno haya yote kwa sauti,
 
 ## Yeremia 51:62
 
-na useme, “Hivyo Babeli itazama na haitainuka tena, kwa sababu ya maafa ninayoyaleta juu yake.  
-Na wakikuuliza, ‘Kwa nini umefanya hivyo?’ basi utawaambia, ‘Kwa sababu Bwana amesema na ameahidi kufanya mambo haya.’
+na useme, ‘Ee Bwana, Wewe umeahidi kupakatilia mbali mahali hapa ili asibaki yeyote—wala mwanadamu wala mnyama.  
+Hakika, patakuwa ukiwa milele.’
 
 ## Yeremia 51:63
 
-“Na utakapo maliza kusoma gombo hili, funga jiwe juu yake na uitupe katika Mto Efrati,
+Utakapomaliza kusoma gombo hili, lifunge kwenye jiwe na ulitupe katika Mto Efrati,
 
 ## Yeremia 51:64
 
-na useme, ‘Hivyo Babeli itazama na haitainuka tena  
-Kwa sababu ya maafa ninayoyaleta juu yake,’”
-
-Asema Bwana.
+na useme, ‘Hivyo ndivyo Babeli itakavyozama wala haitainuka tena kwa sababu ya maafa nitakayoleta juu yake.  
+Na watu wake watachoka.’”  
+Hapa ndipo yanapoishia maneno ya Yeremia.

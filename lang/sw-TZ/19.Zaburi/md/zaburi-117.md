@@ -8,8 +8,5 @@
 ## Zaburi 117:2
 
 > Kwa maana fadhili zake kwetu ni kuu,  
-> Na uaminifu wa Bwana unadumu milele.
-
----
-
+> Na uaminifu wa Bwana unadumu milele.  
 > Msifuni Bwana!

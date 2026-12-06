@@ -15,9 +15,6 @@ Hawa ndio viongozi wa majimbo waliokaa Yerusalemu. Katika miji ya Yuda, kila mmo
 ## Nehemia 11:4
 
 Baadhi ya wana wa Yuda na Benyamini walikaa Yerusalemu.
-
----
-
 Kutoka kwa wana wa Yuda:
 
 > Athaia mwana wa Uzia, mwana wa Zekaria, mwana wa Amaria,

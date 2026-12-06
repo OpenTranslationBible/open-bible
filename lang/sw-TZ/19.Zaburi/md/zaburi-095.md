@@ -37,10 +37,7 @@
 ## Zaburi 95:7
 
 > Kwa maana Yeye ndiye Mungu wetu,  
-> Nasi ni watu wa malisho yake, kundi analolitunza.
-
----
-
+> Nasi ni watu wa malisho yake, kundi analolitunza.  
 > Leo, mkisikia sauti yake,
 
 ## Zaburi 95:8

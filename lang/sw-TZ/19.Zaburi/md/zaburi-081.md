@@ -25,10 +25,7 @@
 ## Zaburi 81:5
 
 > Aliiweka kama ushuhuda kwa Yusufu,  
-> Alipokuwa akisafiri katika nchi ya Misri;
-
----
-
+> Alipokuwa akisafiri katika nchi ya Misri;  
 > Nilisikia lugha isiyoeleweka kwangu:
 
 ---
@@ -42,9 +39,8 @@
 
 > Uliita kwa shida na nikakuokoa;  
 > Nikakujibu kutoka mahali pa siri pa radi;  
-> Nikakujaribu kwenye maji ya Meriba.
-
-> Kafikiri
+> Nikakujaribu kwenye maji ya Meriba.  
+> Selah
 
 ## Zaburi 81:8
 

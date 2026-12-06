@@ -119,7 +119,7 @@ Je, ni nini huu ujasiri ulionao?
 
 ## 2 Wafalme 18:20
 
-Unadai—lakini ni maneno matupu tu—"Nina mpango na nguvu kwa ajili ya vita."  
+Unadai—lakini ni maneno matupu tu—“Nina mpango na nguvu kwa ajili ya vita.”  
 Sasa unamtegemea nani, kwamba umeniasi?
 
 ## 2 Wafalme 18:21
@@ -130,7 +130,7 @@ Hivyo ndivyo alivyo Farao mfalme wa Misri kwa wote wanaomtegemea.
 
 ## 2 Wafalme 18:22
 
-Lakini ukiniambia, "Tumemtegemea Bwana Mungu wetu,"  
+Lakini ukiniambia, “Tumemtegemea Bwana Mungu wetu,”  
 je, si Yeye ambaye mahali pake pa juu na madhabahu zake Hezekia ameondoa,  
 na kusema kwa Yuda na Yerusalemu,  
 “Mtaabudu mbele ya madhabahu hii huko Yerusalemu”?

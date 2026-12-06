@@ -26,11 +26,11 @@ Huyu ndiye aliyekuja kwa maji na damu, Yesu Kristo; si kwa maji tu, bali kwa maj
 
 ## 1 Yohana 5:7
 
-Kwa maana wako hawa watatu wanaoshuhudia:
+Kwa maana wako hawa watatu wanaoshuhudia [mbinguni: Baba, Neno, na Roho Mtakatifu; na hawa watatu ni mmoja.
 
 ## 1 Yohana 5:8
 
-Roho, maji, na damu; na hawa watatu wanakubaliana.
+Na wako watatu wanaoshuhudia duniani]: Roho, maji, na damu; na hawa watatu wanakubaliana.
 
 ## 1 Yohana 5:9
 

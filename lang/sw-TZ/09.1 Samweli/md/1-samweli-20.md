@@ -143,7 +143,7 @@ Yonathani akamjibu Sauli, “Daudi aliniomba ruhusa kwa bidii kwenda Bethlehemu.
 
 Akasema, ‘Tafadhali niache niende, kwa kuwa familia yetu ina dhabihu mjini, na ndugu yangu ameniamuru kuhudhuria.  
 Sasa ikiwa nimepata kibali machoni pako, tafadhali niache niende kuona ndugu zangu.’  
-Kwa sababu hiyo hakujaja kwenye meza ya mfalme.”
+Kwa sababu hiyo hakuja kwenye meza ya mfalme.”
 
 ---
 
@@ -186,7 +186,7 @@ Kijana alipokimbia, akapiga mshale mbele yake.
 ## 1 Samweli 20:37
 
 Kijana alipofika mahali pa mshale ambao Yonathani alikuwa amepiga,  
-Yonathani akamwita kijana na kusema, “Je, mshale hauko zaidi yako?”
+Yonathani akamwita kijana na kusema, “Je, mshale haupo mbele yako, mbali zaidi?”
 
 ## 1 Samweli 20:38
 
@@ -209,5 +209,8 @@ na akainama mara tatu. Nao wakabusiana na kulia pamoja, lakini Daudi alilia zaid
 ## 1 Samweli 20:42
 
 Yonathani akamwambia Daudi, “Nenda kwa amani, kwa kuwa tumeapa kwa jina la Bwana, tukisema,  
-‘Bwana atakuwa kati yangu na wewe, na kati ya wazao wangu na wazao wako milele.’”  
+‘Bwana atakuwa kati yangu na wewe, na kati ya wazao wangu na wazao wako milele.’”
+
+## 1 Samweli 20:43
+
 Hivyo Daudi akaondoka na Yonathani akaenda mjini.

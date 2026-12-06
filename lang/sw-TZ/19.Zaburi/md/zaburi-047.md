@@ -22,9 +22,8 @@
 ## Zaburi 47:4
 
 > Anachagua urithi wetu kwa ajili yetu,  
-> Fahari ya Yakobo ambaye anampenda.
-
-> Koma
+> Fahari ya Yakobo ambaye anampenda.  
+> Selah
 
 ---
 
