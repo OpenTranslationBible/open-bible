@@ -8,18 +8,18 @@
 ## Sofonia 2:2
 
 > Prima che il decreto sia compiuto—  
-> Il giorno passi come pula—  
-> Prima che venga su di voi l'ira ardente del Signore,  
-> Prima che venga su di voi il giorno dell'ira del Signore.
+> il giorno passa come pula—  
+> prima che venga su di voi l'ira ardente del Signore,  
+> prima che venga su di voi il giorno dell'ira del Signore.
 
 ## Sofonia 2:3
 
 > Cercate il Signore,  
-> Voi tutti umili della terra  
-> Che avete praticato i Suoi ordinamenti;  
-> Cercate la giustizia, cercate l'umiltà.  
+> voi tutti umili della terra  
+> che avete praticato i Suoi ordinamenti;  
+> cercate la giustizia, cercate l'umiltà.  
 > Forse rimarrete nascosti  
-> Nel giorno dell'ira del Signore.
+> nel giorno dell'ira del Signore.
 
 ---
 

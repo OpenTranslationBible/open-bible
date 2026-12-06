@@ -2,10 +2,7 @@
 
 ## 1 Samuele 4:1
 
-E la parola di Samuele si diffuse in tutto Israele.
-
----
-
+E la parola di Samuele si diffuse in tutto Israele.  
 Ora gli Israeliti uscirono per combattere contro i Filistei. Si accamparono a Eben-Ezer, e i Filistei si accamparono ad Afek.
 
 ## 1 Samuele 4:2

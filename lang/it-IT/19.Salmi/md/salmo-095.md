@@ -37,10 +37,7 @@
 ## Salmo 95:7
 
 > Perché Egli è il nostro Dio,  
-> E noi siamo il Suo popolo, il gregge che Egli guida.
-
----
-
+> E noi siamo il Suo popolo, il gregge che Egli guida.  
 > Oggi, se udite la Sua voce,
 
 ## Salmo 95:8

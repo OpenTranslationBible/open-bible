@@ -32,11 +32,11 @@ Così dice il Signore Dio riguardo a Edom—
 ## Abdia 1:5
 
 > “Se venissero a te dei ladri,  
-> Se dei rapinatori di notte—  
-> Oh come sarai rovinato!—  
-> Non ruberebbero solo fino a quando ne avessero abbastanza?  
+> se dei rapinatori di notte—  
+> oh, come sarai rovinato!—  
+> non ruberebbero solo fino a quando ne avessero abbastanza?  
 > Se venissero a te dei vendemmiatori,  
-> Non lascerebbero qualche racimolo?
+> non lascerebbero qualche racimolo?
 
 ## Abdia 1:6
 
@@ -46,11 +46,11 @@ Così dice il Signore Dio riguardo a Edom—
 ## Abdia 1:7
 
 > Tutti i popoli alleati con te  
-> Ti manderanno al confine,  
-> E i popoli in pace con te  
-> Ti inganneranno e ti sopraffaranno.  
+> ti manderanno al confine,  
+> e i popoli in pace con te  
+> ti inganneranno e ti sopraffaranno.  
 > Quelli che mangiano il tuo pane  
-> Ti tenderanno un'imboscata.  
+> ti tenderanno un'imboscata.  
 > (Non c'è comprensione in lui.)
 
 ## Abdia 1:8

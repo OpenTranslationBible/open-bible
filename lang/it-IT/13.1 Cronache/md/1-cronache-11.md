@@ -182,10 +182,9 @@ Quanto ad Abshai, fratello di Joab, era capo dei trenta.
 
 ## 1 Cronache 11:21
 
-Era onorato tra i trenta,
+Fu onorato il doppio dei tre e divenne il loro capo,
 
-> ma non raggiunse i tre.  
-> E Davide lo mise a capo della sua guardia.
+> sebbene non fosse annoverato fra i tre.
 
 ---
 

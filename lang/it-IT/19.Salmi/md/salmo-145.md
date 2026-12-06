@@ -71,12 +71,9 @@
 ## Salmo 145:13
 
 > Il Tuo regno è un regno eterno,  
-> E il Tuo dominio dura per tutte le generazioni.
-
----
-
+> E il Tuo dominio dura per tutte le generazioni.  
 > Il Signore è fedele in tutte le sue promesse  
-> e leale in tutte le sue opere
+> e leale in tutte le sue opere.
 
 ## Salmo 145:14
 

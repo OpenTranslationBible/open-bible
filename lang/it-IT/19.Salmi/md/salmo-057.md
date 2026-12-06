@@ -20,7 +20,7 @@
 
 > Egli manderà dal cielo e mi salverà;  
 > egli svergognerà chi mi calpesta.  
-> [Pausa]  
+> Selah  
 > Dio manderà la sua grazia e la sua verità.
 
 ---
@@ -47,7 +47,7 @@
 > l'anima mia è abbattuta;  
 > hanno scavato una fossa davanti a me;  
 > essi stessi vi sono caduti.  
-> [Pausa]
+> Selah
 
 ---
 

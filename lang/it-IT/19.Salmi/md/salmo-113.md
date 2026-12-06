@@ -2,10 +2,7 @@
 
 ## Salmo 113:1
 
-> Lodate il Signore!
-
----
-
+> Lodate il Signore!  
 > Lodate, voi servi del Signore,  
 > Lodate il nome del Signore.
 

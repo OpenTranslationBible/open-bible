@@ -7,9 +7,6 @@ Un altro giorno, i figli di Dio vennero a presentarsi davanti al Signore, e anch
 ## Giobbe 2:2
 
 E il Signore disse a Satana: “Da dove vieni?”
-
----
-
 Satana rispose al Signore: “Dal percorrere la terra e dal camminare avanti e indietro su di essa.”
 
 ---

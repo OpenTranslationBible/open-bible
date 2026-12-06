@@ -39,9 +39,6 @@ Quando il re tornò dal giardino del palazzo al luogo del banchetto, Aman era ca
 ## Ester 7:9
 
 Allora Harbona, uno degli eunuchi al servizio del re, disse: “Guarda, una forca alta cinquanta cubiti si trova a casa di Aman. L’aveva fatta preparare per Mardocheo, che aveva parlato per aiutare il re.”
-
----
-
 Il re disse: “Impiccatelo su di essa!”
 
 ## Ester 7:10

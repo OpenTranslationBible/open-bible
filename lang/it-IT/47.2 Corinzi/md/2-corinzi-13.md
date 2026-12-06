@@ -46,12 +46,8 @@ Infine, fratelli e sorelle, rallegratevi, mirate alla restaurazione, siate incor
 
 ## 2 Corinzi 13:12
 
-Salutatevi a vicenda calorosamente con un santo bacio.
+Salutatevi a vicenda calorosamente con un santo bacio. Tutti i credenti vi mandano i loro saluti.
 
 ## 2 Corinzi 13:13
-
-Tutti i credenti vi mandano i loro saluti.
-
-## 2 Corinzi 13:14
 
 La grazia del nostro Signore Gesù Cristo, l'amore di Dio, e la comunione dello Spirito Santo siano con tutti voi, per sempre.

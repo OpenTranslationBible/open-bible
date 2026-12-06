@@ -55,10 +55,7 @@
 
 ## Salmo 79:10
 
-> Perché dovrebbero le nazioni dire: “Dov'è il loro Dio?”
-
----
-
+> Perché dovrebbero le nazioni dire: “Dov'è il loro Dio?”  
 > Che la retribuzione per il sangue dei Tuoi servi che è stato versato  
 > Sia resa nota tra le nazioni davanti ai nostri occhi.
 

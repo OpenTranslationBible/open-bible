@@ -96,10 +96,7 @@
 ## Salmo 72:17
 
 > Il suo nome durerà in eterno;  
-> Il suo nome continuerà finché splenderà il sole;
-
----
-
+> Il suo nome continuerà finché splenderà il sole;  
 > E gli uomini si benediranno in lui;  
 > Tutte le nazioni lo chiameranno beato.
 

@@ -209,5 +209,8 @@ e si inchinò tre volte. E si baciarono e piansero insieme, ma Davide pianse di 
 ## 1 Samuele 20:42
 
 Gionatan disse a Davide: “Va' in sicurezza, poiché abbiamo giurato nel nome del Signore, dicendo,  
-‘Il Signore sarà tra me e te, e tra i miei discendenti e i tuoi discendenti per sempre.’”  
+‘Il Signore sarà tra me e te, e tra i miei discendenti e i tuoi discendenti per sempre.’”
+
+## 1 Samuele 20:43
+
 Così Davide partì e Gionatan andò in città.

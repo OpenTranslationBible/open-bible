@@ -81,8 +81,7 @@ Perciò,
 
 ## 2 Corinzi 6:18
 
-E
+E sarò un padre per voi,
 
-> Sarò un padre per voi,  
-> E voi sarete i Miei figli e figlie,”  
-> Dichiara il Signore Onnipotente.
+> e voi sarete i Miei figli e le Mie figlie,”  
+> dichiara il Signore Onnipotente.

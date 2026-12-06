@@ -15,9 +15,8 @@
 ## Salmo 20:3
 
 > Si ricordi di tutte le tue offerte  
-> E accetti con favore i tuoi olocausti!
-
-> [Pausa]
+> E accetti con favore i tuoi olocausti!  
+> Selah
 
 ## Salmo 20:4
 
@@ -29,10 +28,7 @@
 ## Salmo 20:5
 
 > Noi canteremo di gioia per la tua vittoria,  
-> E nel nome del nostro Dio alzeremo i nostri vessilli.
-
----
-
+> E nel nome del nostro Dio alzeremo i nostri vessilli.  
 > Il Signore adempia tutte le tue richieste.
 
 ---

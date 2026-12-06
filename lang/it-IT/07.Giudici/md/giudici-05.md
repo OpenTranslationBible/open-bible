@@ -64,8 +64,7 @@
 
 > la voce dei cantanti presso i luoghi d'acqua.
 > Raccontano le azioni giuste del Signore,
-> le azioni giuste dei suoi villaggi in Israele.
-
+> le azioni giuste dei suoi abitanti dei villaggi in Israele.
 > Allora il popolo del Signore
 > scese alle porte.
 

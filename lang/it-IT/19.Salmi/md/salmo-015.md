@@ -29,8 +29,5 @@
 ## Salmo 15:5
 
 > Non presta il suo denaro in modo ingiusto,  
-> Né accetta un regalo contro l'innocente.
-
----
-
+> Né accetta un regalo contro l'innocente.  
 > Chi vive in questo modo rimarrà saldo.

@@ -15,9 +15,8 @@
 ## Salmo 140:3
 
 > Affilano la loro lingua come un serpente;  
-> Il veleno di vipera è sotto le loro labbra.
-
-> [Pausa]
+> Il veleno di vipera è sotto le loro labbra.  
+> Selah
 
 ---
 
@@ -31,9 +30,8 @@
 
 > I superbi hanno teso un laccio per me, con trappole;  
 > Hanno steso una rete accanto al sentiero;  
-> Hanno preparato insidie per me.
-
-> [Pausa]
+> Hanno preparato insidie per me.  
+> Selah
 
 ---
 
@@ -50,9 +48,8 @@
 ## Salmo 140:8
 
 > Non concedere, Signore, i desideri dei malvagi;  
-> Non lasciare che i loro piani malvagi abbiano successo, affinché non siano esaltati.
-
-> [Pausa]
+> Non lasciare che i loro piani malvagi abbiano successo, affinché non siano esaltati.  
+> Selah
 
 ---
 

@@ -238,11 +238,11 @@ Quando i discepoli Giacomo e Giovanni videro questo, chiesero, “Signore, vuoi 
 
 ## Luca 9:55
 
-Ma Gesù si voltò verso di loro e li rimproverò.
+Ma Gesù si voltò verso di loro e li rimproverò [e disse: “Voi non sapete di quale spirito siete.”].
 
 ## Luca 9:56
 
-Poi Lui e i Suoi discepoli si spostarono in un altro villaggio.
+[Perché il Figlio dell'uomo non è venuto a distruggere le vite, ma a salvarle.] Poi Lui e i Suoi discepoli si spostarono in un altro villaggio.
 
 ---
 

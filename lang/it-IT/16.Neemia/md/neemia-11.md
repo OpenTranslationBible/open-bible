@@ -15,12 +15,9 @@ Questi sono i capi delle province che si stabilirono a Gerusalemme. Nelle città
 ## Neemia 11:4
 
 Alcuni dei figli di Giuda e Beniamino risiedevano a Gerusalemme.
-
----
-
 Dai figli di Giuda:
 
-> Ataia figlio di Uzzia, figlio di Zaccaria, figlio di Amaria, 
+> Ataia figlio di Uzzia, figlio di Zaccaria, figlio di Amaria,
 > figlio di Sefatia, figlio di Mahalalel, della discendenza di Perez;
 
 ## Neemia 11:5

@@ -8,8 +8,5 @@
 ## Salmo 117:2
 
 > Poiché la Sua bontà verso di noi è immensa,  
-> E la fedeltà del Signore dura per sempre.
-
----
-
+> E la fedeltà del Signore dura per sempre.  
 > Lodate il Signore!

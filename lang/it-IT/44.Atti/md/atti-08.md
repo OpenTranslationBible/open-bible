@@ -162,7 +162,7 @@ Mentre viaggiavano lungo la strada, giunsero a dell'acqua, e l'eunuco disse: “
 
 ## Atti 8:37
 
-[Questo versetto è tradizionalmente incluso in alcuni manoscritti: "Filippo disse: 'Se credi con tutto il cuore, puoi.' E lui rispose: 'Credo che Gesù Cristo è il Figlio di Dio.'"]
+[Filippo disse: “Se credi con tutto il cuore, puoi.” E lui rispose: “Credo che Gesù Cristo è il Figlio di Dio.”]
 
 ## Atti 8:38
 
