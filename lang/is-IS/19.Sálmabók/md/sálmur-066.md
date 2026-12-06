@@ -22,7 +22,7 @@
 > Og mun syngja þér lof;  
 > Þeir munu fagna nafni þínu.“
 
-> Selah
+> Sela
 
 ---
 
@@ -43,7 +43,7 @@
 > Augu hans fylgjast með þjóðunum;  
 > Uppreisnarmennirnir skulu ekki upphefja sig.
 
-> Selah
+> Sela
 
 ---
 
@@ -91,7 +91,7 @@
 > Með reyk hrúta;  
 > Ég mun færa naut og geithafra sem fórn.
 
-> Selah
+> Sela
 
 ---
 

@@ -17,7 +17,7 @@
 > Þar braut hann sundur logandi örvar,  
 > Skjöld, sverð og herklæði.
 
-> Selah
+> Sela
 
 ---
 
@@ -54,7 +54,7 @@
 > Þegar Guð reis upp til að framkvæma dóm,  
 > Til að frelsa alla hógværa jarðarinnar.
 
-> Selah
+> Sela
 
 ## Sálmur 76:10
 

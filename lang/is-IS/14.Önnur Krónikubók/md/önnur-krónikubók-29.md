@@ -194,10 +194,7 @@ svo að þeir gátu ekki fláið allar brennifórnirnar;
 
 ## 2 Kroníkubók 29:35
 
-Það voru einnig margar brennifórnir með fitu friðarfórnanna og með dreypifórnum fyrir brennifórnirnar.
-
----
-
+Það voru einnig margar brennifórnir með fitu friðarfórnanna og með dreypifórnum fyrir brennifórnirnar.  
 Þannig var þjónustan í húsi Drottins endurreist.
 
 ## 2 Kroníkubók 29:36

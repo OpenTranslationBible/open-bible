@@ -71,10 +71,7 @@
 ## Sálmur 145:13
 
 > Ríki þitt er eilíft ríki,  
-> og þitt vald varir um allar kynslóðir.
-
----
-
+> og þitt vald varir um allar kynslóðir.  
 > Drottinn er áreiðanlegur í öllum sínum fyrirheitum  
 > og trúr í öllum sínum verkum.
 

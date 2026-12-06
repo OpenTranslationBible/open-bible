@@ -37,7 +37,7 @@
 > Þetta er kynslóð þeirra sem leita hans,  
 > sem leita þíns ásjónu—Jakob.
 
-> Selah
+> Sela
 
 ---
 
@@ -64,4 +64,4 @@
 > Hver er þessi tignarlegi konungur?  
 > Drottinn hersveitanna, hann er sannarlega konungur dýrðarinnar.
 
-> Selah
+> Sela

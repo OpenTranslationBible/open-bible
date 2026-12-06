@@ -81,8 +81,7 @@ Eða hvaða samkomulag gæti fundist milli musteris Guðs og skurðgoða? Við e
 
 ## 2. Korintubréf 6:18
 
-Og
+Og ég mun vera faðir ykkar,
 
-> Ég mun vera faðir ykkar,  
-> Og þið skuluð vera synir mínir og dætur,“  
-> Segir Drottinn almáttugur.
+> og þið skuluð vera synir mínir og dætur,“  
+> segir Drottinn almáttugur.

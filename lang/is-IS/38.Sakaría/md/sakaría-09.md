@@ -2,14 +2,14 @@
 
 ## Sakaría 9:1
 
-Boðskapurinn
+Boðskapur orðs Drottins beinist að landi Hadrak,
 
-> Orð Drottins beinist að landi Hadrach, með Damaskus sem hvíldarstað þess—  
-> Því að augu mannkyns, sérstaklega allra ættkvísla Ísraels, eru á Drottni—
+> með Damaskus sem hvíldarstað þess—því að augu mannkyns,  
+> einkum allra ættkvísla Ísraels, hvíla á Drottni—
 
 ## Sakaría 9:2
 
-> Og einnig Hamat, sem liggur að því;  
+> og einnig Hamat, sem liggur að því;  
 > Týrus og Sídon, því að þau eru mjög vitur.
 
 ## Sakaría 9:3

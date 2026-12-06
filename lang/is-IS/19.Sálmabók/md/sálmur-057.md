@@ -20,7 +20,7 @@
 
 > Hann mun senda frá himni og bjarga mér;  
 > Hann ávítar þann sem traðkar á mér.  
-> Selah  
+> Sela  
 > Guð mun senda náð sína og sannleika sinn.
 
 ---
@@ -47,7 +47,7 @@
 > Sál mín er niðurbeygð;  
 > Þeir grófu gryfju fyrir mér;  
 > Þeir sjálfir hafa fallið í hana.  
-> Selah
+> Sela
 
 ---
 

@@ -102,7 +102,7 @@ Dedan, Tema, Bús og öllum sem hafa skegghorn klippt;
 
 ## Jeremía 25:26
 
-og öllum konungum norðursins, nær og fjær, einn eftir annan—allum konungsríkjum á yfirborði jarðar. Og eftir alla þá mun konungur Sesak drekka hann líka.
+og öllum konungum norðursins, nær og fjær, einn eftir annan—öllum konungsríkjum á yfirborði jarðar. Og eftir alla þá mun konungur Sesak drekka hann líka.
 
 ## Jeremía 25:27
 

@@ -55,10 +55,7 @@
 
 ## Sálmur 79:10
 
-> Hvers vegna ættu þjóðirnar að segja: „Hvar er Guð þeirra?“
-
----
-
+> Hvers vegna ættu þjóðirnar að segja: „Hvar er Guð þeirra?“  
 > Lát endurgjald fyrir blóð þjóna þinna sem hefur verið úthellt  
 > Verða þekkt meðal þjóðanna fyrir augum okkar.
 

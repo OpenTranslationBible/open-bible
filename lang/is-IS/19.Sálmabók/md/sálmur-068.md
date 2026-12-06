@@ -44,7 +44,7 @@
 > Guð, þegar þú fórst út fyrir fólki þínu,  
 > Þegar þú marséraðir um eyðimörkina,
 
-> Selah
+> Sela
 
 ## Sálmur 68:8
 
@@ -117,7 +117,7 @@
 > Lofaður sé Drottinn, sem daglega ber byrðar okkar,  
 > Guð sem er hjálpræði okkar.
 
-> Selah
+> Sela
 
 ## Sálmur 68:20
 
@@ -193,7 +193,7 @@
 > Syngið Guði, öll ríki jarðar,  
 > Syngið lof Drottni,
 
-> Selah
+> Sela
 
 ## Sálmur 68:33
 

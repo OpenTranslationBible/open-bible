@@ -50,7 +50,7 @@
 > Í borg Drottins hersveitanna, í borg Guðs vors;  
 > Guð mun staðfesta hana að eilífu.
 
-> Selah
+> Sela
 
 ---
 

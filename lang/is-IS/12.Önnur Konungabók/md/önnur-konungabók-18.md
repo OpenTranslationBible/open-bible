@@ -130,10 +130,10 @@ Svo er faraó konungur Egyptalands fyrir alla sem treysta á hann.
 
 ## 2 Konungabók 18:22
 
-En ef þú segir við mig, "Við höfum treyst á Drottin Guð okkar,"  
-er það ekki hann sem Hiskía hefur fjarlægt hæðirnar og altarana,  
+En ef þú segir við mig, „Við höfum treyst á Drottin Guð okkar,“  
+eru það ekki fórnarhæðir hans og ölturu sem Hiskía hefur fjarlægt,  
 og hefur sagt við Júda og Jerúsalem,  
-“Þið skuluð tilbiðja fyrir þessu altari í Jerúsalem”?
+„Þið skuluð tilbiðja fyrir þessu altari í Jerúsalem“?
 
 ## 2 Konungabók 18:23
 

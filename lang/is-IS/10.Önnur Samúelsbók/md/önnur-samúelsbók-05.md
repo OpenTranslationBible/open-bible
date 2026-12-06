@@ -36,7 +36,7 @@ Nú fór konungurinn og menn hans til Jerúsalem gegn Jebúsítum,
 íbúum landsins.  
 Og þeir sögðu við Davíð:  
 „Þú munt ekki komast hingað inn, heldur munu blindir og haltir snúa þér burt,“  
-hugsaði, „Davíð getur ekki komist hingað inn.“
+því að þeir hugsuðu: „Davíð getur ekki komist hingað inn.“
 
 ## 2. Samúelsbók 5:7
 

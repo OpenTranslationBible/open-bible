@@ -95,7 +95,7 @@
 > Drottinn hefur opinberað sig; hann hefur framkvæmt dóm.  
 > Illmenni er fangað í verkum eigin handa.
 
-> Higgaion Selah
+> Higgaion Sela
 
 ## Sálmur 9:17
 
@@ -119,4 +119,4 @@
 > Innrættu þeim ótta, Drottinn;  
 > Lát þjóðirnar vita að þær eru aðeins menn.
 
-> Selah
+> Sela

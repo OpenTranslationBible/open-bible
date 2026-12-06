@@ -151,7 +151,7 @@ Afkomendur Elkana voru:
 
 Elkana:
 
-> Elkana sem gat, Sófaí sem gat, Nahat,
+> Elkana sem gat, Sófaí sem gat, Nahat sem gat,
 
 ## 1 Kroníkubók 6:27
 
@@ -171,7 +171,7 @@ Afkomendur Samúel voru:
 
 Synir Merarí voru:
 
-> Mahli, Líbní sem gat, Símeí sem gat, Ússa,
+> Mahli, Líbní sem gat, Símeí sem gat, Ússa sem gat,
 
 ## 1 Kroníkubók 6:30
 

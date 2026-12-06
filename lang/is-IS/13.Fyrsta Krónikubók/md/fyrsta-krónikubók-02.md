@@ -6,11 +6,9 @@
 
 > Rúben, Símeon, Leví, Júda, Íssakar, Sebúlon,
 
-> Dan, Jósef, Benjamín, Naftalí, Gað og Asser
-
 ## 1. Kroníkubók 2:2
 
-.
+Dan, Jósef, Benjamín, Naftalí, Gað og Asser.
 
 ## 1. Kroníkubók 2:3
 

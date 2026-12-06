@@ -4,10 +4,10 @@
 Orð Drottins kom til mín og sagði:
 
 ## Esekíel 38:2
-„Mannssonur, snúðu andliti þínu gegn Góg í landi Magóg, höfðingja Mesek og Túbal, og spáðu gegn honum,
+„Mannssonur, snúðu andliti þínu gegn Góg í landi Magóg, yfirhöfðingja Mesek og Túbal, og spáðu gegn honum,
 
 ## Esekíel 38:3
-og segðu: ‘Svo segir Drottinn Guð: Sjá, ég er á móti þér, Góg, höfðingi Mesek og Túbal.
+og segðu: ‘Svo segir Drottinn Guð: Sjá, ég er á móti þér, Góg, yfirhöfðingi Mesek og Túbal.
 
 ## Esekíel 38:4
 Ég mun snúa þér við, setja króka í kjálka þína og leiða þig út með allan her þinn—hesta þína og riddara, allir skrautlega búnir, mikill fjöldi með skjöld og buklara, allir vopnaðir sverðum.

@@ -25,9 +25,6 @@ Konungurinn spurði: „Hvaða heiður eða viðurkenning hefur verið veitt Mor
 ## Ester 6:6
 
 Þegar Haman kom inn, spurði konungurinn hann: „Hvað ætti að gera fyrir manninn sem konungurinn óskar að heiðra?“
-
----
-
 Haman hugsaði með sér: „Hvern myndi konungurinn vilja heiðra meira en mig?“
 
 ## Ester 6:7
@@ -59,9 +56,6 @@ Eftir það sneri Mordekai aftur að hlið konungsins, en Haman flýtti sér hei
 ## Ester 6:13
 
 Haman sagði Zeresh konu sinni og öllum vinum sínum frá öllu sem hafði komið fyrir hann.
-
----
-
 Vitrir menn hans og kona hans Zeresh sögðu við hann: „Ef Mordekai, sem þú hefur byrjað að falla fyrir, er af gyðingaættum, muntu ekki sigra gegn honum, heldur munt vissulega koma til falls.“
 
 ## Ester 6:14

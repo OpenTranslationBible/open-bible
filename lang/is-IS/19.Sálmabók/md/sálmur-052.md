@@ -17,7 +17,7 @@
 > Þú kýst illt fram yfir gott,  
 > Lygi fram yfir að tala rétt.
 
-> Selah
+> Sela
 
 ## Sálmur 52:4
 
@@ -32,7 +32,7 @@
 > Hann mun grípa þig og fjarlægja þig úr bústað þínum,  
 > Og uppræta þig úr landi lifenda.
 
-> Selah
+> Sela
 
 ## Sálmur 52:6
 

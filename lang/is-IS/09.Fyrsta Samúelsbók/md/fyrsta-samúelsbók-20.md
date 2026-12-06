@@ -22,13 +22,13 @@ En sannarlega, svo sannarlega sem Drottinn lifir og svo sannarlega sem þú sjá
 
 ## 1. Samúelsbók 20:5
 
-Davíð sagði við Jónatan: "Sjá, á morgun er nýtt tungl, og ég er búist við að sitja með konungi að borða.  
-En leyfðu mér að fara, svo að ég geti falið mig á akrinum til þriðju kvölds.
+Davíð sagði við Jónatan: "Sjá, á morgun er nýtt tungl, og ætlast er til að ég sitji til borðs með konunginum.  
+En leyfðu mér að fara, svo að ég geti falið mig á akrinum til þriðja kvölds.
 
 ## 1. Samúelsbók 20:6
 
-Ef faðir þinn saknar mín alls, þá segðu: 'Davíð bað mig innilega um leyfi til að fara til Betlehem, borgar sinnar,  
-því að þar er árlegt fórn fyrir alla fjölskylduna.'
+Ef faðir þinn saknar mín yfirleitt, þá segðu: 'Davíð bað mig innilega um leyfi til að skreppa til Betlehem, borgar sinnar,  
+því að þar er árleg fórn fyrir alla fjölskylduna.'
 
 ## 1. Samúelsbók 20:7
 
@@ -37,8 +37,8 @@ en ef hann verður reiður, þá veistu að hann hefur ákveðið að skaða mig
 
 ## 1. Samúelsbók 20:8
 
-Þess vegna sýndu þjón þínum góðvild, því að þú hefur fært þjón þinn í sáttmála Drottins við þig.  
-En ef sekt er í mér, þá drepðu mig sjálfur; því hvers vegna ættir þú að færa mig til föður þíns?"
+Þess vegna sýndu þjóni þínum góðvild, því að þú hefur gert sáttmála frammi fyrir Drottni við þjón þinn.  
+En ef sekt er í mér, þá deyddu mig sjálfur; því hvers vegna ættir þú að færa mig til föður þíns?"
 
 ## 1. Samúelsbók 20:9
 
@@ -128,7 +128,7 @@ Konungurinn sat á sínum stað eins og venjulega, sætið við vegginn;
 ## 1. Samúelsbók 20:26
 
 Samt sagði Sál ekkert þann dag, því að hann hugsaði:  
-"Það hlýtur að vera slys; hann er ekki helgur; vissulega er hann ekki hreinn."
+"Eitthvað hefur hent hann; hann er ekki hreinn samkvæmt lögmálinu; vissulega er hann ekki hreinn."
 
 ## 1. Samúelsbók 20:27
 
@@ -155,7 +155,7 @@ Veit ég ekki að þú ert að velja son Ísaí til skammar fyrir sjálfan þig 
 
 ## 1. Samúelsbók 20:31
 
-Því að svo lengi sem sonur Ísaí lifir á jörðinni, mun ríki þitt ekki verða staðfest.  
+Því að svo lengi sem sonur Ísaí lifir á jörðinni, munt hvorki þú né konungdómur þinn verða staðfestur.  
 Nú þá, sendu einhvern og láttu færa hann til mín, því að hann er dauðadæmdur!"
 
 ## 1. Samúelsbók 20:32
@@ -209,5 +209,8 @@ og laut þrisvar sinnum. Og þeir kysstu hvorn annan og grétu saman, en Davíð
 ## 1. Samúelsbók 20:42
 
 Jónatan sagði við Davíð: "Farðu í öryggi, þar sem við höfum svarið í nafni Drottins, segjandi,  
-'Drottinn mun vera á milli mín og þín, og á milli afkomenda minna og afkomenda þinna að eilífu.'"  
+'Drottinn mun vera á milli mín og þín, og á milli afkomenda minna og afkomenda þinna að eilífu.'"
+
+## 1. Samúelsbók 20:43
+
 Svo lagði Davíð af stað og Jónatan fór inn í borgina.

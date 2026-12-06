@@ -22,8 +22,6 @@ Enn fremur skulu gull- og silfurgripirnir úr húsi Guðs, sem Nebúkadresar tó
 
 ---
 
----
-
 ## Ezra 6:6
 
 Nú, Tattenai, landstjóri héraðsins handan Fljótsins, Setar-Bósenai, og félagar ykkar, embættismenn þess svæðis, haldið ykkur fjarri þar.

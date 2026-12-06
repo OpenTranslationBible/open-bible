@@ -26,11 +26,11 @@ Hver er sá sem sigrar heiminn, nema sá sem trúir að Jesús sé Sonur Guðs?
 
 ## 1 Jóhannesarbréf 5:7
 
-Því það eru þessir þrír sem bera vitni:
+Því að þrír eru þeir sem bera vitni [á himni: Faðirinn, Orðið og heilagur andi; og þessir þrír eru eitt.
 
 ## 1 Jóhannesarbréf 5:8
 
-andinn, vatnið og blóðið; og þessir þrír eru í samhljómi.
+Og þrír eru þeir sem bera vitni á jörðu]: andinn, vatnið og blóðið; og þessir þrír eru í samhljómi.
 
 ## 1 Jóhannesarbréf 5:9
 

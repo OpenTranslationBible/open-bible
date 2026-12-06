@@ -7,7 +7,7 @@
 > Guð sé okkur náðugur og blessi okkur,  
 > Og láti ljós sitt skína yfir okkur—
 
-> Selah
+> Sela
 
 ## Sálmur 67:2
 
@@ -27,7 +27,7 @@
 > Því að þú munt dæma þjóðirnar með réttlæti  
 > Og leiða þjóðirnar á jörðinni.
 
-> Selah
+> Sela
 
 ## Sálmur 67:5
 

@@ -43,9 +43,6 @@ Haman fór þann dag glaður og með glatt hjarta. En þegar hann sá Mordekai v
 ## Ester 5:10
 
 Samt sem áður, stillti Haman sig og fór heim.
-
----
-
 Hann kallaði saman vini sína og Seres, konu sína,
 
 ## Ester 5:11

@@ -31,9 +31,6 @@ Einn daginn komu synir Guðs til að kynna sig fyrir Drottni, og Satan kom einni
 ## Job 1:7
 
 Drottinn spurði Satan: „Hvaðan kemur þú?“
-
----
-
 Satan svaraði Drottni: „Frá því að reika um jörðina og ganga fram og aftur á henni.“
 
 ## Job 1:8

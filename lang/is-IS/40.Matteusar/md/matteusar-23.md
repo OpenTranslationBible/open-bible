@@ -56,7 +56,7 @@ Sá sem er mestur meðal ykkar skal vera þjónn ykkar.
 
 ## Matteus 23:14
 
-[14]
+[„Vei ykkur, fræðimenn og Farísear, hræsnarar! Þið gleypið heimili ekkna og flytjið langar bænir til að sýnast. Fyrir það munuð þið hljóta miklu þyngri dóm.“]
 
 ## Matteus 23:15
 

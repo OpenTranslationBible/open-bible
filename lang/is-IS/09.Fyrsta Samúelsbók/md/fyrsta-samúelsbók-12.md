@@ -37,7 +37,7 @@ Nú skulið þið standa kyrr, svo að ég geti fært ykkur rök fyrir Drottni u
 
 ## 1. Samúelsbók 12:9
 
-En þeir gleymdu Drottni Guði sínum, og svo leyfði hann þeim að falla í hendur Sisera, hershöfðingja í Heres, og í hendur Filista, og í hendur konungi Móab, og þeir börðust gegn þeim.
+En þeir gleymdu Drottni Guði sínum, og svo leyfði hann þeim að falla í hendur Sisera, hershöfðingja í Hasór, og í hendur Filista, og í hendur konungi Móab, og þeir börðust gegn þeim.
 
 ## 1. Samúelsbók 12:10
 

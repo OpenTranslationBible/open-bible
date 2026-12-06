@@ -120,7 +120,7 @@
 ## Job 6:23
 
 > eða, ‘Frelsið mig úr hendi óvinarins,’
-> eða, ‘Leystið mig úr klóm hinna miskunnarlausu’?
+> eða, ‘Leysið mig úr klóm hinna miskunnarlausu’?
 
 ---
 

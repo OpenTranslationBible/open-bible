@@ -7,9 +7,6 @@
 ## Job 2:2
 
 Og Drottinn sagði við Satan: „Hvaðan kemur þú?“
-
----
-
 Satan svaraði Drottni: „Frá því að reika um jörðina og ganga fram og aftur á henni.“
 
 ---

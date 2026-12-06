@@ -70,10 +70,9 @@ en ef einhver þjáist sem kristinn, ætti hann ekki að skammast sín, heldur �
 
 ## 1 Pétursbréf 4:18
 
-Og
+Og ef það er með erfiðleikum sem hinn réttláti er frelsaður,
 
-> ef það er með erfiðleikum sem hinn réttláti er frelsaður,
-> hvað verður um guðlausan manninn og syndarann?
+> hvað verður þá um guðlausan manninn og syndarann?
 
 ## 1 Pétursbréf 4:19
 

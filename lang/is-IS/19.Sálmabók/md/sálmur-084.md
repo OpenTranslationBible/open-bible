@@ -24,7 +24,7 @@
 > Sælir eru þeir sem búa í húsi þínu!  
 > Þeir lofa þig stöðugt.
 
-> Selah
+> Sela
 
 ---
 
@@ -50,7 +50,7 @@
 > Drottinn Guð hersveitanna, heyr bæn mína;  
 > Gef gaum, Guð Jakobs!
 
-> Selah
+> Sela
 
 ## Sálmur 84:9
 

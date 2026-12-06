@@ -63,8 +63,8 @@ Konungurinn kallaði þá á Síba, þjón Sáls, og sagði við hann,
 
 Þú, synir þínir og þjónar þínir skuluð vinna landið fyrir hann,  
 og safna uppskerunni  
-svo að sonur húsbónda þíns hafi mat;  
-þó skal Mefíbóset, sonur húsbónda þíns, eta við borð mitt reglulega.“  
+svo að sonarsonur húsbónda þíns hafi mat;  
+þó skal Mefíbóset, sonarsonur húsbónda þíns, eta við borð mitt reglulega.“  
 Síba átti fimmtán syni og tuttugu þjóna.
 
 ## 2. Samúelsbók 9:11

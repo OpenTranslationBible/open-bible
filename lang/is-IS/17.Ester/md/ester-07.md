@@ -39,9 +39,6 @@ Konungurinn reis upp í reiði frá víninu og fór út í garð hallarinnar. En
 ## Ester 7:9
 
 Þá sagði Harbóna, einn af geldingum sem þjónuðu konunginum: „Sjá, gálgi fimmtíu álna hár stendur við hús Hamans. Hann lét gera hann fyrir Mordekai, sem talaði upp til að hjálpa konunginum.“
-
----
-
 Konungurinn sagði: „Hengið hann á hann!“
 
 ## Ester 7:10

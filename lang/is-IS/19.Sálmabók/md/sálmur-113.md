@@ -2,10 +2,7 @@
 
 ## Sálmur 113:1
 
-> Lofið Drottin!
-
----
-
+> Lofið Drottin!  
 > Lofið, þér þjónar Drottins,  
 > lofið nafn Drottins.
 

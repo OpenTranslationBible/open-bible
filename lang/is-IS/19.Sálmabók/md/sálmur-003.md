@@ -12,7 +12,7 @@
 > Margir segja um mig,  
 > „Engin hjálp er honum frá Guði.“
 
-> Selah
+> Sela
 
 ---
 
@@ -26,7 +26,7 @@
 > Ég kallaði til Drottins með rödd minni,  
 > Og Hann svaraði mér frá heilögu fjalli sínu.
 
-> Selah
+> Sela
 
 ---
 
@@ -55,4 +55,4 @@
 > Frelsun er Drottins;  
 > Megi blessun Þín hvíla á lýð Þínum.
 
-> Selah
+> Sela

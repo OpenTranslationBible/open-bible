@@ -61,10 +61,9 @@ Ekki líkja eftir þeim: Faðir ykkar veit um þarfir ykkar áður en þið bið
 ## Matteus 6:13
 
 > Og leið oss ekki í freistni,  
-> heldur frelsa oss frá illu.’
-
+> heldur frelsa oss frá illu.’  
 > Því að þitt er ríkið, mátturinn, dýrðin,  
-> að eilífu. Amen
+> að eilífu. Amen.
 
 ---
 

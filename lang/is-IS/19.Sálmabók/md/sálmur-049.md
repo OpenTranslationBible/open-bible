@@ -75,7 +75,7 @@
 > Slíkur er vegur þeirra sem eru heimskir,  
 > Og þeirra sem fylgja þeim og samþykkja orð þeirra.
 
-> Selah
+> Sela
 
 ## Sálmur 49:14
 
@@ -90,7 +90,7 @@
 > En Guð mun leysa sál mína úr greipum Sheol,  
 > Því hann mun taka mig til sín.
 
-> Selah
+> Sela
 
 ## Sálmur 49:16
 
