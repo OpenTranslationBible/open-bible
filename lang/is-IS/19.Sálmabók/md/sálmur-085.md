@@ -12,7 +12,7 @@
 > Þú fyrirgaft misgjörð lýðs þíns;  
 > Þú huldir allar syndir þeirra.
 
-> Selah
+> Sela
 
 ## Sálmur 85:3
 

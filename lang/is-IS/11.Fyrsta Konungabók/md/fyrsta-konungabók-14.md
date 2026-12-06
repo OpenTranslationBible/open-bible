@@ -158,7 +158,7 @@ sem Drottinn hafði útrýmt fyrir Ísraelsmönnum.
 Og hann tók fjársjóðu húss Drottins  
 og fjársjóðu konungshallarinnar,  
 og hann tók allt;  
-hann tók einnig öll gullskjöldin sem Salómon hafði gert.
+hann tók einnig alla gullskildina sem Salómon hafði gert.
 
 ## 1. Konungabók 14:27
 

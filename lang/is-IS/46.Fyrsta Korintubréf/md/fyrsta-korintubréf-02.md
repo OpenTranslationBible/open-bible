@@ -66,8 +66,8 @@ En sá sem er andlegur metur alla hluti, en hann sjálfur er metinn af engum.
 
 ## Fyrra Korintubréf 2:16
 
-Því
+Því að hver getur þekkt huga Drottins,
 
-> hver getur þekkt huga Drottins, svo að hann geti leiðbeint honum?
+> svo að hann geti leiðbeint honum?
 
 En við höfum huga Krists.

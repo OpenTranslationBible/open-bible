@@ -20,7 +20,7 @@
 > Jörðin og allir sem á henni búa skjálfa;  
 > það er ég sem hef fest stoðir hennar.
 
-> Selah
+> Sela
 
 ## Sálmur 75:4
 

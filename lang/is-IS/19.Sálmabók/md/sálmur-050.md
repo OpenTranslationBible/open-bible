@@ -33,7 +33,7 @@
 > Og himnarnir kunngera réttlæti hans,  
 > Því Guð sjálfur er dómari.
 
-> Selah
+> Sela
 
 ---
 

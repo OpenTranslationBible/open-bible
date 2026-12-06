@@ -8,8 +8,5 @@
 ## Sálmur 117:2
 
 > Því að miskunn hans við oss er mikil,  
-> Og trúfesti Drottins varir að eilífu.
-
----
-
+> Og trúfesti Drottins varir að eilífu.  
 > Heiðrið Drottin!

@@ -29,8 +29,5 @@
 ## Sálmur 15:5
 
 > Hann lánar ekki fé sitt með rangindum,  
-> Og tekur ekki mútur gegn saklausum.
-
----
-
+> Og tekur ekki mútur gegn saklausum.  
 > Sá sem lifir á þennan hátt mun standa stöðugur.

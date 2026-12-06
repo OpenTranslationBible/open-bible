@@ -33,11 +33,10 @@ fyrr en hún vill.
 ## Ljóðaljóðin 8:5
 
 Hver er þessi sem kemur upp úr eyðimörkinni  
-hallandi á ástvin sinn?”
-
-„Undir eplatrénu vakti ég þig;  
+hallandi á ástvin sinn?  
+Undir eplatrénu vakti ég þig;  
 þar gekk móðir þín með þig,  
-þar var hún í fæðingarmeiðslum og fæddi þig.
+þar var hún í fæðingarhríðum og fæddi þig.
 
 ## Ljóðaljóðin 8:6
 

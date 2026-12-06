@@ -238,11 +238,11 @@ en fólkið þar tók ekki á móti honum, því hann var á leið til Jerúsale
 
 ## Lúkas 9:55
 
-En Jesús sneri sér að þeim og ávítaði þá.
+En Jesús sneri sér að þeim og ávítaði þá [og sagði: „Þið vitið ekki hvers anda þið eruð.“].
 
 ## Lúkas 9:56
 
-Síðan héldu hann og lærisveinar hans áfram til annars þorps.
+[Því að Mannssonurinn kom ekki til að tortíma lífi manna, heldur til að frelsa það.] Síðan héldu hann og lærisveinar hans áfram til annars þorps.
 
 ---
 

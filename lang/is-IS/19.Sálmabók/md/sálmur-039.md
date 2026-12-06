@@ -35,7 +35,7 @@
 > Og líf mitt er einskis fyrir þér;  
 > Sannarlega, öll mannkyn er aðeins andardráttur.
 
-> Selah
+> Sela
 
 ---
 
@@ -73,7 +73,7 @@
 > Þú eyðir því sem honum er kært eins og mölur;  
 > Sannarlega, öll mannkyn er aðeins andardráttur.
 
-> Selah
+> Sela
 
 ---
 

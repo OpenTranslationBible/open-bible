@@ -20,7 +20,7 @@
 > Þegar ég hugsa um Guð, verð ég órólegur;  
 > Þegar ég andvarpa, verður andi minn máttlaus.
 
-> Selah
+> Sela
 
 ## Sálmur 77:4
 
@@ -55,7 +55,7 @@
 > Hefur Guð gleymt að vera náðugur,  
 > Eða hefur hann í reiði haldið aftur af miskunn sinni?
 
-> Selah
+> Sela
 
 ---
 
@@ -91,7 +91,7 @@
 > Með krafti þínum hefur þú endurleyst lýð þinn,  
 > Afkomendur Jakobs og Jósefs.
 
-> Selah
+> Sela
 
 ---
 

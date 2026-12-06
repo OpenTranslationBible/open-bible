@@ -21,9 +21,9 @@ og var eins og dóttir fyrir hann.
 ## 2. Samúelsbók 12:4
 
 Nú kom gestur til ríka mannsins,  
-og hann gat ekki fengið sig til að taka nokkurt dýr úr eigin hjörð eða hjarð  
+og hann gat ekki fengið sig til að taka nokkurt dýr úr eigin sauðahjörð eða nautahjörð  
 til að búa til fyrir ferðamanninn sem kom til hans;  
-svo hann tók lamb fátæka mannsins og bjó það til fyrir manninn sem kom til hans.“
+svo hann tók gimbrarlamb fátæka mannsins og bjó það til fyrir manninn sem kom til hans.“
 
 ## 2. Samúelsbók 12:5
 

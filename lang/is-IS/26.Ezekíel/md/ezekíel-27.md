@@ -61,8 +61,7 @@ Segðu við Týrus, sem situr við hlið hafsins, kaupmaður þjóða við marga
 
 ## Esekíel 27:11
 
-> Menn Arvad og
-> her þinn voru á veggjum þínum allt um kring,
+> Menn Arvad og her þinn voru á veggjum þínum allt um kring,
 > og Gammadím voru í turnum þínum.
 > Þeir hengdu skjöldu sína á veggi þína allt um kring;
 > þeir fullkomnuðu fegurð þína.

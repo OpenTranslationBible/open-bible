@@ -66,7 +66,7 @@ með þeim sem áttu að fara út á hvíldardegi,
 
 ## 2 Kroníkubók 23:9
 
-Þá gaf Jójada prestur hundraðshöfðingjunum spjótin og stórar og litlar skildir  
+Þá gaf Jójada prestur hundraðshöfðingjunum spjótin og stóru og litlu skildina  
 sem höfðu verið Davíðs konungs, sem voru í húsi Guðs.
 
 ---

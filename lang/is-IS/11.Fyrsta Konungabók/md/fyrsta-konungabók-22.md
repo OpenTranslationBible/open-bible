@@ -207,52 +207,55 @@ Jósafat var þrjátíu og fimm ára þegar hann hóf stjórn sína, og hann rí
 
 ## 1. Konungabók 22:43
 
-Hann fylgdi vegum föður síns Asa og víkjaði ekki frá þeim; hann gerði það sem rétt var í augum Drottins.  
-En háu staðirnir voru ekki fjarlægðir, og fólkið hélt áfram að færa þar fórnir og brenna reykelsi.
+Hann fylgdi vegum föður síns Asa og vék ekki frá þeim; hann gerði það sem rétt var í augum Drottins.
 
 ## 1. Konungabók 22:44
+
+En háu staðirnir voru ekki fjarlægðir, og fólkið hélt áfram að færa þar fórnir og brenna reykelsi.
+
+## 1. Konungabók 22:45
 
 Jósafat hélt friðsamlegum samskiptum við konung Ísraels.
 
 ---
 
-## 1. Konungabók 22:45
+## 1. Konungabók 22:46
 
 Hvað varðar önnur verk Jósafats, hin miklu afrek hans og orrusturnar sem hann háði — eru þau ekki skráð í Krónikubók konunga Júda?
 
-## 1. Konungabók 22:46
+## 1. Konungabók 22:47
 
 Hann fjarlægði úr landinu þá sem eftir voru af karlkyns skækjum sem höfðu verið frá dögum föður hans Asa.
 
-## 1. Konungabók 22:47
+## 1. Konungabók 22:48
 
 Það var enginn konungur í Edóm; staðgengill stjórnaði í stað konungs.
 
-## 1. Konungabók 22:48
+## 1. Konungabók 22:49
 
 Jósafat byggði skip Tarshish til að sigla til Ófír eftir gull, en þau sigldu aldrei, því þau brotnuðu við Esjón-Geber.
 
-## 1. Konungabók 22:49
+## 1. Konungabók 22:50
 
 Á þessum tíma lagði Ahazía, sonur Akabs, til við Jósafat: „Leyfðu mönnum mínum að sigla með þínum,“ en Jósafat hafnaði því.
 
 ---
 
-## 1. Konungabók 22:50
+## 1. Konungabók 22:51
 
 Jósafat var lagður til hvílu hjá forfeðrum sínum og var grafinn með þeim í borg Davíðs föður síns.  
 Og sonur hans Jóram tók við sem konungur.
 
 ---
 
-## 1. Konungabók 22:51
+## 1. Konungabók 22:52
 
 Ahazía, sonur Akabs, hóf stjórn sína yfir Ísrael í Samaríu á sautjánda ári Jósafats, konungs Júda, og hann ríkti yfir Ísrael í tvö ár.
 
-## 1. Konungabók 22:52
+## 1. Konungabók 22:53
 
 Hann gerði það sem illt var í augum Drottins og gekk í vegum föður síns og móður sinnar og í vegum Jeróbóams, sonar Nebats, sem leiddi Ísrael í synd.
 
-## 1. Konungabók 22:53
+## 1. Konungabók 22:54
 
 Hann þjónaði og tilbað Baal og vakti reiði Drottins, Guðs Ísraels, rétt eins og faðir hans hafði gert.

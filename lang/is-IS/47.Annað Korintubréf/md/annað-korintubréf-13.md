@@ -46,12 +46,8 @@ Að lokum, bræður og systur, gleðjist, stefnið að endurreisn, verið hvött
 
 ## 2. Korintubréf 13:12
 
-Heilsið hver öðrum hlýlega með heilögum kossi.
+Heilsið hver öðrum hlýlega með heilögum kossi. Allir trúaðir senda ykkur kveðjur.
 
 ## 2. Korintubréf 13:13
-
-Allir trúaðir senda ykkur kveðjur.
-
-## 2. Korintubréf 13:14
 
 Náð Drottins vors Jesú Krists, kærleikur Guðs og samfélag heilags anda sé með ykkur öllum, að eilífu.

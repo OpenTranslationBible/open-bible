@@ -114,7 +114,7 @@ Svo Batseba sagði: „Gott og vel; ég mun tala við konunginn fyrir þig.“
 
 ## 1. Konungabók 2:19
 
-Svo Batseba fór til konung Salómons til að tala við hann fyrir Adónía.  
+Svo fór Batseba til Salómons konungs til að tala við hann fyrir Adónía.  
 Og konungurinn reis upp til að mæta henni og laut henni,  
 og settist á hásæti sitt  
 og lét setja hásæti fyrir móður konungsins,  

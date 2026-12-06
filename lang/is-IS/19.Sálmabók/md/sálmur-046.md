@@ -17,7 +17,7 @@
 > þótt vötnin dynji og freyði,  
 > þótt fjöllin skjálfi við ofmetnað þeirra.
 
-> Selah
+> Sela
 
 ---
 
@@ -43,7 +43,7 @@
 > Drottinn allsherjar er með oss;  
 > Guð Jakobs er vígi okkar.
 
-> Selah
+> Sela
 
 ---
 
@@ -71,4 +71,4 @@
 > Drottinn allsherjar er með oss;  
 > Guð Jakobs er vígi okkar.
 
-> Selah
+> Sela

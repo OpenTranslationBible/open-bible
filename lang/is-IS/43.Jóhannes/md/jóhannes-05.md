@@ -14,7 +14,7 @@ Eftir þessa atburði var hátíð Gyðinga, og Jesús fór upp til Jerúsalem.
 
 ## Jóhannes 5:4
 
-[4]
+[Öðru hverju steig engill niður í laugina og hrærði vatnið, og sá sem fyrstur fór ofan í eftir að vatnið var hrært varð heill af hverjum þeim sjúkdómi sem hann hafði.]
 
 ## Jóhannes 5:5
 

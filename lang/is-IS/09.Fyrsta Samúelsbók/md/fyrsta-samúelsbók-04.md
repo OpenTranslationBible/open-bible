@@ -2,10 +2,7 @@
 
 ## 1. Samúelsbók 4:1
 
-Og orð Samúels breiddist út um allan Ísrael.
-
----
-
+Og orð Samúels breiddist út um allan Ísrael.  
 Nú fóru Ísraelsmenn til að berjast við Filista. Þeir settu upp búðir við Ebeneser, og Filistar settu upp búðir við Afek.
 
 ## 1. Samúelsbók 4:2

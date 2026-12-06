@@ -26,7 +26,7 @@
 > Megi ég búa í tjaldi þínu að eilífu;  
 > Leyf mér að finna öryggi í skjóli vængja þinna.
 
-> Selah
+> Sela
 
 ## Sálmur 61:5
 

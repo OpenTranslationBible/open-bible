@@ -37,10 +37,7 @@
 ## Sálmur 95:7
 
 > Því að hann er Guð okkar,  
-> og við erum fólk hans, hjörðin sem hann gætir.
-
----
-
+> og við erum fólk hans, hjörðin sem hann gætir.  
 > Í dag, ef þér heyrið raust hans,
 
 ## Sálmur 95:8

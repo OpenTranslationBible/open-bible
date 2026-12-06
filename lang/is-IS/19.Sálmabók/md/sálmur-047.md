@@ -24,7 +24,7 @@
 > Hann velur erfðahlut vorn fyrir oss,  
 > stoltið Jakobs, sem hann elskar.
 
-> Selah
+> Sela
 
 ---
 

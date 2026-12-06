@@ -17,11 +17,11 @@
 > Hann minnist allra fórna þinna  
 > Og taki brennifórnir þínar með velþóknun!
 
-> Selah
+> Sela
 
 ## Sálmur 20:4
 
-> Hann gefi þér hjarta þitt's ósk  
+> Hann gefi þér það sem hjarta þitt þráir  
 > Og uppfylli öll áform þín!
 
 ---
@@ -29,10 +29,7 @@
 ## Sálmur 20:5
 
 > Vér munum syngja af gleði yfir sigri þínum,  
-> Og í nafni Guðs vors munum vér reisa merki vor.
-
----
-
+> Og í nafni Guðs vors munum vér reisa merki vor.  
 > Drottinn uppfylli allar óskir þínar.
 
 ---

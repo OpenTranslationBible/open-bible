@@ -14,7 +14,7 @@
 > Þú hefur veitt honum hjartans ósk hans,  
 > Og þú hefur ekki synjað beiðni varanna hans.
 
-> Selah
+> Sela
 
 ## Sálmur 21:3
 

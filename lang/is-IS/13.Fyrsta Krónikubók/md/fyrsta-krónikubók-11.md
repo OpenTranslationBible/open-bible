@@ -182,10 +182,9 @@ Hvað Absaí bróður Jóabs varðar, þá var hann höfðingi hinna þrjátíu.
 
 ## 1 Kroníkubók 11:21
 
-Hann var heiðraður meðal hinna þrjátíu,
+Hann var tvöfalt heiðraður umfram hina þrjá og varð foringi þeirra,
 
-> en hann náði ekki til hinna þriggja.  
-> Og Davíð skipaði hann yfir varðsveit sína.
+> þótt hann væri ekki talinn meðal hinna þriggja.
 
 ---
 

@@ -115,8 +115,7 @@ Eftir frekari hótanir slepptu þeir þeim, því þeir fundu enga leið til að
 ## Postulasagan 4:26
 
 > Konungar jarðarinnar rísa upp og höfðingjarnir safnast saman
-> gegn Drottni og
-> gegn hans Smurða.“
+> gegn Drottni og gegn hans Smurða.“
 
 ## Postulasagan 4:27
 

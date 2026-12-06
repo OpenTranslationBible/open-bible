@@ -25,10 +25,7 @@
 ## Sálmur 81:5
 
 > Hann setti það upp sem vitnisburð í Jósef,  
-> Þegar hann ferðaðist um Egyptaland;
-
----
-
+> Þegar hann ferðaðist um Egyptaland;  
 > Ég heyrði tungumál sem ég skildi ekki:
 
 ---
@@ -44,7 +41,7 @@
 > Ég svaraði þér úr leyndardómi þrumunnar;  
 > Ég reyndi þig við vötn Meríba.
 
-> Selah
+> Sela
 
 ## Sálmur 81:8
 

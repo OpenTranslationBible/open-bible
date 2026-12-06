@@ -2,10 +2,7 @@
 
 ## Sálmur 106:1
 
-> Lofið Drottin!
-
----
-
+> Lofið Drottin!  
 > Þakkið Drottni, því að hann er góður;  
 > Því að miskunn hans varir að eilífu.
 

@@ -15,9 +15,6 @@ Fólkið lofaði alla þá sem viljugir völdu að búa í Jerúsalem.
 ## Nehemía 11:4
 
 Sumir af sonum Júda og Benjamíns bjuggu í Jerúsalem.
-
----
-
 Af sonum Júda:
 
 > Ataía sonur Ússía, sonur Sakaría, sonur Amaría,

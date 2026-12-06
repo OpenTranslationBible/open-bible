@@ -130,7 +130,7 @@ Nú til ránsins, Móab!”
 ## 2. Konungabók 3:24
 
 En þegar Móabítar komu til herbúða Ísraels, risu Ísraelsmenn upp og slógu þá niður.  
-Þeir flúðu fyrir Ísrael, sem elti þá og sló þá niður.
+Þeir flúðu fyrir Ísrael, sem fór inn í land þeirra og sló þá niður.
 
 ## 2. Konungabók 3:25
 

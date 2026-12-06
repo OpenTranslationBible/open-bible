@@ -2,7 +2,7 @@
 
 ## Esekíel 39:1
 
-„Og þú, mannssonur, spáðu gegn Góg og segðu: ‘Svo segir Drottinn Guð: Sjá, ég er á móti þér, Góg, höfðingi Mesek og Túbal.
+„Og þú, mannssonur, spáðu gegn Góg og segðu: ‘Svo segir Drottinn Guð: Sjá, ég er á móti þér, Góg, yfirhöfðingi Mesek og Túbal.
 
 ## Esekíel 39:2
 

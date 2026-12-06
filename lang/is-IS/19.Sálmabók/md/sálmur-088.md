@@ -43,7 +43,7 @@
 > Reiði þín hefur hvílt þungt á mér,  
 > og þú hefur yfirbugað mig með öllum öldum þínum.
 
-> Selah
+> Sela
 
 ## Sálmur 88:8
 
@@ -53,10 +53,7 @@
 
 ## Sálmur 88:9
 
-> Auga mitt hefur visnað vegna eymdar;
-
----
-
+> Auga mitt hefur visnað vegna eymdar;  
 > Ég hef kallað á þig á hverjum degi, Drottinn;  
 > ég hef breitt út hendur mínar til þín.
 
@@ -65,7 +62,7 @@
 > Munt þú vinna kraftaverk fyrir hina dauðu?  
 > Eða munu hinir brottförnu rísa upp og lofa þig?
 
-> Selah
+> Sela
 
 ## Sálmur 88:11
 

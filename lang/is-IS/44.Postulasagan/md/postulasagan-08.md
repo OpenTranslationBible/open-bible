@@ -162,7 +162,7 @@ Geldingurinn spurði Filippus: „Segðu mér, um hvern segir spámaðurinn þet
 
 ## Postulasagan 8:37
 
-[Þessi vers er hefðbundið innifalið í sumum handritum: „Filippus sagði: 'Ef þú trúir af öllu hjarta, máttu.' Og hann svaraði: 'Ég trúi að Jesús Kristur sé sonur Guðs.'“]
+[Filippus sagði: „Ef þú trúir af öllu hjarta, máttu það.“ Og hann svaraði: „Ég trúi að Jesús Kristur sé sonur Guðs.“]
 
 ## Postulasagan 8:38
 

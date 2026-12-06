@@ -131,7 +131,7 @@ og munu hrópa þegar þeir sjá reykinn af bruna hennar, segja: ‘Hvaða borg 
 > mun aldrei skína í þér aftur.
 > Rödd brúðgumans og brúðarinnar
 > mun aldrei heyrast í þér aftur.
-> Kaupmenn þínir voru voldugir menn heimsins.
+> Því að kaupmenn þínir voru voldugir menn heimsins.
 > Með töfrum þínum voru allar þjóðir leiddar afvega.
 
 ## Opinberun 18:24

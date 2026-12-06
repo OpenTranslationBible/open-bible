@@ -94,10 +94,6 @@
 > Hann lét uppsprettur streyma úr klettinum  
 > Og lét vötn renna niður eins og ár.
 
----
-
-[Psalm 78 heldur áfram til vers 72; vegna lengdar, viltu að ég haldi áfram með **vers 17–72** núna í Markdown, eða stöðva hér og halda áfram frá versi 17 í næstu skilaboðum?]
-
 ## Sálmur 78:17
 
 > En þeir héldu áfram að syndga gegn honum,  

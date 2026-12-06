@@ -26,7 +26,7 @@ og þú skalt gera við hann eins og þér þykir gott.’“
 
 ## 1. Samúelsbók 24:5
 
-En eftir á fann Davíð enga gleði  
+En eftir á fékk Davíð samviskubit  
 yfir því að hafa sneitt af brún skikkju Sáls.
 
 ## 1. Samúelsbók 24:6

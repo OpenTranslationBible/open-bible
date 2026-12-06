@@ -7,9 +7,8 @@
 ## Esekíel 32:2
 
 „Mannssonur, kveð upp harmljóð yfir Faraó, konungi Egyptalands, og seg við hann:
-
-‘Þú líktir þér við ljón meðal þjóðanna, en þú ert eins og skrímsli í
-hafinu; þú þeytir þér um í ám þínum, gruggar vatnið með fótum þínum og saurgar læki þeirra.’
+‘Þú líktir þér við ljón meðal þjóðanna, en þú ert eins og skrímsli í hafinu;
+þú þeytir þér um í ám þínum, gruggar vatnið með fótum þínum og saurgar læki þeirra.’
 
 ## Esekíel 32:3
 
@@ -147,8 +146,8 @@ niður í gröfina; þeir eru lagðir meðal hinna felldu.
 
 ## Esekíel 32:26
 
-„Mesek og Túbal eru þar, með öllum herskarum sínum umhverfis gröf sína. Allir eru þeir óumskornir, felldir með
-sverði vegna þess að þeir breiddu út skelfingu í landi hinna lifandi.
+„Mesek og Túbal eru þar, með öllum herskarum sínum umhverfis gröf sína. Allir eru þeir óumskornir,
+felldir með sverði vegna þess að þeir breiddu út skelfingu í landi hinna lifandi.
 
 ## Esekíel 32:27
 

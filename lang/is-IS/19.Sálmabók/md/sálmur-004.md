@@ -15,7 +15,7 @@
 > Þér menn, hversu lengi skal heiður minn verða að skömm?  
 > Hversu lengi munuð þér elska hégóma og leita lygi?
 
-> Selah
+> Sela
 
 ## Sálmur 4:3
 
@@ -29,7 +29,7 @@
 > Skelfist og syndgið ekki;  
 > Hugleiðið í kyrrþey í hjarta yðar á legubekk yðar, og verið kyrrir.
 
-> Selah
+> Sela
 
 ## Sálmur 4:5
 

@@ -124,7 +124,7 @@ Og hann sagði, "Ég hlusta."
 
 Þá talaði hún og sagði:  
 "Þeir sögðu í fyrri tíð,  
-'Látið þá leita ráða í Abels,'  
+'Látið þá leita ráða í Abel,'  
 og þannig leystu þeir deilur.
 
 ## 2. Samúelsbók 20:19

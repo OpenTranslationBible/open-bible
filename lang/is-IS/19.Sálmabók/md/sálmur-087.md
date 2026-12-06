@@ -18,7 +18,7 @@
 > Dásamlegir hlutir eru sagðir um þig,  
 > Borg Guðs.
 
-> Selah
+> Sela
 
 ## Sálmur 87:4
 
@@ -36,7 +36,7 @@
 > Drottinn mun taka tillit þegar Hann skráir þjóðirnar:  
 > „Þessi fæddist þar.“
 
-> Selah
+> Sela
 
 ## Sálmur 87:7
 

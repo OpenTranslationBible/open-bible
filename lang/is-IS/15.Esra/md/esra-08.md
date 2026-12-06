@@ -49,7 +49,7 @@ af niðjum Bigvaí, Útaí og Sakkúr, og með þeim 70 karlar.
 Þá kallaði ég á Elíeser, Aríel, Semaja, Elnatan, Jaríb, Elnatan, Natan, Sakaría og Mesúllam, sem voru leiðandi menn, og Jójaríb og Elnatan, sem voru kennarar.
 
 ## Esra 8:17
-Ég sendi þá til Iddó, leiðtoga í Kasífía, og lagði fyrir þá hvað þeir skyldu segja við Iddó og félaga hans Levítana, musterisþjónana í Kasífía, til að koma með þjónar fyrir hús Guðs vors.
+Ég sendi þá til Iddó, leiðtoga í Kasífía, og lagði fyrir þá hvað þeir skyldu segja við Iddó og ættbræður hans, musterisþjónana í Kasífía, til að senda okkur þjóna fyrir hús Guðs vors.
 
 ## Esra 8:18
 Vegna þess að góð hönd Guðs vors var yfir okkur, komu þeir með okkur Serebía, mann af innsæi, af niðjum Mahli, sonar Leví, sonar Ísraels, og syni Serebía og bræður hans, alls 18;

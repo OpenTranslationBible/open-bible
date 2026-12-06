@@ -10,14 +10,14 @@ Sem sál mín elskar;
 
 Ég verð að rísa núna og ganga um borgina;  
 Á strætum og á torgum.  
-Ég verð að leita hans sem sál mín elskar.”  
+Ég verð að leita hans sem sál mín elskar.  
 Ég leitaði hans en fann hann ekki.
 
 ## Ljóðaljóðin 3:3
 
-Vörðunum sem ganga um borgina fundu mig,  
+Verðirnir sem ganga um borgina fundu mig,  
 Og ég spurði,  
-„Hafið þið séð hann sem sál mín elskar?”
+„Hafið þið séð hann sem sál mín elskar?“
 
 ## Ljóðaljóðin 3:4
 
@@ -25,7 +25,7 @@ Varla hafði ég farið fram hjá þeim
 Þegar ég fann hann sem sál mín elskar;  
 Ég hélt fast í hann og lét hann ekki fara  
 Þar til ég hafði leitt hann til húss móður minnar,  
-Og inn í herbergi hennar sem getið mig.
+Og inn í herbergi hennar sem ól mig.
 
 ---
 

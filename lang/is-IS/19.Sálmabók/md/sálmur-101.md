@@ -10,18 +10,12 @@
 ## Sálmur 101:2
 
 > Ég mun leitast við að fylgja vegi ráðvendni.  
-> Hvenær munt þú heimsækja mig?
-
----
-
+> Hvenær munt þú heimsækja mig?  
 > Ég mun ganga innan veggja húss míns með einlægum hjarta.
 
 ## Sálmur 101:3
 
-> Ég mun ekki setja neitt einskis virði fyrir augu mín;
-
----
-
+> Ég mun ekki setja neitt einskis virði fyrir augu mín;  
 > Ég fyrirlít verk þeirra sem villast;  
 > Það skal ekki loða við mig.
 

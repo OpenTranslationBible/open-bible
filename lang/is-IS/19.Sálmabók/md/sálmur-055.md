@@ -41,7 +41,7 @@
 > Sjá, ég myndi flýja langt burt,  
 > Ég myndi eyða nótt minni í eyðimörkinni.
 
-> Selah
+> Sela
 
 ## Sálmur 55:8
 
@@ -113,7 +113,7 @@
 > Guð mun heyra og auðmýkja þá—  
 > Jafnvel þann sem situr á hásæti frá fornu fari—
 
-> Selah
+> Sela
 
 > Vegna þess að þeir breytast ekki,  
 > Og óttast ekki Guð.

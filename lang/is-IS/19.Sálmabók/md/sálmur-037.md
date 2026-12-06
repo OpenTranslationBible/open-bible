@@ -172,10 +172,7 @@
 ## Sálmur 37:28
 
 > Því að Drottinn elskar réttlæti  
-> Og mun ekki yfirgefa sína trúuðu;
-
----
-
+> Og mun ekki yfirgefa sína trúuðu;  
 > Þeir munu verndaðir verða að eilífu,  
 > En afkvæmi hinna óguðlegu munu afmáðir verða.
 

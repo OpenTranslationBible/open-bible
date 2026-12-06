@@ -96,10 +96,7 @@
 ## Sálmur 72:17
 
 > Megi nafn hans vara að eilífu;  
-> Megi nafn hans halda áfram svo lengi sem sólin skín;
-
----
-
+> Megi nafn hans halda áfram svo lengi sem sólin skín;  
 > Og megi fólk blessa sig í gegnum hann;  
 > Megi allar þjóðir kalla hann blessaðan.
 

@@ -44,7 +44,7 @@
 > Assýría hefur einnig gengið í lið með þeim;  
 > Þeir hafa veitt stuðning afkomendum Lots.
 
-> Selah
+> Sela
 
 ---
 

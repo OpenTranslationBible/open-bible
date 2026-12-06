@@ -30,7 +30,7 @@
 > Og láttu hann troða líf mitt til jarðar  
 > Og leggja heiður minn í duftið.
 
-> Selah
+> Sela
 
 ---
 

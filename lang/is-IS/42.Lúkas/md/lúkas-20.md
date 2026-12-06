@@ -70,8 +70,8 @@ Hann mun koma og gera út af við þessa leiguliða og gefa víngarðinn öðrum
 
 Jesús leit beint á þá og sagði: „Hvað merkir þá það sem skrifað er:
 
-> 'Steinninn sem smiðirnir höfnuðu
-> er orðinn að hyrningarsteini'?
+> ‘Steinninn sem smiðirnir höfnuðu
+> er orðinn að hyrningarsteini’?
 
 ## Lúkas 20:18
 

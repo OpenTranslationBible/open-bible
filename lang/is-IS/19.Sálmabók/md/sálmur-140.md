@@ -17,7 +17,7 @@
 > Þeir hvessa tungur sínar eins og höggormur;  
 > Eitur nöðru er undir vörum þeirra.
 
-> Selah
+> Sela
 
 ---
 
@@ -33,7 +33,7 @@
 > Þeir hafa breitt net við veginn;  
 > Þeir hafa sett gildrur fyrir mig.
 
-> Selah
+> Sela
 
 ---
 
@@ -52,7 +52,7 @@
 > Gef ekki, Drottinn, óskir óguðlegra;  
 > Leyf ekki illu áformi þeirra að ná árangri, svo að þeir verði ekki upphafnir.
 
-> Selah
+> Sela
 
 ---
 

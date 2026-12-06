@@ -55,7 +55,7 @@ En þegar Faraó sá að léttir var orðinn, harðnaði hjarta hans og hann hl�
 Galdramennirnir reyndu að framleiða mýflugur með leyndardómum sínum, en þeir gátu það ekki. Það voru mýflugur á fólki og dýrum alls staðar.
 
 ## 2. Mósebók 8:19
-Galdramennirnir sögðu við Faraó: "Þetta er verk Guðs." En hjarta Faraós var þrjóskur, og hann hlýddi ekki, eins og Drottinn hafði sagt.
+Galdramennirnir sögðu við Faraó: "Þetta er fingur Guðs." En hjarta Faraós var þrjóskt, og hann hlýddi ekki, eins og Drottinn hafði sagt.
 
 ## 2. Mósebók 8:20
 Þá sagði Drottinn við Móse: "Rís upp snemma á morgnana og mæt Faraó þegar hann fer til árinnar og seg við hann: 'Svo segir Drottinn: Leyf þú lýð mínum að fara, svo að þeir megi þjóna mér.

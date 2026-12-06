@@ -31,7 +31,7 @@
 > Vakna til að koma réttlæti yfir allar þjóðir;  
 > Sýndu ekki þeim náð sem bregðast sviksamlega í ranglæti.
 
-> Selah
+> Sela
 
 ---
 
@@ -83,7 +83,7 @@
 > Svo að fólk megi vita að Guð ríkir í Jakobi,  
 > Til endimarka jarðarinnar.
 
-> Selah
+> Sela
 
 ---
 

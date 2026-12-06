@@ -24,7 +24,7 @@
 > Því dag og nótt var hönd þín þung yfir mér;  
 > Kraftur minn þvarr eins og í sumarhita.
 
-> Selah
+> Sela
 
 ---
 
@@ -35,7 +35,7 @@
 > Ég sagði: „Ég mun játa afbrot mín fyrir Drottni“;  
 > Og þú fyrirgaft sekt syndar minnar.
 
-> Selah
+> Sela
 
 ---
 
@@ -50,7 +50,7 @@
 > Þú verndar mig frá vandræðum;  
 > Þú umlykur mig með frelsunarsöngvum.
 
-> Selah
+> Sela
 
 ---
 
