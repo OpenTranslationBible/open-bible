@@ -15,9 +15,8 @@
 ## Zaburi 140:3
 
 > Wananoa ndimi zao kama nyoka;  
-> Sumu ya nyoka iko chini ya midomo yao.
-
-> Kafiri
+> Sumu ya nyoka iko chini ya midomo yao.  
+> Selah
 
 ---
 
@@ -31,9 +30,8 @@
 
 > Wenye kiburi wamenitegea mtego, na mitego;  
 > Wametandaza wavu kando ya njia;  
-> Wamenitegea mitego.
-
-> Kafiri
+> Wamenitegea mitego.  
+> Selah
 
 ---
 
@@ -50,9 +48,8 @@
 ## Zaburi 140:8
 
 > Usikubali, Bwana, tamaa za waovu;  
-> Usiruhusu mipango yao mibaya ifanikiwe, ili wasiinuliwe.
-
-> Kafiri
+> Usiruhusu mipango yao mibaya ifanikiwe, ili wasiinuliwe.  
+> Selah
 
 ---
 

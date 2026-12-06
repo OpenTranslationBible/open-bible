@@ -53,10 +53,7 @@
 
 ## Zaburi 88:9
 
-> Jicho langu limechoka kwa huzuni;
-
----
-
+> Jicho langu limechoka kwa huzuni;  
 > Nimekuita kila siku, Bwana;  
 > Nimekunyosha mikono yangu kwako.
 

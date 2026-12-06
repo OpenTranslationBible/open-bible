@@ -31,9 +31,6 @@ Siku moja, wana wa Mungu walikuja kujileta mbele za Bwana, na Shetani naye akaja
 ## Ayubu 1:7
 
 Bwana akamwuliza Shetani, “Umetoka wapi?”
-
----
-
 Shetani akamjibu Bwana, “Kutoka kuzurura duniani na kutembea huku na huko juu yake.”
 
 ## Ayubu 1:8

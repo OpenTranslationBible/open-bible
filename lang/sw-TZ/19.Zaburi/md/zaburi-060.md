@@ -20,9 +20,8 @@
 ## Zaburi 60:4
 
 > Umetoa bendera kwa wale wakuchao,  
-> Ili ionyeshwe kwa sababu ya kweli.
-
-> Kafikiri
+> Ili ionyeshwe kwa sababu ya kweli.  
+> Selah
 
 ---
 

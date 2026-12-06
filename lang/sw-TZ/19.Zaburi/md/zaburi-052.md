@@ -15,9 +15,8 @@
 ## Zaburi 52:3
 
 > Unapendelea uovu kuliko mema,  
-> Uongo kuliko kusema yaliyo sawa.
-
-> Kafiri
+> Uongo kuliko kusema yaliyo sawa.  
+> Selah
 
 ## Zaburi 52:4
 
@@ -30,9 +29,8 @@
 
 > Lakini Mungu atakuangusha milele;  
 > Atakushika na kukuondoa kutoka makao yako,  
-> Na kukung'oa kutoka nchi ya walio hai.
-
-> Kafiri
+> Na kukung'oa kutoka nchi ya walio hai.  
+> Selah
 
 ## Zaburi 52:6
 

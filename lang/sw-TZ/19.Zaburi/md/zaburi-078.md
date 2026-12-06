@@ -94,10 +94,6 @@
 > Alitoa vijito kutoka mwambani  
 > Na kufanya maji yatiririke kama mito.
 
----
-
-[Zaburi 78 inaendelea hadi aya ya 72; kutokana na urefu wake, ungependa niendelee na **aya za 17–72** sasa kwa Markdown, au nisimame hapa na kuendelea na aya ya 17 katika ujumbe unaofuata?]
-
 ## Zaburi 78:17
 
 > Hata hivyo waliendelea kumtenda dhambi,  

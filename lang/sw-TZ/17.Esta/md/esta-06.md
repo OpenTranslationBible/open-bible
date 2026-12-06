@@ -25,9 +25,6 @@ Watumishi wa mfalme wakajibu, “Hamani amesimama katika ua.” Mfalme akasema, 
 ## Esta 6:6
 
 Hamani alipoingia, mfalme akamuuliza, “Ni nini kinachopaswa kufanywa kwa mtu ambaye mfalme anataka kumheshimu?”
-
----
-
 Hamani akafikiri moyoni mwake, “Ni nani ambaye mfalme angependa kumheshimu zaidi kuliko mimi?”
 
 ## Esta 6:7
@@ -59,9 +56,6 @@ Baadaye, Mordekai alirudi kwenye lango la mfalme, lakini Hamani aliharakisha nyu
 ## Esta 6:13
 
 Hamani akawaeleza Zeresh mkewe na rafiki zake wote kila kitu kilichompata.
-
----
-
 Wenye hekima wake na mkewe Zeresh wakamwambia, “Ikiwa Mordekai, ambaye mbele yake umeanza kuanguka, ni wa uzao wa Kiyahudi, hutaweza kushinda dhidi yake, bali hakika utaangamia.”
 
 ## Esta 6:14

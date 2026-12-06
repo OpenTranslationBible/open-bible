@@ -15,9 +15,8 @@
 ## Zaburi 76:3
 
 > Huko alivunja mishale ya moto,  
-> Ngao, upanga, na vifaa vya vita.
-
-> Kafikiri
+> Ngao, upanga, na vifaa vya vita.  
+> Selah
 
 ---
 
@@ -52,9 +51,8 @@
 ## Zaburi 76:9
 
 > Wakati Mungu aliposimama kutekeleza hukumu,  
-> Kuokoa wanyenyekevu wote wa dunia.
-
-> Kafikiri
+> Kuokoa wanyenyekevu wote wa dunia.  
+> Selah
 
 ## Zaburi 76:10
 

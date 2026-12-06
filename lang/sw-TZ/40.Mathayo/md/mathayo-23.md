@@ -56,7 +56,7 @@ Kwa maana yeyote ajikwezaye atashushwa, na yeyote ajishushaye atakwezwa.
 
 ## Mathayo 23:14
 
-[14]
+[“Ole wenu, waandishi na Mafarisayo, wanafiki! Mnakula nyumba za wajane, na kwa kujionyesha mnasali sala ndefu. Kwa sababu hiyo mtahukumiwa vikali zaidi.”]
 
 ## Mathayo 23:15
 

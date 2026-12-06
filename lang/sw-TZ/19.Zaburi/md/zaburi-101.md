@@ -10,20 +10,14 @@
 ## Zaburi 101:2
 
 > Nitajaribu kufuata njia ya uadilifu.  
-> Uta nitembelea lini?
-
----
-
+> Utanitembelea lini?  
 > Nitatembea ndani ya kumbi za nyumba yangu kwa moyo mnyofu.
 
 ## Zaburi 101:3
 
-> Sitaweka kitu chochote kisicho na thamani mbele ya macho yangu;
-
----
-
+> Sitaweka kitu chochote kisicho na thamani mbele ya macho yangu;  
 > Nachukia matendo ya wale wanaopotoka;  
-> Hayatanishika nami.
+> Hayataambatana nami.
 
 ## Zaburi 101:4
 

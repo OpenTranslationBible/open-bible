@@ -2,10 +2,7 @@
 
 ## 1 Samweli 4:1
 
-Neno la Samweli likafika kwa Waisraeli wote.
-
----
-
+Neno la Samweli likafika kwa Waisraeli wote.  
 Sasa Waisraeli walitoka kwenda kupigana na Wafilisti. Walipiga kambi huko Ebenezeri, na Wafilisti wakapiga kambi huko Afeki.
 
 ## 1 Samweli 4:2

@@ -2,10 +2,7 @@
 
 ## Zaburi 106:1
 
-> Msifuni Bwana!
-
----
-
+> Msifuni Bwana!  
 > Mshukuruni Bwana, kwa kuwa ni mwema;  
 > Kwa maana fadhili zake ni za milele.
 

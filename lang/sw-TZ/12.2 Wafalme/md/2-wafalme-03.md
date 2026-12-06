@@ -130,7 +130,7 @@ Sasa twende kuchukua nyara, Moabu!”
 ## 2 Wafalme 3:24
 
 Lakini Wamoabu walipofika kwenye kambi ya Israeli, Waisraeli wakainuka na kuwapiga.  
-Walikimbia mbele ya Israeli, ambao waliwafuatia na kuwapiga.
+Walikimbia mbele ya Israeli, nao wakaingia katika nchi yao na kuwapiga.
 
 ## 2 Wafalme 3:25
 

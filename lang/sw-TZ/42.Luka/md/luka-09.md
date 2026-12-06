@@ -238,11 +238,11 @@ Wanafunzi wake Yakobo na Yohana walipoona haya, wakasema, “Bwana, unataka tuom
 
 ## Luka 9:55
 
-Lakini Yesu akawageukia na kuwakemea.
+Lakini Yesu akawageukia na kuwakemea [akasema, “Hamjui ni roho ya namna gani mliyo nayo.”].
 
 ## Luka 9:56
 
-Kisha yeye na wanafunzi wake wakaenda katika kijiji kingine.
+[Kwa maana Mwana wa Adamu hakuja kuangamiza maisha ya watu, bali kuyaokoa.] Kisha yeye na wanafunzi wake wakaenda katika kijiji kingine.
 
 ---
 

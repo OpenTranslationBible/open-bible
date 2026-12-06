@@ -39,9 +39,6 @@ Mfalme aliporudi kutoka bustani ya jumba la kifalme hadi mahali pa karamu, Haman
 ## Esta 7:9
 
 Ndipo Harbona, mmoja wa matowashi waliomhudumia mfalme, akasema, “Tazama, kuna mti wa kunyongea wenye urefu wa dhiraa hamsini umesimama katika nyumba ya Hamani. Aliutengeneza kwa ajili ya Mordekai, ambaye alizungumza kumsaidia mfalme.”
-
----
-
 Mfalme akasema, “Mnyongeni juu yake!”
 
 ## Esta 7:10

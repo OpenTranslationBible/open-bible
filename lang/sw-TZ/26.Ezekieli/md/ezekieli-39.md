@@ -2,7 +2,7 @@
 
 ## Ezekieli 39:1
 
-“Wewe mwanadamu, tabiri juu ya Gogu na useme: ‘Hili ndilo asemalo Bwana Mwenyezi: Tazama, mimi ni kinyume nawe, Gogu, mkuu wa Mesheki na Tubali.
+“Wewe mwanadamu, tabiri juu ya Gogu na useme: ‘Hili ndilo asemalo Bwana Mwenyezi: Tazama, mimi ni kinyume nawe, Gogu, mtawala mkuu wa Mesheki na Tubali.
 
 ## Ezekieli 39:2
 

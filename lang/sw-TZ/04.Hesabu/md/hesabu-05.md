@@ -22,7 +22,7 @@ Kisha Bwana akasema na Musa, kwa maneno haya,
 
 ## Hesabu 5:6
 
-"Sema na Waisraeli: 'Mtu mume au mke akifanya dhambi yoyote dhidi ya mwingine, na hivyo kuwa mwaminifu kwa Bwana, na kuwa na hatia,
+"Sema na Waisraeli: 'Mtu mume au mke akifanya dhambi yoyote dhidi ya mwingine, na hivyo kukosa uaminifu kwa Bwana, na kuwa na hatia,
 
 ## Hesabu 5:7
 
@@ -46,7 +46,7 @@ Bwana akamwambia Musa kwa maneno haya,
 
 ## Hesabu 5:12
 
-"Waambie Waisraeli: 'Kama mke wa mtu anapotoka na kuwa mwaminifu kwake,
+"Waambie Waisraeli: 'Kama mke wa mtu anapotoka na kukosa uaminifu kwake,
 
 ## Hesabu 5:13
 
@@ -106,7 +106,7 @@ Kuhani atachukua konzi ya sadaka ya nafaka kama sadaka ya ukumbusho na kuitekete
 
 ## Hesabu 5:27
 
-Kama amejifanya mchafu na kuwa mwaminifu kwa mume wake, maji yanayoleta laana yataingia ndani yake, yakisababisha tumbo lake livimbe na tumbo lake litoke, na atakuwa laana kati ya watu wake.
+Kama amejifanya mchafu na kukosa uaminifu kwa mume wake, maji yanayoleta laana yataingia ndani yake, yakisababisha tumbo lake livimbe na tumbo lake litoke, na atakuwa laana kati ya watu wake.
 
 ## Hesabu 5:28
 

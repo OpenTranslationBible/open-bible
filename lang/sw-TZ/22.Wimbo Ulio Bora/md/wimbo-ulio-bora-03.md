@@ -10,7 +10,7 @@ Nilimtafuta lakini sikumpata.
 
 Lazima niinuke sasa na kuzunguka mjini;  
 Katika mitaa na katika viwanja vya umma.  
-Lazima nimtafute yule ambaye nafsi yangu inampenda.”  
+Lazima nimtafute yule ambaye nafsi yangu inampenda.  
 Nilimtafuta lakini sikumpata.
 
 ## Wimbo Ulio Bora 3:3

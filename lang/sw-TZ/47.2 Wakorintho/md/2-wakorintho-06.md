@@ -81,8 +81,7 @@ Kwa hiyo,
 
 ## 2 Wakorintho 6:18
 
-Na
+Na nitakuwa baba kwenu,
 
-> Nitakuwa baba kwenu,  
-> Nanyi mtakuwa wana wangu na binti zangu,”  
-> Asema Bwana Mwenyezi.
+> nanyi mtakuwa wana wangu na binti zangu,”  
+> asema Bwana Mwenyezi.

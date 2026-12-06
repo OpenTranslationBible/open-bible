@@ -31,9 +31,8 @@
 ## Zaburi 50:6
 
 > Na mbingu zatangaza haki yake,  
-> Kwa maana Mungu mwenyewe ndiye hakimu.
-
-> Kafikiri
+> Kwa maana Mungu mwenyewe ndiye hakimu.  
+> Selah
 
 ---
 

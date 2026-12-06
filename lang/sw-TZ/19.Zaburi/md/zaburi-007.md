@@ -28,9 +28,8 @@
 
 > Ruhusu adui anifuatilie nafsi yangu na kuishinda;  
 > Na amkanyage maisha yangu chini  
-> Na kuweka heshima yangu mavumbini.
-
-> Kafikiri
+> Na kuweka heshima yangu mavumbini.  
+> Selah
 
 ---
 

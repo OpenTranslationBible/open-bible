@@ -12,9 +12,8 @@
 ## Zaburi 21:2
 
 > Umejalia tamaa ya moyo wake,  
-> Wala hukumkatalia ombi la midomo yake.
-
-> Kafikiri
+> Wala hukumkatalia ombi la midomo yake.  
+> Selah
 
 ## Zaburi 21:3
 

@@ -2,10 +2,7 @@
 
 ## Zaburi 113:1
 
-> Msifuni Bwana!
-
----
-
+> Msifuni Bwana!  
 > Msifuni, enyi watumishi wa Bwana,  
 > Lisifuni jina la Bwana.
 

@@ -4,10 +4,10 @@
 Ujumbe kutoka kwa Bwana ulifika kwangu, ukisema,
 
 ## Ezekieli 38:2
-“Mwanadamu, kaza uso wako kumwelekea Gogu wa nchi ya Magogu, mkuu wa Mesheki na Tubali, na utabiri dhidi yake,
+“Mwanadamu, kaza uso wako kumwelekea Gogu wa nchi ya Magogu, mtawala mkuu wa Mesheki na Tubali, na utabiri dhidi yake,
 
 ## Ezekieli 38:3
-na useme: ‘Hivi ndivyo asemavyo Bwana Mwenyezi: Tazama, mimi ni kinyume nawe, Gogu, mkuu wa Mesheki na Tubali.
+na useme: ‘Hivi ndivyo asemavyo Bwana Mwenyezi: Tazama, mimi ni kinyume nawe, Gogu, mtawala mkuu wa Mesheki na Tubali.
 
 ## Ezekieli 38:4
 Nitakugeuza, nitaweka kulabu katika taya zako, na kukutoa nje pamoja na jeshi lako lote—farasi wako na wapanda farasi, wote wamevaa vizuri, umati mkubwa wenye ngao na kigao, wote wakishika panga.

@@ -49,7 +49,7 @@ Niliwakusanya kando ya mto unaoelekea Ahava, na tukapiga kambi hapo kwa siku tat
 Hivyo nikawaita Eliezeri, Arieli, Shemaya, Elnathani, Yaribu, Elnathani, Nathani, Zekaria, na Meshulamu, ambao walikuwa viongozi, na Yoyaribu na Elnathani, ambao walikuwa walimu.
 
 ## Ezra 8:17
-Niliwatuma kwa Ido, kiongozi huko Kasifia, nikiwaagiza nini cha kusema kwa Ido na Walawi wenzake, watumishi wa hekalu huko Kasifia, ili wawalete watumishi kwa ajili ya nyumba ya Mungu wetu.
+Niliwatuma kwa Ido, kiongozi huko Kasifia, nikiwaagiza nini cha kusema kwa Ido na ndugu zake, watumishi wa hekalu huko Kasifia, ili watuletee wahudumu kwa ajili ya nyumba ya Mungu wetu.
 
 ## Ezra 8:18
 Kwa sababu mkono mwema wa Mungu wetu ulikuwa juu yetu, walituletea Sherebia, mtu mwenye busara, kutoka kwa wazao wa Mahli, mwana wa Lawi, mwana wa Israeli, na wana wa Sherebia na ndugu zake, jumla yao 18;

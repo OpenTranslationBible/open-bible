@@ -29,9 +29,8 @@
 
 > Wewe, Bwana Mungu wa majeshi, Mungu wa Israeli,  
 > Amka kuleta haki kwa mataifa yote;  
-> Usionyeshe upendeleo kwa wale wanaotenda hila katika uovu.
-
-> Kafikiri
+> Usionyeshe upendeleo kwa wale wanaotenda hila katika uovu.  
+> Selah
 
 ---
 
@@ -81,9 +80,8 @@
 
 > Waangamize kwa ghadhabu, waangamize ili wasiwepo tena;  
 > Ili watu wajue kwamba Mungu anatawala katika Yakobo,  
-> Hadi miisho ya dunia.
-
-> Kafikiri
+> Hadi miisho ya dunia.  
+> Selah
 
 ---
 

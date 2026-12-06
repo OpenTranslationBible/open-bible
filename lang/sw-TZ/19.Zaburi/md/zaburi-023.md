@@ -14,7 +14,7 @@
 
 ## Zaburi 23:3
 
-> Huhuhisha nafsi yangu;  
+> Huihuisha nafsi yangu;  
 > Huniongoza katika njia za haki  
 > Kwa ajili ya jina lake.
 

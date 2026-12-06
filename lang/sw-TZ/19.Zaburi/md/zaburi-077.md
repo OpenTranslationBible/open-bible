@@ -18,9 +18,8 @@
 ## Zaburi 77:3
 
 > Ninapomfikiria Mungu, ninakuwa na wasiwasi;  
-> Ninapougulia, roho yangu inazimia.
-
-> Kafungu
+> Ninapougulia, roho yangu inazimia.  
+> Selah
 
 ## Zaburi 77:4
 
@@ -53,9 +52,8 @@
 ## Zaburi 77:9
 
 > Je, Mungu amesahau kuwa na neema,  
-> Au kwa hasira yake amezuia huruma yake?
-
-> Kafungu
+> Au kwa hasira yake amezuia huruma yake?  
+> Selah
 
 ---
 
@@ -89,9 +87,8 @@
 ## Zaburi 77:15
 
 > Kwa uwezo wako, umewakomboa watu wako,  
-> Wazao wa Yakobo na Yosefu.
-
-> Kafungu
+> Wazao wa Yakobo na Yosefu.  
+> Selah
 
 ---
 

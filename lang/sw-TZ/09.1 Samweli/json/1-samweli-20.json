@@ -211,7 +211,7 @@
             "text": [
                 "Akasema, ‘Tafadhali niache niende, kwa kuwa familia yetu ina dhabihu mjini, na ndugu yangu ameniamuru kuhudhuria.",
                 "Sasa ikiwa nimepata kibali machoni pako, tafadhali niache niende kuona ndugu zangu.’",
-                "Kwa sababu hiyo hakujaja kwenye meza ya mfalme.”"
+                "Kwa sababu hiyo hakuja kwenye meza ya mfalme.”"
             ]
         },
         {
@@ -276,7 +276,7 @@
             "verse": 37,
             "text": [
                 "Kijana alipofika mahali pa mshale ambao Yonathani alikuwa amepiga,",
-                "Yonathani akamwita kijana na kusema, “Je, mshale hauko zaidi yako?”"
+                "Yonathani akamwita kijana na kusema, “Je, mshale haupo mbele yako, mbali zaidi?”"
             ]
         },
         {
@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Yonathani akamwambia Daudi, “Nenda kwa amani, kwa kuwa tumeapa kwa jina la Bwana, tukisema,",
-                "‘Bwana atakuwa kati yangu na wewe, na kati ya wazao wangu na wazao wako milele.’”",
+                "‘Bwana atakuwa kati yangu na wewe, na kati ya wazao wangu na wazao wako milele.’”"
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "Hivyo Daudi akaondoka na Yonathani akaenda mjini."
             ]
         }

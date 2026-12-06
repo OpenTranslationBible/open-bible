@@ -70,9 +70,8 @@ Kwa maana ni wakati wa hukumu kuanza na nyumba ya Mungu; na ikiwa inaanza na sis
 
 ## 1 Petro 4:18
 
-Na
+Na ikiwa mwenye haki anaokolewa kwa shida,
 
-> ikiwa mwenye haki anaokolewa kwa shida,
 > itakuwaje kwa mtu asiye na Mungu na mwenye dhambi?
 
 ## 1 Petro 4:19

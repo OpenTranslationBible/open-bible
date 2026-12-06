@@ -42,9 +42,9 @@ Katika mwaka wa kumi na moja, katika mwezi wa tatu, siku ya kwanza, ujumbe kutok
 
 ## Ezekieli 31:8
 
-> Miresi katika bustani ya Mungu haikuweza kuifananisha,
+> Mierezi katika bustani ya Mungu haikuweza kuifananisha,
 > wala misunobari haikuweza kulinganisha na matawi yake,
-> wala mikaratusi haikuweza kulinganisha na matawi yake—
+> wala miaramoni haikuweza kulinganisha na matawi yake—
 > hakuna mti katika bustani ya Mungu ulioweza kulingana na uzuri wake.
 
 ## Ezekieli 31:9

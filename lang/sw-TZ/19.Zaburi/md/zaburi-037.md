@@ -172,11 +172,8 @@
 ## Zaburi 37:28
 
 > Kwa maana Bwana anapenda haki  
-> Na hatowaacha waaminifu wake;
-
----
-
-> Watashindwa milele,  
+> Na hatowaacha waaminifu wake;  
+> Watalindwa milele,  
 > Bali uzao wa waovu utakatiliwa mbali.
 
 ## Zaburi 37:29

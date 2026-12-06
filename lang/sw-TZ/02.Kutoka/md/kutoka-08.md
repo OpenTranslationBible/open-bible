@@ -55,7 +55,7 @@ Wakafanya hivyo, na Haruni aliponyoosha mkono wake pamoja na fimbo na kupiga mav
 Wachawi walijaribu kuleta chawa kwa uchawi wao wa siri, lakini hawakuweza. Kulikuwa na chawa juu ya watu na wanyama kila mahali.
 
 ## Kutoka 8:19
-Wachawi wakamwambia Farao, “Hii ni kazi ya Mungu.” Lakini moyo wa Farao ulikuwa mgumu, na hakusikiliza, kama Bwana alivyosema.
+Wachawi wakamwambia Farao, “Hiki ni kidole cha Mungu.” Lakini moyo wa Farao ulikuwa mgumu, na hakusikiliza, kama Bwana alivyosema.
 
 ## Kutoka 8:20
 Kisha Bwana akamwambia Musa, “Amka mapema asubuhi na umkabili Farao anapokwenda mtoni na umwambie, ‘Hivi ndivyo asemavyo Bwana: Waache watu wangu waende, ili wanitumikie.

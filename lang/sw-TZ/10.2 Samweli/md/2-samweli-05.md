@@ -133,11 +133,11 @@ na kuenea katika bonde la Refaimu.
 
 Basi Daudi akamwuliza Bwana, naye akasema,  
 “Usipande moja kwa moja; zunguka nyuma yao  
-na uwakabili mbele ya miti ya mbalamwezi.
+na uwakabili mbele ya miti ya zeri.
 
 ## 2 Samweli 5:24
 
-Na itakuwa, utakapoisikia sauti ya maandamano juu ya miti ya mbalamwezi,  
+Na itakuwa, utakapoisikia sauti ya maandamano juu ya miti ya zeri,  
 basi fanya haraka, kwa kuwa Bwana atakuwa ametoka mbele yako  
 kuwapiga jeshi la Wafilisti.”
 

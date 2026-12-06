@@ -194,10 +194,7 @@ Kwa maana Walawi walikuwa waangalifu zaidi kujitakasa kuliko makuhani.
 
 ## 2 Mambo ya Nyakati 29:35
 
-Pia kulikuwa na sadaka nyingi za kuteketezwa pamoja na mafuta ya sadaka za amani na pamoja na sadaka za kinywaji kwa sadaka za kuteketezwa.
-
----
-
+Pia kulikuwa na sadaka nyingi za kuteketezwa pamoja na mafuta ya sadaka za amani na pamoja na sadaka za kinywaji kwa sadaka za kuteketezwa.  
 Hivyo, huduma ya nyumba ya Bwana ikawekwa upya.
 
 ## 2 Mambo ya Nyakati 29:36

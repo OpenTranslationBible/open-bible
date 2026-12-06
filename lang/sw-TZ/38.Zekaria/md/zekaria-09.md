@@ -2,10 +2,10 @@
 
 ## Zekaria 9:1
 
-Ujumbe
+Ujumbe wa neno la Bwana umeelekezwa kwa nchi ya Hadrachi,
 
-> Neno la Bwana limeelekezwa kwa nchi ya Hadrachi, na Dameski kama mahali pake pa kupumzika—  
-> Kwa maana macho ya wanadamu, hasa makabila yote ya Israeli, yako kwa Bwana—
+> na Dameski ndiyo mahali pake pa kupumzika—kwa maana macho ya wanadamu,  
+> hasa makabila yote ya Israeli, yako kwa Bwana—
 
 ## Zekaria 9:2
 

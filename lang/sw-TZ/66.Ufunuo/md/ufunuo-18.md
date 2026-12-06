@@ -131,7 +131,7 @@ Kisha malaika mwenye nguvu akachukua jiwe kama jiwe kubwa la kusagia na kulitupa
 > haitang'aa tena ndani yako.
 > Sauti ya bwana arusi na bibi arusi
 > haitasikika tena ndani yako.
-> Wafanyabiashara wako walikuwa watu wenye nguvu duniani.
+> Kwa maana wafanyabiashara wako walikuwa watu wenye nguvu duniani.
 > Kwa uchawi wako mataifa yote yalipotoshwa.
 
 ## Ufunuo 18:24

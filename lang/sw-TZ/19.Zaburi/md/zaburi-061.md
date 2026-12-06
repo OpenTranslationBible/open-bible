@@ -24,9 +24,8 @@
 ## Zaburi 61:4
 
 > Na niishi katika hema yako milele;  
-> Niruhusu nipate usalama chini ya mabawa yako.
-
-> Koma
+> Niruhusu nipate usalama chini ya mabawa yako.  
+> Selah
 
 ## Zaburi 61:5
 

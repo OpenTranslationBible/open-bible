@@ -5,9 +5,8 @@
 ## Zaburi 67:1
 
 > Mungu atufadhili na kutubariki,  
-> Na kuangaza uso wake juu yetu—
-
-> Kafungu
+> Na kuangaza uso wake juu yetu—  
+> Selah
 
 ## Zaburi 67:2
 
@@ -25,9 +24,8 @@
 
 > Mataifa na yashangilie na kuimba kwa furaha;  
 > Kwa maana utawaamua watu kwa haki  
-> Na kuyaongoza mataifa duniani.
-
-> Kafungu
+> Na kuyaongoza mataifa duniani.  
+> Selah
 
 ## Zaburi 67:5
 

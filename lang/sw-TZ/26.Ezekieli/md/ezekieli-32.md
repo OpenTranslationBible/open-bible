@@ -81,8 +81,8 @@ Hivi ndivyo asemavyo Bwana Mwenyezi:
 ## Ezekieli 32:13
 
 > Nitaharibu ng'ombe wake wote karibu na maji mengi,
-> ili kwamba hakuna mguu wa mwanadamu
-> wala kwato za wanyama zitakazochafua tena.
+> ili mguu wa mwanadamu
+> wala kwato za wanyama zisiyachafue tena.
 
 ## Ezekieli 32:14
 

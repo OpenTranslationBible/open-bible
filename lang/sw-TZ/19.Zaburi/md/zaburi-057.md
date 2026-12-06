@@ -20,7 +20,7 @@
 
 > Atatuma kutoka mbinguni na kuniokoa;  
 > Anamkemea yeye anikanyagae.  
-> Kafiri  
+> Selah  
 > Mungu atatuma fadhili zake na kweli yake.
 
 ---
@@ -47,7 +47,7 @@
 > Nafsi yangu imeinama;  
 > Wamenichimbia shimo mbele yangu;  
 > Wameanguka wenyewe ndani yake.  
-> Kafiri
+> Selah
 
 ---
 

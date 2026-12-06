@@ -165,7 +165,7 @@
             "verse": 22,
             "text": [
                 "‘Jinsi gani?’ Bwana akauliza.",
-                "‘Kwa kuwa roho ya uongo katika vinywa vya manabii wake wote,’ akasema.",
+                "‘Nitakwenda na kuwa roho ya uongo katika vinywa vya manabii wake wote,’ akasema.",
                 "Bwana akasema, ‘Utafanikiwa kumshawishi. Nenda ukafanye hivyo.’"
             ]
         },
@@ -323,12 +323,17 @@
         {
             "verse": 43,
             "text": [
-                "Alifuata njia za baba yake Asa na hakupotoka nazo; alifanya yaliyo sawa machoni pa Bwana.",
-                "Hata hivyo, mahali pa juu hapakuondolewa, na watu waliendelea kutoa dhabihu na kufukiza uvumba huko."
+                "Alifuata njia za baba yake Asa na hakupotoka nazo; alifanya yaliyo sawa machoni pa Bwana."
             ]
         },
         {
             "verse": 44,
+            "text": [
+                "Hata hivyo, mahali pa juu hapakuondolewa, na watu waliendelea kutoa dhabihu na kufukiza uvumba huko."
+            ]
+        },
+        {
+            "verse": 45,
             "text": [
                 "Yehoshafati alidumisha uhusiano wa amani na mfalme wa Israeli."
             ]
@@ -339,31 +344,31 @@
             ]
         },
         {
-            "verse": 45,
+            "verse": 46,
             "text": [
                 "Kuhusu matendo mengine ya Yehoshafati, matendo yake makuu aliyoyafanya na vita alivyopigana—je, hayakuandikwa katika Kitabu cha Mambo ya Nyakati ya Wafalme wa Yuda?"
             ]
         },
         {
-            "verse": 46,
+            "verse": 47,
             "text": [
                 "Aliwatoa nchini wale waliobaki wa makahaba wa kiume wa ibada waliobaki tangu siku za baba yake Asa."
             ]
         },
         {
-            "verse": 47,
+            "verse": 48,
             "text": [
                 "Hakukuwa na mfalme huko Edomu; naibu alitawala badala ya mfalme."
             ]
         },
         {
-            "verse": 48,
+            "verse": 49,
             "text": [
                 "Yehoshafati alijenga meli za Tarshishi ili kusafiri kwenda Ofiri kwa ajili ya dhahabu, lakini hazikusafiri, kwa kuwa zilivunjika huko Ezion-geberi."
             ]
         },
         {
-            "verse": 49,
+            "verse": 50,
             "text": [
                 "Katika kipindi hiki, Ahazia, mwana wa Ahabu, alimpendekeza Yehoshafati, “Watu wangu wasafiri na wako,” lakini Yehoshafati alikataa."
             ]
@@ -374,7 +379,7 @@
             ]
         },
         {
-            "verse": 50,
+            "verse": 51,
             "text": [
                 "Yehoshafati akalala na baba zake na akazikwa pamoja nao katika mji wa baba yake Daudi.",
                 "Na mwanawe Yehoramu akawa mfalme baada yake."
@@ -386,19 +391,19 @@
             ]
         },
         {
-            "verse": 51,
+            "verse": 52,
             "text": [
                 "Ahazia, mwana wa Ahabu, alianza kutawala Israeli huko Samaria katika mwaka wa kumi na saba wa Yehoshafati, mfalme wa Yuda, na alitawala Israeli kwa miaka miwili."
             ]
         },
         {
-            "verse": 52,
+            "verse": 53,
             "text": [
                 "Alifanya yaliyo maovu machoni pa Bwana na akaenda katika njia za baba yake na mama yake na katika njia ya Yeroboamu mwana wa Nebati, aliyesababisha Israeli kutenda dhambi."
             ]
         },
         {
-            "verse": 53,
+            "verse": 54,
             "text": [
                 "Alimtumikia na kumwabudu Baali na kumkasirisha Bwana, Mungu wa Israeli, kama baba yake alivyofanya."
             ]

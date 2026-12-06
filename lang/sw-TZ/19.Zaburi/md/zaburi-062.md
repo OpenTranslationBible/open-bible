@@ -25,9 +25,8 @@
 > Wamepanga kumwangusha kutoka kwenye nafasi yake ya juu;  
 > Wanafanya furaha katika uongo;  
 > Wanabariki kwa vinywa vyao,  
-> Lakini ndani yao wanalaani.
-
-> Kafungu
+> Lakini ndani yao wanalaani.  
+> Selah
 
 ---
 
@@ -50,9 +49,8 @@
 
 > Mtumainini yeye wakati wote, enyi watu;  
 > Mimineni mioyo yenu mbele zake;  
-> Mungu ni kimbilio letu.
-
-> Kafungu
+> Mungu ni kimbilio letu.  
+> Selah
 
 ---
 

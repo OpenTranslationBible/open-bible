@@ -55,10 +55,7 @@
 
 ## Zaburi 79:10
 
-> Kwa nini mataifa yaseme, “Yuko wapi Mungu wao?”
-
----
-
+> Kwa nini mataifa yaseme, “Yuko wapi Mungu wao?”  
 > Acha malipo kwa damu ya watumishi wako iliyomwagwa  
 > Yajulikane miongoni mwa mataifa mbele ya macho yetu.
 

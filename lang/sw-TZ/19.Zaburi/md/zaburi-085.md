@@ -10,9 +10,8 @@
 ## Zaburi 85:2
 
 > Uliwasamehe watu wako makosa yao;  
-> Uliifunika dhambi yao yote.
-
-> Kafikiri
+> Uliifunika dhambi yao yote.  
+> Selah
 
 ## Zaburi 85:3
 

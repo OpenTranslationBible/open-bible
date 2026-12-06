@@ -46,9 +46,8 @@
 ## Zaburi 44:8
 
 > Katika Mungu, tumetukuza mchana kutwa,  
-> Na tutashukuru jina lako daima.
-
-> Sela
+> Na tutashukuru jina lako daima.  
+> Selah
 
 ---
 

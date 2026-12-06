@@ -6,11 +6,9 @@ Hawa walikuwa wana wa Israeli:
 
 > Reubeni, Simeoni, Lawi, Yuda, Isakari, Zabuloni,
 
-> Dani, Yusufu, Benyamini, Naftali, Gadi, na Asheri
-
 ## 1 Mambo ya Nyakati 2:2
 
-.
+> Dani, Yusufu, Benyamini, Naftali, Gadi, na Asheri.
 
 ## 1 Mambo ya Nyakati 2:3
 

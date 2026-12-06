@@ -42,9 +42,8 @@
 ## Zaburi 83:8
 
 > Ashuru nao wameungana nao;  
-> Wamewapa msaada wazao wa Loti.
-
-> Sela
+> Wamewapa msaada wazao wa Loti.  
+> Selah
 
 ---
 

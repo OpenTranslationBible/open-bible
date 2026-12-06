@@ -182,10 +182,9 @@ Kuhusu Abishai nduguye Yoabu, alikuwa mkuu wa wale thelathini.
 
 ## 1 Mambo ya Nyakati 11:21
 
-Alikuwa mwenye heshima miongoni mwa wale thelathini,
+Aliheshimiwa mara mbili zaidi ya wale watatu, akawa jemadari wao,
 
-> lakini hakufikia wale watatu.  
-> Na Daudi akamweka juu ya walinzi wake.
+> ingawa hakuhesabiwa miongoni mwa wale watatu.
 
 ---
 

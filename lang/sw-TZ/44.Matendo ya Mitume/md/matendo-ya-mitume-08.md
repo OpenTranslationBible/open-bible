@@ -162,7 +162,7 @@ Walipokuwa wakisafiri njiani, wakafika kwenye maji, na towashi akasema, “Tazam
 
 ## Matendo ya Mitume 8:37
 
-[Andiko hili limejumuishwa katika baadhi ya maandiko: "Filipo alisema, 'Ukiamini kwa moyo wako wote, waweza.' Naye akajibu, 'Ninaamini kwamba Yesu Kristo ni Mwana wa Mungu.'"]
+[Filipo akasema, “Ukiamini kwa moyo wako wote, waweza.” Naye akajibu, “Ninaamini kwamba Yesu Kristo ni Mwana wa Mungu.”]
 
 ## Matendo ya Mitume 8:38
 
